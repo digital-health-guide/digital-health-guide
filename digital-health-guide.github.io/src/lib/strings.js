@@ -1357,6 +1357,7 @@ const TABLES = {
 	'tr-001': tr,
 	'tr-tr': tr,
 	'ur-001': ur,
+	'ur-pk': ur,
 	'vi-001': vi,
 	'vi-vn': vi,
 	'is-001': is,

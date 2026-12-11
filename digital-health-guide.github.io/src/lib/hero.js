@@ -166,6 +166,9 @@ export const HERO = {
  "ur-001": {
   "translations": "تراجم: "
  },
+ "ur-pk": {
+  "translations": "تراجم: "
+ },
  "vi-001": {
   "translations": "Bản dịch: "
  },
@@ -240,6 +243,7 @@ export const ENDONYMS = {
  "tr-001": "Türkçe",
  "tr-tr": "Türkçe (Türkiye)",
  "ur-001": "اردو",
+ "ur-pk": "اردو (پاکستان)",
  "vi-001": "Tiếng Việt",
  "vi-vn": "Tiếng Việt (Việt Nam)",
  "zh-001": "中文",

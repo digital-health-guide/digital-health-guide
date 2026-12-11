@@ -170,3 +170,4 @@ The book is the source of truth; every page is plain prerendered HTML. Each topi
 - [Deutsch - Österreich (de-at)](https://digital-health-guide.github.io/de-at/)
 - [Dansk - Danmark (da-dk)](https://digital-health-guide.github.io/da-dk/)
 - [Français - Belgique (fr-be)](https://digital-health-guide.github.io/fr-be/)
+- [اردو - پاکستان (ur-pk)](https://digital-health-guide.github.io/ur-pk/)
