@@ -7,6 +7,9 @@
 	import SearchGate from '#lib/components/SearchGate.svelte';
 	import Footer from '#lib/lily/components/Footer.svelte';
 	import PickerBar from '#lib/lily/helpers/picker-bar/index.ts';
+	// The picker menus' option lists are left empty while prerendering: written
+	// into every page they bloat the build past GitHub Pages' 1 GB limit.
+	import { browser } from '$app/env';
 	import { REPOSITORY, PROJECT_LINKS, THEMES, THEME_LABELS } from '#lib/site.js';
 	import { LOCALES, LOCALE_LABELS, localePrefix } from '#lib/locales.js';
 	import { stringsFor } from '#lib/strings.js';
@@ -82,9 +85,9 @@
 					searchSubmit: t.pickerSearchSubmit
 				}}
 				themesUrl="/themes/"
-				themes={THEMES}
+				themes={browser ? THEMES : []}
 				themeProps={{ themeLabels: THEME_LABELS, storageKey: 'digital-health-guide-theme', detectFromSystem: true }}
-				locales={LOCALES.map((l) => l.slug)}
+				locales={browser ? LOCALES.map((l) => l.slug) : []}
 				localeProps={{
 					localeLabels: LOCALE_LABELS,
 					value: currentLocale,
