@@ -1318,6 +1318,7 @@ const TABLES = {
 	'cy-gb': cyGb,
 	'cy-ar': cyGb,
 	'da-001': da,
+	'da-dk': da,
 	'de-001': de,
 	'de-at': de,
 	'de-de': de,

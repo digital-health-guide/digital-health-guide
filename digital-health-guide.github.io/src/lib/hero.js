@@ -31,6 +31,9 @@ export const HERO = {
  "da-001": {
   "translations": "Oversættelser: "
  },
+ "da-dk": {
+  "translations": "Oversættelser: "
+ },
  "de-001": {
   "translations": "Übersetzungen: "
  },
@@ -189,6 +192,7 @@ export const ENDONYMS = {
  "cy-gb": "Cymraeg (Y Deyrnas Unedig)",
  "cy-ar": "Cymraeg (Ariannin)",
  "da-001": "Dansk",
+ "da-dk": "Dansk (Danmark)",
  "de-001": "Deutsch",
  "de-at": "Deutsch (Österreich)",
  "de-de": "Deutsch (Deutschland)",

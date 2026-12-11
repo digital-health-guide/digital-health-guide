@@ -60,7 +60,8 @@ export const LOCALES = [
 	{ slug: 'hi-np', label: 'हिन्दी - नेपाल', hreflang: 'hi-NP' },
 	{ slug: 'cy-ar', label: 'Cymraeg - Ariannin', hreflang: 'cy-AR' },
 	{ slug: 'de-de', label: 'Deutsch - Deutschland', hreflang: 'de-DE' },
-	{ slug: 'de-at', label: 'Deutsch - Österreich', hreflang: 'de-AT' }
+	{ slug: 'de-at', label: 'Deutsch - Österreich', hreflang: 'de-AT' },
+	{ slug: 'da-dk', label: 'Dansk - Danmark', hreflang: 'da-DK' }
 ];
 
 export const DEFAULT_LOCALE = 'en-gb';
