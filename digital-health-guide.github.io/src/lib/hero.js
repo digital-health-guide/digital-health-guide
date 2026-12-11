@@ -160,6 +160,12 @@ export const HERO = {
  "tr-001": {
   "translations": "Çeviriler: "
  },
+ "et-001": {
+  "translations": "Tõlked: "
+ },
+ "et-ee": {
+  "translations": "Tõlked: "
+ },
  "tr-tr": {
   "translations": "Çeviriler: "
  },
@@ -241,6 +247,8 @@ export const ENDONYMS = {
  "th-001": "ไทย",
  "th-th": "ไทย (ประเทศไทย)",
  "tr-001": "Türkçe",
+ "et-001": "Eesti",
+ "et-ee": "Eesti (Eesti)",
  "tr-tr": "Türkçe (Türkiye)",
  "ur-001": "اردو",
  "ur-pk": "اردو (پاکستان)",

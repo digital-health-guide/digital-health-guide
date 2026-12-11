@@ -22468,6 +22468,870 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "et-ee",
+   "label": "Eesti - Eesti",
+   "home": "https://digital-health-guide.github.io/et-ee/",
+   "parts": [
+    {
+     "number": "1",
+     "title": "Alused",
+     "topics": [
+      {
+       "number": "1.0",
+       "title": "Töökorraldus digitervises ja hoolekandes",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-00-sissejuhatus/"
+      },
+      {
+       "number": "1.1",
+       "title": "Toimimismudel",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-01-toimimismudel/"
+      },
+      {
+       "number": "1.2",
+       "title": "Digistrateegia ja teekaart",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-02-digistrateegia-ja-teekaart/"
+      },
+      {
+       "number": "1.3",
+       "title": "Tõenduspõhised otsused",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-03-t%C3%B5endusp%C3%B5hised-otsused/"
+      },
+      {
+       "number": "1.4",
+       "title": "Riskitiheduste suhted",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-04-riskitiheduste-suhted/"
+      },
+      {
+       "number": "1.5",
+       "title": "Õigusraamistik ja vastavus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-05-%C3%B5igusraamistik-ja-vastavus/"
+      },
+      {
+       "number": "1.6",
+       "title": "Kliiniline ohutus ja riskijuhtimine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-06-kliiniline-ohutus/"
+      },
+      {
+       "number": "1.7",
+       "title": "Teabehaldus, andmekaitse ja küberturve",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-07-teabehaldus-ja-k%C3%BCberturve/"
+      },
+      {
+       "number": "1.8",
+       "title": "Andmeeetika, nõusolek ja avalikkuse usaldus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-08-andmeeetika-n%C3%B5usolek-ja-usaldus/"
+      },
+      {
+       "number": "1.9",
+       "title": "Digikaasatus ja ligipääsetavus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-09-digikaasatus-ja-ligip%C3%A4%C3%A4setavus/"
+      },
+      {
+       "number": "1.10",
+       "title": "Haavatavate inimeste kaitse digiteenustes",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/01-10-kaitsetute-isikute-kaitse/"
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Töövoo juhtimine",
+     "topics": [
+      {
+       "number": "2.0",
+       "title": "Tööde vastuvõtt",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/02-00-t%C3%B6%C3%B6de-vastuv%C3%B5tt/"
+      },
+      {
+       "number": "2.1",
+       "title": "Tööde triaaž",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/02-01-t%C3%B6%C3%B6de-triaa%C5%BE/"
+      },
+      {
+       "number": "2.2",
+       "title": "Tööde prioriseerimine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/02-02-t%C3%B6%C3%B6de-prioriseerimine/"
+      }
+     ]
+    },
+    {
+     "number": "3",
+     "title": "Tarne elutsükkel",
+     "topics": [
+      {
+       "number": "3.0",
+       "title": "Kasutajauuringud ja teenusedisain",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-00-kasutajauuringud-ja-teenusedisain/"
+      },
+      {
+       "number": "3.1",
+       "title": "Sisudisain ja tervisekirjaoskus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-01-sisudisain-ja-tervisekirjaoskus/"
+      },
+      {
+       "number": "3.2",
+       "title": "Disainisüsteemid ja prototüüpimine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-02-disainis%C3%BCsteemid-ja-protot%C3%BC%C3%BCpimine/"
+      },
+      {
+       "number": "3.3",
+       "title": "Patsientidele ja kodanikele suunatud digiteenused",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-03-patsientidele-ja-kodanikele-suunatud-teenused/"
+      },
+      {
+       "number": "3.4",
+       "title": "Avastusetapid",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-04-avastusetapid/"
+      },
+      {
+       "number": "3.5",
+       "title": "Tarne elutsüklid",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-05-tarne-eluts%C3%BCklid/"
+      },
+      {
+       "number": "3.6",
+       "title": "DevOps ja inseneritipptase",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-06-devops-ja-inseneritipptase/"
+      },
+      {
+       "number": "3.7",
+       "title": "Testimine ja kvaliteedi tagamine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-07-testimine-ja-kvaliteedi-tagamine/"
+      },
+      {
+       "number": "3.8",
+       "title": "Teenusehaldus ja igapäevane käitus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-08-teenusehaldus-ja-k%C3%A4itus/"
+      },
+      {
+       "number": "3.9",
+       "title": "Talitluspidevus ja avariitaaste",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-09-talitluspidevus-ja-avariitaaste/"
+      },
+      {
+       "number": "3.10",
+       "title": "Hädaolukorraks valmisolek, kerksus ja reageerimine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-10-h%C3%A4daolukorraks-valmisolek/"
+      },
+      {
+       "number": "3.11",
+       "title": "Kaugtervishoid, kaugvastuvõtt ja virtuaalpalatid",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/03-11-kaugtervishoid-ja-virtuaalpalatid/"
+      }
+     ]
+    },
+    {
+     "number": "4",
+     "title": "Tehnoloogia, arhitektuur ja andmed",
+     "topics": [
+      {
+       "number": "4.0",
+       "title": "Tehniline arhitektuur, pilv ja pärandsüsteemid",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-00-tehniline-arhitektuur-pilv-ja-p%C3%A4rands%C3%BCsteemid/"
+      },
+      {
+       "number": "4.1",
+       "title": "Platvormid ja jagatud teenused",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-01-platvormid-ja-jagatud-teenused/"
+      },
+      {
+       "number": "4.2",
+       "title": "Identiteedi- ja juurdepääsuhaldus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-02-identiteedi-ja-juurdep%C3%A4%C3%A4suhaldus/"
+      },
+      {
+       "number": "4.3",
+       "title": "Koosvõime ja andmestandardid",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-03-koosv%C3%B5ime-ja-andmestandardid/"
+      },
+      {
+       "number": "4.4",
+       "title": "Võrguühendusega seadmed, asjade internet ja meditsiinitehnika",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-04-v%C3%B5rgu%C3%BChendusega-seadmed-ja-asjade-internet/"
+      },
+      {
+       "number": "4.5",
+       "title": "Andmed, analüütika ja rahvastiku tervise juhtimine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-05-andmed-anal%C3%BC%C3%BCtika-ja-rahvastiku-tervis/"
+      },
+      {
+       "number": "4.6",
+       "title": "Elektroonilised terviselood ja kliinilised süsteemid",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-06-elektroonilised-terviselood/"
+      },
+      {
+       "number": "4.7",
+       "title": "Kliiniliste otsuste tugi ja kliiniline informaatika",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-07-kliiniliste-otsuste-tugi/"
+      },
+      {
+       "number": "4.8",
+       "title": "Digiretsept ja ravimihaldus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-08-digiretsept-ja-ravimihaldus/"
+      },
+      {
+       "number": "4.9",
+       "title": "Andmekvaliteet ja põhiandmete haldus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-09-andmekvaliteet-ja-p%C3%B5hiandmed/"
+      },
+      {
+       "number": "4.10",
+       "title": "Turvalised andmekeskkonnad ja juurdepääs teadusandmetele",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-10-turvalised-andmekeskkonnad/"
+      },
+      {
+       "number": "4.11",
+       "title": "Genoomika ja täppismeditsiini andmed",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/04-11-genoomika-ja-t%C3%A4ppismeditsiin/"
+      }
+     ]
+    },
+    {
+     "number": "5",
+     "title": "Tarneviisid",
+     "topics": [
+      {
+       "number": "5.0",
+       "title": "Tootepõhine töö",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/05-00-tootep%C3%B5hine-t%C3%B6%C3%B6/"
+      },
+      {
+       "number": "5.1",
+       "title": "Projektipõhine töö",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/05-01-projektip%C3%B5hine-t%C3%B6%C3%B6/"
+      },
+      {
+       "number": "5.2",
+       "title": "Programmipõhine töö",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/05-02-programmip%C3%B5hine-t%C3%B6%C3%B6/"
+      },
+      {
+       "number": "5.3",
+       "title": "Ettevõtteülene projektiportfelli juhtimine (EPPM)",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/05-03-projektiportfelli-juhtimine/"
+      },
+      {
+       "number": "5.4",
+       "title": "Ettevõtte ressursiplaneerimine (ERP)",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/05-04-ettev%C3%B5tte-ressursiplaneerimine/"
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "title": "Raha, väärtus ja valitsemine",
+     "topics": [
+      {
+       "number": "6.0",
+       "title": "Finantsjuhtimine ja ärijuhtumid",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/06-00-finantsjuhtimine-ja-%C3%A4rijuhtumid/"
+      },
+      {
+       "number": "6.1",
+       "title": "Terviseökonoomika",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/06-01-tervise%C3%B6konoomika/"
+      },
+      {
+       "number": "6.2",
+       "title": "Kasude realiseerimine ja väärtuse juhtimine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/06-02-kasude-realiseerimine-ja-v%C3%A4%C3%A4rtus/"
+      },
+      {
+       "number": "6.3",
+       "title": "Hanked ja ärisuhted",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/06-03-hanked-ja-%C3%A4risuhted/"
+      },
+      {
+       "number": "6.4",
+       "title": "Valitsemine ja kindluse andmine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/06-04-valitsemine-ja-kindluse-andmine/"
+      },
+      {
+       "number": "6.5",
+       "title": "Tehnoloogiakulude juhtimine ja pilve FinOps",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/06-05-tehnoloogiakulud-ja-finops/"
+      },
+      {
+       "number": "6.6",
+       "title": "Tarnijate ja teenuste integratsiooni haldus (SIAM)",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/06-06-tarnijahaldus-ja-siam/"
+      }
+     ]
+    },
+    {
+     "number": "7",
+     "title": "Inimesed, meeskonnad ja tööjõud",
+     "topics": [
+      {
+       "number": "7.0",
+       "title": "Meeskonnastruktuurid, rollid ja vastutus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/07-00-meeskonnad-rollid-ja-vastutus/"
+      },
+      {
+       "number": "7.1",
+       "title": "Agiilsed tarnetavad ja meeskonna tervis",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/07-01-agiilsed-tavad-ja-meeskonna-tervis/"
+      },
+      {
+       "number": "7.2",
+       "title": "Tööjõu planeerimine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/07-02-t%C3%B6%C3%B6j%C3%B5u-planeerimine/"
+      },
+      {
+       "number": "7.3",
+       "title": "Tööjõustrateegia",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/07-03-t%C3%B6%C3%B6j%C3%B5ustrateegia/"
+      },
+      {
+       "number": "7.4",
+       "title": "Digioskused ja võimekuse arendamine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/07-04-digioskused-ja-v%C3%B5imekus/"
+      },
+      {
+       "number": "7.5",
+       "title": "Inimeste ja organisatsiooni arendamine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/07-05-inimeste-ja-organisatsiooni-arendamine/"
+      },
+      {
+       "number": "7.6",
+       "title": "Tööjõu võrdsus, mitmekesisus ja kaasatus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/07-06-v%C3%B5rdsus-mitmekesisus-ja-kaasatus/"
+      }
+     ]
+    },
+    {
+     "number": "8",
+     "title": "Muutus ja innovatsioon",
+     "topics": [
+      {
+       "number": "8.0",
+       "title": "Innovatsiooni etapiviisiline juurutamine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/08-00-innovatsiooni-etapiviisiline-juurutamine/"
+      },
+      {
+       "number": "8.1",
+       "title": "Muudatuste juhtimine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/08-01-muudatuste-juhtimine/"
+      },
+      {
+       "number": "8.2",
+       "title": "Kommunikatsioon ja kaasamine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/08-02-kommunikatsioon-ja-kaasamine/"
+      },
+      {
+       "number": "8.3",
+       "title": "Käitumisteadus ja kasutuselevõtt",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/08-03-k%C3%A4itumisteadus-ja-kasutuselev%C3%B5tt/"
+      },
+      {
+       "number": "8.4",
+       "title": "Tehisaru ja uute tehnoloogiate valitsemine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/08-04-tehisaru-ja-uute-tehnoloogiate-valitsemine/"
+      },
+      {
+       "number": "8.5",
+       "title": "Kestlikkus ja netonull",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/08-05-kestlikkus-ja-netonull/"
+      },
+      {
+       "number": "8.6",
+       "title": "Teadustöö ja tegeliku elu hindamine",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/08-06-teadust%C3%B6%C3%B6-ja-tegeliku-elu-hindamine/"
+      }
+     ]
+    },
+    {
+     "number": "9",
+     "title": "Partnerlus ja valitsused",
+     "topics": [
+      {
+       "number": "9.0",
+       "title": "Koostöö partnerorganisatsioonidega",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/09-00-koost%C3%B6%C3%B6-partnerorganisatsioonidega/"
+      },
+      {
+       "number": "9.1",
+       "title": "Koostöö kohaliku ja keskvõimuga",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/09-01-koost%C3%B6%C3%B6-kohaliku-ja-keskv%C3%B5imuga/"
+      },
+      {
+       "number": "9.2",
+       "title": "Ülemaailmne ja rahvusvaheline digitervis",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/09-02-%C3%BClemaailmne-digitervis/"
+      },
+      {
+       "number": "9.3",
+       "title": "Digilahendused täiskasvanute hoolekandes",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/09-03-digilahendused-t%C3%A4iskasvanute-hoolekandes/"
+      }
+     ]
+    },
+    {
+     "number": "10",
+     "title": "Mõõtmine, parendus, teadmised ja juhtimine",
+     "topics": [
+      {
+       "number": "10.0",
+       "title": "Eesmärgid ja võtmetulemused (OKR)",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/10-00-eesm%C3%A4rgid-ja-v%C3%B5tmetulemused/"
+      },
+      {
+       "number": "10.1",
+       "title": "Tulemuslikkuse võtmenäitajad (KPI)",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/10-01-tulemuslikkuse-v%C3%B5tmen%C3%A4itajad/"
+      },
+      {
+       "number": "10.2",
+       "title": "Kvaliteediparendus ja parendusteadus",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/10-02-kvaliteediparendus/"
+      },
+      {
+       "number": "10.3",
+       "title": "Teadmusjuhtimine ja dokumentatsioon",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/10-03-teadmusjuhtimine/"
+      },
+      {
+       "number": "10.4",
+       "title": "Ülevaade tegevjuhile ja tippjuhtidele",
+       "url": "https://digital-health-guide.github.io/et-ee/teemad/10-04-juhtkonna-%C3%BClevaade/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "et-001",
+   "label": "Eesti",
+   "home": "https://digital-health-guide.github.io/et-001/",
+   "parts": [
+    {
+     "number": "1",
+     "title": "Alused",
+     "topics": [
+      {
+       "number": "1.0",
+       "title": "Töökorraldus digitervises ja hoolekandes",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-00-sissejuhatus/"
+      },
+      {
+       "number": "1.1",
+       "title": "Toimimismudel",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-01-toimimismudel/"
+      },
+      {
+       "number": "1.2",
+       "title": "Digistrateegia ja teekaart",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-02-digistrateegia-ja-teekaart/"
+      },
+      {
+       "number": "1.3",
+       "title": "Tõenduspõhised otsused",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-03-t%C3%B5endusp%C3%B5hised-otsused/"
+      },
+      {
+       "number": "1.4",
+       "title": "Riskitiheduste suhted",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-04-riskitiheduste-suhted/"
+      },
+      {
+       "number": "1.5",
+       "title": "Õigusraamistik ja vastavus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-05-%C3%B5igusraamistik-ja-vastavus/"
+      },
+      {
+       "number": "1.6",
+       "title": "Kliiniline ohutus ja riskijuhtimine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-06-kliiniline-ohutus/"
+      },
+      {
+       "number": "1.7",
+       "title": "Teabehaldus, andmekaitse ja küberturve",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-07-teabehaldus-ja-k%C3%BCberturve/"
+      },
+      {
+       "number": "1.8",
+       "title": "Andmeeetika, nõusolek ja avalikkuse usaldus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-08-andmeeetika-n%C3%B5usolek-ja-usaldus/"
+      },
+      {
+       "number": "1.9",
+       "title": "Digikaasatus ja ligipääsetavus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-09-digikaasatus-ja-ligip%C3%A4%C3%A4setavus/"
+      },
+      {
+       "number": "1.10",
+       "title": "Haavatavate inimeste kaitse digiteenustes",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/01-10-kaitsetute-isikute-kaitse/"
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Töövoo juhtimine",
+     "topics": [
+      {
+       "number": "2.0",
+       "title": "Tööde vastuvõtt",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/02-00-t%C3%B6%C3%B6de-vastuv%C3%B5tt/"
+      },
+      {
+       "number": "2.1",
+       "title": "Tööde triaaž",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/02-01-t%C3%B6%C3%B6de-triaa%C5%BE/"
+      },
+      {
+       "number": "2.2",
+       "title": "Tööde prioriseerimine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/02-02-t%C3%B6%C3%B6de-prioriseerimine/"
+      }
+     ]
+    },
+    {
+     "number": "3",
+     "title": "Tarne elutsükkel",
+     "topics": [
+      {
+       "number": "3.0",
+       "title": "Kasutajauuringud ja teenusedisain",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-00-kasutajauuringud-ja-teenusedisain/"
+      },
+      {
+       "number": "3.1",
+       "title": "Sisudisain ja tervisekirjaoskus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-01-sisudisain-ja-tervisekirjaoskus/"
+      },
+      {
+       "number": "3.2",
+       "title": "Disainisüsteemid ja prototüüpimine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-02-disainis%C3%BCsteemid-ja-protot%C3%BC%C3%BCpimine/"
+      },
+      {
+       "number": "3.3",
+       "title": "Patsientidele ja kodanikele suunatud digiteenused",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-03-patsientidele-ja-kodanikele-suunatud-teenused/"
+      },
+      {
+       "number": "3.4",
+       "title": "Avastusetapid",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-04-avastusetapid/"
+      },
+      {
+       "number": "3.5",
+       "title": "Tarne elutsüklid",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-05-tarne-eluts%C3%BCklid/"
+      },
+      {
+       "number": "3.6",
+       "title": "DevOps ja inseneritipptase",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-06-devops-ja-inseneritipptase/"
+      },
+      {
+       "number": "3.7",
+       "title": "Testimine ja kvaliteedi tagamine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-07-testimine-ja-kvaliteedi-tagamine/"
+      },
+      {
+       "number": "3.8",
+       "title": "Teenusehaldus ja igapäevane käitus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-08-teenusehaldus-ja-k%C3%A4itus/"
+      },
+      {
+       "number": "3.9",
+       "title": "Talitluspidevus ja avariitaaste",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-09-talitluspidevus-ja-avariitaaste/"
+      },
+      {
+       "number": "3.10",
+       "title": "Hädaolukorraks valmisolek, kerksus ja reageerimine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-10-h%C3%A4daolukorraks-valmisolek/"
+      },
+      {
+       "number": "3.11",
+       "title": "Kaugtervishoid, kaugvastuvõtt ja virtuaalpalatid",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/03-11-kaugtervishoid-ja-virtuaalpalatid/"
+      }
+     ]
+    },
+    {
+     "number": "4",
+     "title": "Tehnoloogia, arhitektuur ja andmed",
+     "topics": [
+      {
+       "number": "4.0",
+       "title": "Tehniline arhitektuur, pilv ja pärandsüsteemid",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-00-tehniline-arhitektuur-pilv-ja-p%C3%A4rands%C3%BCsteemid/"
+      },
+      {
+       "number": "4.1",
+       "title": "Platvormid ja jagatud teenused",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-01-platvormid-ja-jagatud-teenused/"
+      },
+      {
+       "number": "4.2",
+       "title": "Identiteedi- ja juurdepääsuhaldus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-02-identiteedi-ja-juurdep%C3%A4%C3%A4suhaldus/"
+      },
+      {
+       "number": "4.3",
+       "title": "Koosvõime ja andmestandardid",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-03-koosv%C3%B5ime-ja-andmestandardid/"
+      },
+      {
+       "number": "4.4",
+       "title": "Võrguühendusega seadmed, asjade internet ja meditsiinitehnika",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-04-v%C3%B5rgu%C3%BChendusega-seadmed-ja-asjade-internet/"
+      },
+      {
+       "number": "4.5",
+       "title": "Andmed, analüütika ja rahvastiku tervise juhtimine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-05-andmed-anal%C3%BC%C3%BCtika-ja-rahvastiku-tervis/"
+      },
+      {
+       "number": "4.6",
+       "title": "Elektroonilised terviselood ja kliinilised süsteemid",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-06-elektroonilised-terviselood/"
+      },
+      {
+       "number": "4.7",
+       "title": "Kliiniliste otsuste tugi ja kliiniline informaatika",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-07-kliiniliste-otsuste-tugi/"
+      },
+      {
+       "number": "4.8",
+       "title": "Digiretsept ja ravimihaldus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-08-digiretsept-ja-ravimihaldus/"
+      },
+      {
+       "number": "4.9",
+       "title": "Andmekvaliteet ja põhiandmete haldus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-09-andmekvaliteet-ja-p%C3%B5hiandmed/"
+      },
+      {
+       "number": "4.10",
+       "title": "Turvalised andmekeskkonnad ja juurdepääs teadusandmetele",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-10-turvalised-andmekeskkonnad/"
+      },
+      {
+       "number": "4.11",
+       "title": "Genoomika ja täppismeditsiini andmed",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/04-11-genoomika-ja-t%C3%A4ppismeditsiin/"
+      }
+     ]
+    },
+    {
+     "number": "5",
+     "title": "Tarneviisid",
+     "topics": [
+      {
+       "number": "5.0",
+       "title": "Tootepõhine töö",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/05-00-tootep%C3%B5hine-t%C3%B6%C3%B6/"
+      },
+      {
+       "number": "5.1",
+       "title": "Projektipõhine töö",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/05-01-projektip%C3%B5hine-t%C3%B6%C3%B6/"
+      },
+      {
+       "number": "5.2",
+       "title": "Programmipõhine töö",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/05-02-programmip%C3%B5hine-t%C3%B6%C3%B6/"
+      },
+      {
+       "number": "5.3",
+       "title": "Ettevõtteülene projektiportfelli juhtimine (EPPM)",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/05-03-projektiportfelli-juhtimine/"
+      },
+      {
+       "number": "5.4",
+       "title": "Ettevõtte ressursiplaneerimine (ERP)",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/05-04-ettev%C3%B5tte-ressursiplaneerimine/"
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "title": "Raha, väärtus ja valitsemine",
+     "topics": [
+      {
+       "number": "6.0",
+       "title": "Finantsjuhtimine ja ärijuhtumid",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/06-00-finantsjuhtimine-ja-%C3%A4rijuhtumid/"
+      },
+      {
+       "number": "6.1",
+       "title": "Terviseökonoomika",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/06-01-tervise%C3%B6konoomika/"
+      },
+      {
+       "number": "6.2",
+       "title": "Kasude realiseerimine ja väärtuse juhtimine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/06-02-kasude-realiseerimine-ja-v%C3%A4%C3%A4rtus/"
+      },
+      {
+       "number": "6.3",
+       "title": "Hanked ja ärisuhted",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/06-03-hanked-ja-%C3%A4risuhted/"
+      },
+      {
+       "number": "6.4",
+       "title": "Valitsemine ja kindluse andmine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/06-04-valitsemine-ja-kindluse-andmine/"
+      },
+      {
+       "number": "6.5",
+       "title": "Tehnoloogiakulude juhtimine ja pilve FinOps",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/06-05-tehnoloogiakulud-ja-finops/"
+      },
+      {
+       "number": "6.6",
+       "title": "Tarnijate ja teenuste integratsiooni haldus (SIAM)",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/06-06-tarnijahaldus-ja-siam/"
+      }
+     ]
+    },
+    {
+     "number": "7",
+     "title": "Inimesed, meeskonnad ja tööjõud",
+     "topics": [
+      {
+       "number": "7.0",
+       "title": "Meeskonnastruktuurid, rollid ja vastutus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/07-00-meeskonnad-rollid-ja-vastutus/"
+      },
+      {
+       "number": "7.1",
+       "title": "Agiilsed tarnetavad ja meeskonna tervis",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/07-01-agiilsed-tavad-ja-meeskonna-tervis/"
+      },
+      {
+       "number": "7.2",
+       "title": "Tööjõu planeerimine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/07-02-t%C3%B6%C3%B6j%C3%B5u-planeerimine/"
+      },
+      {
+       "number": "7.3",
+       "title": "Tööjõustrateegia",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/07-03-t%C3%B6%C3%B6j%C3%B5ustrateegia/"
+      },
+      {
+       "number": "7.4",
+       "title": "Digioskused ja võimekuse arendamine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/07-04-digioskused-ja-v%C3%B5imekus/"
+      },
+      {
+       "number": "7.5",
+       "title": "Inimeste ja organisatsiooni arendamine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/07-05-inimeste-ja-organisatsiooni-arendamine/"
+      },
+      {
+       "number": "7.6",
+       "title": "Tööjõu võrdsus, mitmekesisus ja kaasatus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/07-06-v%C3%B5rdsus-mitmekesisus-ja-kaasatus/"
+      }
+     ]
+    },
+    {
+     "number": "8",
+     "title": "Muutus ja innovatsioon",
+     "topics": [
+      {
+       "number": "8.0",
+       "title": "Innovatsiooni etapiviisiline juurutamine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/08-00-innovatsiooni-etapiviisiline-juurutamine/"
+      },
+      {
+       "number": "8.1",
+       "title": "Muudatuste juhtimine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/08-01-muudatuste-juhtimine/"
+      },
+      {
+       "number": "8.2",
+       "title": "Kommunikatsioon ja kaasamine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/08-02-kommunikatsioon-ja-kaasamine/"
+      },
+      {
+       "number": "8.3",
+       "title": "Käitumisteadus ja kasutuselevõtt",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/08-03-k%C3%A4itumisteadus-ja-kasutuselev%C3%B5tt/"
+      },
+      {
+       "number": "8.4",
+       "title": "Tehisaru ja uute tehnoloogiate valitsemine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/08-04-tehisaru-ja-uute-tehnoloogiate-valitsemine/"
+      },
+      {
+       "number": "8.5",
+       "title": "Kestlikkus ja netonull",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/08-05-kestlikkus-ja-netonull/"
+      },
+      {
+       "number": "8.6",
+       "title": "Teadustöö ja tegeliku elu hindamine",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/08-06-teadust%C3%B6%C3%B6-ja-tegeliku-elu-hindamine/"
+      }
+     ]
+    },
+    {
+     "number": "9",
+     "title": "Partnerlus ja valitsused",
+     "topics": [
+      {
+       "number": "9.0",
+       "title": "Koostöö partnerorganisatsioonidega",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/09-00-koost%C3%B6%C3%B6-partnerorganisatsioonidega/"
+      },
+      {
+       "number": "9.1",
+       "title": "Koostöö kohaliku ja keskvõimuga",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/09-01-koost%C3%B6%C3%B6-kohaliku-ja-keskv%C3%B5imuga/"
+      },
+      {
+       "number": "9.2",
+       "title": "Ülemaailmne ja rahvusvaheline digitervis",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/09-02-%C3%BClemaailmne-digitervis/"
+      },
+      {
+       "number": "9.3",
+       "title": "Digilahendused täiskasvanute hoolekandes",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/09-03-digilahendused-t%C3%A4iskasvanute-hoolekandes/"
+      }
+     ]
+    },
+    {
+     "number": "10",
+     "title": "Mõõtmine, parendus, teadmised ja juhtimine",
+     "topics": [
+      {
+       "number": "10.0",
+       "title": "Eesmärgid ja võtmetulemused (OKR)",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/10-00-eesm%C3%A4rgid-ja-v%C3%B5tmetulemused/"
+      },
+      {
+       "number": "10.1",
+       "title": "Tulemuslikkuse võtmenäitajad (KPI)",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/10-01-tulemuslikkuse-v%C3%B5tmen%C3%A4itajad/"
+      },
+      {
+       "number": "10.2",
+       "title": "Kvaliteediparendus ja parendusteadus",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/10-02-kvaliteediparendus/"
+      },
+      {
+       "number": "10.3",
+       "title": "Teadmusjuhtimine ja dokumentatsioon",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/10-03-teadmusjuhtimine/"
+      },
+      {
+       "number": "10.4",
+       "title": "Ülevaade tegevjuhile ja tippjuhtidele",
+       "url": "https://digital-health-guide.github.io/et-001/teemad/10-04-juhtkonna-%C3%BClevaade/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

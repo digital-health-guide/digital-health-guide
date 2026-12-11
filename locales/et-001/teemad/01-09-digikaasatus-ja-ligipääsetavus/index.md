@@ -1,0 +1,165 @@
+# Teema 1.9 — Digikaasatus ja ligipääsetavus
+
+**Tervishoius ja hoolekandes pole mõnda inimest välistav digiteenus neutraalne tehniline valik — see hoiab abi tagasi just neilt, kes seda sageli kõige rohkem vajavad, seega on kaasatus ja ligipääsetavus kliinilise ohutuse, õigluse ja avalikkuse usalduse küsimused, mitte valikuline lihv.**
+
+## Miks see tervishoius ja hoolekandes oluline on
+
+Enamikus sektorites kaotab ligipääsmatu veebisait müügi. Tervishoius ja hoolekandes võib see tähendada, et inimene jätab sõeluuringu kutse vahele, ei saa broneerida kiiret vastuvõttu, ei mõista oma koju saatmise juhiseid või ei näe ravimihoiatust, mis oleks ta ohutuna hoidnud. Digitaalne tõrjutus pole siin ebamugavus; see on tee kahjule ja ebavõrdsuse suurenemisele, mida pakutakse avalike vahenditega seadusjärgse kohustuse alusel.
+
+Inimesed, kes on kõige tõenäolisemalt digitaalselt tõrjutud — eakad, puudega inimesed, vaesuses elavad inimesed, madala lugemisoskusega inimesed, inimesed, kelle emakeel pole inglise keel, inimesed halva ühendusega piirkondades —, on väga sageli needsamad inimesed, kes kannavad suurimat haigustaaka. See on teema ebamugav tuum: digitaalne tõrjutus kattub peaaegu täpselt tervise ebavõrdsusega. Kui digiteerite teenuse ilma kavata nende jaoks, kes ei saa digiteed kasutada, võite aktiivselt suunata ressursse ja tähelepanu juba parimini teenindatute poole ning nimetada seda edusammuks — „pöördhoolduse seadus“ uues meediumis.
+
+Ligipääsetavus on ka õiguslik kohustus, mitte viisakus. Ühendkuningriigi avaliku sektori asutused peavad täitma seaduses sätestatud ligipääsetavusstandardeid ning tervishoiu- ja hoolekandeorganisatsioonidel on täiendavad seadusjärgsed kohustused vastata puudega patsientide ja lähedaste suhtlusvajadustele. Digiteenustele juurdepääs on üha enam iseenesest *tervise laiem määraja* — ühendus, seade ja nende kasutamise enesekindlus kujundavad nüüd, kas inimene abini üldse jõuab. Kaasatuse käsitlemine lisandina on see, kuidas organisatsioonid satuvad vastuollu seaduse, usalduse ja oma õigluslubadustega. Kaasatus ja ligipääsetavus tuleb kavandada sisse esimesest avastusvestlusest (vt Teema 3.4 — Avastusetapid) ja mõõta esmaklassilise tulemusena (vt Teema 10.0 — Eesmärgid ja võtmetulemused (OKR)).
+
+## Põhimõisted
+
+**[Digilõhe](https://en.wikipedia.org/wiki/Digital_divide) ja digitaalne tõrjutus.** Digilõhe on lõhe nende vahel, kes saavad digitehnoloogiat kasutada, ja nende vahel, kes ei saa. Digitaalset tõrjutust ajendab tavaliselt viis üksteisega seotud tegurit: ligipääs (seade ja usaldusväärne ühendus), taskukohasus (andmemaht ja riistvara maksavad raha), oskused (enesekindlus ja võime digivahendeid kasutada), motivatsioon ja usaldus (usk, et digi on turvaline ja väärtuslik) ning disain (kas teenus on üldse kasutatav). Inimest tõrjub harva üksainus tegur; väikese sissetulekuga eakas inimene maapiirkonnas halva lairibaühendusega seisab silmitsi mitmega korraga, mistõttu lihtsustatud lahendused ei toimi.
+
+**Kes on tõrjutud, ja õigluse seos.** Tõrjutus koondub vanuse, puude, sissetuleku ja vaesuse, lugemisoskuse, keele ja ühenduvuse järgi. Kuna needsamad tunnused ennustavad halvemat tervist, süvendab digitaalne tõrjutus olemasolevaid [tervise õigluse](https://en.wikipedia.org/wiki/Health_equity) lünki. Vajalik mõttemuutus on lõpetada „digitaalse ligipääsu“ käsitlemine taustateenusena ja hakata käsitlema seda kui üht [tervise sotsiaalset määrajat](https://en.wikipedia.org/wiki/Social_determinants_of_health) — tegurit, mis kujundab terviseväljundeid sama kindlalt kui eluase või sissetulek.
+
+**Core20PLUS5.** NHS Englandi Core20PLUS5 on riiklik raamistik tervise ebavõrdsuse vähendamiseks. See keskendub jõupingutused rahvastiku kõige ilmajäetumale 20%-le („Core20“), pluss kohalikult tuvastatud kaasatavatele rühmadele, kellel on halvem ligipääs või tulemused („PLUS“), ning viiele erilist tähelepanu pälvivale kliinilisele valdkonnale. See annab valmis läätse küsimiseks, *keda teie teenus alt veab*, ning ühise sõnavara kliiniliste ja rahvatervise kolleegidega, et suunata kaasatustööd sinna, kus ebavõrdsus on suurim.
+
+**[Veebi ligipääsetavus](https://en.wikipedia.org/wiki/Web_accessibility) ja WCAG 2.2.** Veebi ligipääsetavus on praktika, mis eemaldab tõkked, mis takistavad puudega inimestel digiteenuseid kasutada. Tunnustatud tehniline standard on [Web Content Accessibility Guidelines](https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines) (WCAG), praegu versioon 2.2, mis on korraldatud nelja põhimõtte ümber — sisu peab olema tajutav, kasutatav, arusaadav ja töökindel — kolmel vastavustasemel: A, AA ja AAA. Ühendkuningriigi avaliku sektori teenustelt oodatakse WCAG 2.2 taseme AA täitmist.
+
+**2018. aasta avaliku sektori asutuste ligipääsetavuse määrused.** Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018 muudavad WCAG-nõuetele vastavuse enamiku avaliku sektori veebisaitide ja rakenduste õiguslikuks nõudeks ning nõuavad avaldatud ja täpset ligipääsetavusteadet. See kehtib kõrvuti 2010. aasta võrdõiguslikkuse seaduse (Equality Act 2010) kohustusega teha mõistlikke kohandusi. Ligipääsetavus on õigusliku tagajärjega vastavuspõrand, mitte ihaldus.
+
+**Ligipääsetava teabe standard (Accessible Information Standard).** NHS-i Accessible Information Standard (andmestandardi viide DCB1605) on kohustuslik standard, mis nõuab tervishoiu- ja täiskasvanute hoolekandeteenuse osutajatelt puude, kahjustuse või meeleorgani kaotusega patsientide, teenusekasutajate ja lähedaste teabe- ja suhtlusvajaduste tuvastamist, kirjapanemist, märgistamist, jagamist ja täitmist — näiteks teabe pakkumist lihtsalt loetavas vormis (easy-read), punktkirjas, suurtrükis või Briti viipekeele tõlgi kaudu. See on seadusjärgne kohustus, mitte juhis.
+
+**[Kaasav disain](https://en.wikipedia.org/wiki/Inclusive_design) ja [universaalne disain](https://en.wikipedia.org/wiki/Universal_design).** Universaalne disain püüab muuta tooted võimalikult paljudele kasutatavaks ilma kohandamiseta; kaasav disain on protsess, kus tahtlikult kavandatakse koos nendega ja nende jaoks, kes on tavaliselt tõrjutud, põhimõttel, et servade jaoks lahendamine parandab teenust kõigile — „äärekivilõike efekt“.
+
+**[Abitehnoloogia](https://en.wikipedia.org/wiki/Assistive_technology).** Abitehnoloogiad — ekraanilugejad, suurendajad, häälsisend, lülitusjuurdepääs, alternatiivsed klaviatuurid — on viis, kuidas paljud puudega inimesed digiteenuseid kasutavad. Ligipääsetav disain on see, mis laseb neil tehnoloogiatel toimida; ligipääsmatu liides rikub need vaikselt.
+
+**Abistatud digi ja võrguvälised teed.** „Abistatud digi“ kirjeldab tuge inimestele, kes ei saa digiteenust iseseisvalt kasutada — telefoni teel, isiklikult, koolitatud abilise kaudu või vahendaja abil. Võrguvälised ja analoogteed (post, telefon, silmast silma) pole kõrvaldamist vääriv pärandvõlg; mõne inimese jaoks on need ainus ohutu tee abini. Käsitlege neid esmaklassiliste kanalitena oma teenustasemetega.
+
+**[Lihtne keel](https://en.wikipedia.org/wiki/Plain_language), [loetavus](https://en.wikipedia.org/wiki/Readability) ja [tervisealane kirjaoskus](https://en.wikipedia.org/wiki/Health_literacy).** Lihtne keel on kirjutamine, mida lugeja mõistab esimesel lugemisel. Loetavus on mõõdetav — lugemisea valemid hindavad teksti raskust. Tervisealane kirjaoskus on inimese võime leida, mõista ja kasutada terviseteavet; suur osa täiskasvanutest leiab tavalised tervisematerjalid liiga keerukad, nii et selge sisu on ohutusmeede, mitte stiilivalik.
+
+## Head tavad
+
+1. **Kavandage kaasatus avastusest alates, mitte kunagi tagantjärele paigana.** Tooge ligipääsetavus ja kaasatus esimestesse avastusvestlustesse, kasutajauuringutesse ja disainiotsustesse (vt Teema 3.0 — Kasutajauuringud ja teenusedisain ning Teema 3.4 — Avastusetapid). Ligipääsetavuse tagantjärele lisamine valmis tootele on kallim, vähem tõhus ja sageli võimatu ilma uuesti ehitamata. Tehke „keda see võib tõrjuda?“ püsivaks küsimuseks igal disainiülevaatusel.
+
+2. **Täitke WCAG 2.2 taset AA põrandana ja testige päris abitehnoloogiaga.** Käsitlege WCAG 2.2 AA vastavust miinimumina, mitte sihina, ning kontrollige seda nii automaatsete vahenditega *kui ka* käsitsi testides ekraanilugejate, ainult klaviatuuriga navigeerimise ja suurendusega. Automaatsed kontrollijad püüavad ehk kolmandiku probleemidest; ülejäänu vajab inimtestimist, ideaalis puudega kasutajate kaasamisega. Avaldage aus, konkreetne ligipääsetavusteade ja hoidke see ajakohasena, nagu määrused nõuavad.
+
+3. **Täitke Accessible Information Standardit operatiivse tegelikkusena, mitte riiulile jäetud poliitikana.** Tagage, et teie süsteemid suudavad jäädvustada inimese suhtlusvajadused, neid märgistada, jagada seadete vahel ja tegelikult edastada teavet nõutavas vormis — easy-read, suurtrükk, punktkiri, BSL. See on õiguslik kohustus ja ohutusküsimus: kurt patsient, kes ei mõista vastuvõtuaegade muutusi, või õpiraskustega inimene, kellele antakse ainult tihe tekst, on ohus patsient.
+
+4. **Tehke abistatud digi ja võrguvälised teed esmaklassilisteks kanaliteks.** Ressursistage, seirake ja parandage telefoni-, isiklikke ja paberteid sama tõsidusega nagu rakendust. Ärge kunagi kasutuselt kõrvaldage analoogteed, enne kui teil on tõendeid, et kõigil, kes sellele toetusid, on tõeline, testitud alternatiiv. „Vaikimisi digi“ ei tohi kunagi muutuda „ainult digiks“ teenuses, kus tõrjutus tähendab abi kaotamist.
+
+5. **Kirjutage lihtsas keeles ja testige loetavust.** Sihtige tervishoiu- ja hoolekandesisu lugemisvanusele umbes 9–11 aastat, kasutage lühikesi lauseid ja tavalisi sõnu, selgitage või vältige žargooni ning struktureerige sisu nii, et olulisim teave on esimesena. Testige loetavuse vahenditega ja veel parem inimestega, kellel on madal lugemisoskus või inglise keel lisakeelena. Pakkuge easy-read ja tõlgitud versioone seal, kus teie rahvastik neid vajab.
+
+6. **Kasutage Core20PLUS5 kaasatustöö suunamiseks sinna, kus ebavõrdsus on suurim.** Selle asemel et jagada kaasatustööd õhukeselt laiali, kasutage Core20PLUS5 ja kohalikke rahvastikuandmeid, et tuvastada, keda teie teenus alt veab, ning koondage parendus sinna. See seob teie digitaalse teostuse organisatsiooni tervise ebavõrdsuse strateegiaga ja annab kliinilistele ja rahvatervise kolleegidele ühise raami prioriseerimiseks.
+
+7. **Kavandage koos tõrjutud inimestega, mitte ainult nende jaoks.** Värvake uuringu- ja testimisosalisi, kes on eakad, puudega, digiliselt ebakindlad, väikese sissetulekuga või räägivad teisi keeli — inimesi, kes tavaliselt mugavusvalimitest puuduvad — ning makske neile korralikult. Kaaskujundus ja elukogemuse sisend toovad esile tõkked, mida ükski kontrollnimekiri ei ennusta, ning loovad empaatia, mis toetab kaasatustööd tarnesurve all.
+
+8. **Mõõtke kaasatust, mitte ainult keskmisi.** Põhinäitajad peidavad tõrjutust: teenus, mida enamik inimesi kasutab edukalt, võib vaikselt alt vedada just neid rühmi, kes seda kõige rohkem vajavad. Segmenteerige oma andmed tõrjutust ennustavate tunnuste järgi, jälgige iga rühma lõpetamist ja loobumist ning vaadake rühmadevahelist lõhet, mitte ainult keskmist (vt Teema 1.3 — Tõenduspõhised otsused ja Teema 10.0 — Eesmärgid ja võtmetulemused (OKR)).
+
+## Küsimused meeskonnaga arutamiseks
+
+1. **Keda meie teenus praegu tõrjub — ja kas oleme tegelikult vaadanud või rahuldab meid keskmine?**
+   See küsimus sunnib meeskonda mugavatest põhinumbritest nende all oleva jaotuseni. Tervishoius ja hoolekandes on see terav, sest inimesed, keda digiteenus kõige tõenäolisemalt välja lülitab — eakad, puudega, vaesemad, vähem lugemisoskusega, mitte-ingliskeelsed, halvasti ühendatud —, on ebaproportsionaalselt need, kellel on suurimad tervisevajadused, nii et tõrjutus ja ebavõrdsus tugevdavad teineteist. Pinge, mis tuleb esile tuua, on see, et teie andmete segmenteerimine võib paljastada ebamugava tõe, mida tugev üldine lõpetamismäär varjas, ning selle parandamine maksab raha ja aeglustab teekaarti. Vaadake konkreetselt loobumismäärasid vanuserühmade, seadmete, abistatud tee kasutamise ja kõigi teie organisatsiooni Core20PLUS5 alusel jälgitavate kaasatavate rühmade lõikes. Mõelge, kas te üldse kogute andmeid, mida on vaja tõrjutuse nägemiseks, või on teie analüütika disaini poolest pime. Hea aus vastus nimetab konkreetseid rühmi, keda teenus alt veab, tunnistab, kus andmeid teadmiseks puudub, ning kohustub mõõtma rühmadevahelist lõhet, mitte tähistama keskmist.
+
+2. **Kas meie mittedigitaalsed teed on tõeliselt esmaklassilised või näljutame neid vaikselt, et saaksime kuulutada digiedu?**
+   Digitaristmise programme ajendatakse sageli digikasutuse põhjal, mis loob peenikese surve lasta telefoni-, paber- ja silmast silma teedel närtsida — või sulgeda need enne, kui ohutu alternatiiv on olemas. See loeb, sest mõne patsiendi jaoks pole analoogtee eelistus, vaid ainus ohutu viis abini jõuda, ning selle kaotamine võib põhjustada tõelist kahju, samal ajal kui töölaud näitab edu. Arutage ausat kompromissi: mitme kanali hoidmine maksab raha ja vaeva ning on õigustatud väärtus viia nõus kasutajaid tõhusatele digiteedele, kuid „vaikimisi digi“ ei tohi libiseda „ainult digiks“. Vaadake, kas teie võrguvälistel teedel on korralikud teenustasemed, rahastus ja seire või käsitletakse neid pärandvõlana. Uurige, millist tõendusmaterjali vajaksite enne mis tahes tee kasutuselt kõrvaldamist ja kas teil see on. Tugev vastus käsitleb abistatud digi ja võrguvälised kanalid esmaklassiliste teenustena omanike ja standarditega ning seab sõnaselge, tõenduspõhise latt, mis tuleb ületada enne mis tahes tee sulgemist.
+
+3. **Kui ütleme, et täidame oma ligipääsetavuse ja Accessible Information Standardi kohustusi, kas see on testitud tegelikkus või kavatsuse avaldus?**
+   Paljudel organisatsioonidel on ligipääsetavusteade ja Accessible Information Standardile viitav poliitika, kuid praktikas ebaõnnestuvad nad — ekraanilugeja ei tööta broneerimisvoos või kurt patsient saab ikka loetamatu kirja. See küsimus loeb, sest need on õiguslikud kohustused päris tagajärgedega ning sest lõhe paberil vastavuse ja elatud kogemuse vahel on koht, kus patsiente tegelikult kahjustatakse. Pinge on selles, et tõeline kindlus nõuab käsitsi testimist abitehnoloogia ja puudega kasutajatega, registreeritud suhtlusvajaduste jäädvustamist ja nende alusel tegutsemist süsteemide vahel ning pidevat pingutust — kõik see on raskem kui teate ühekordne avaldamine. Uurige üksikasju: millal viimati lõpetas päris ekraanilugeja kasutaja teie põhitee; kas teie süsteemid suudavad suhtlusvajaduse ühest seadest teise märgistada ja jagada; kes vastutab, kui easy-read versiooni pole. Arvestage, et automaatsed ligipääsetavuse vahendid jätavad enamiku probleeme märkamata, nii et roheline automaataruanne tõestab vähe. Hea vastus eristab selgelt seda, mida on testitud päris kasutajate ja abitehnoloogiaga, sellest, mis on pelgalt väidetud, ning võtab lüngad enda kanda plaani ja vastutava omanikuga, mitte rahustava sõnastusega.
+
+4. **Kas kavandame ja testime *koos* tõrjutud inimestega või ainult nende *jaoks* — ja kas oleme valmis selle kaasamise eest maksma?**
+   Tõrjutud kasutaja kuvandit on lihtne ehitada personadest, eeldustest ja kontrollnimekirjadest ning palju raskem on tuua ruumi ekraanilugeja kasutaja, õpiraskustega inimene või inimene, kelle jaoks inglise keel on lisakeel, ning tegutseda selle põhjal, mida nad teile näitavad. See loeb, sest elukogemus toob esile tõkked, mida ükski automaatvahend ega heade kavatsustega disainer ei ennusta, ning sest kaasatustöö kaotab tarnesurve all hoo, kui meeskond pole kohtunud inimestega, keda see puudutab. Pinge on praktiline: tõrjutud osalejate värbamine võtab kauem aega, maksab rohkem, nõuab inimestele nende aja eest korralikku tasu maksmist ja toob mõnikord leide, mis sunnivad sprindi hilises etapis ebamugavale ümbertegemisele. Uurige, kas teie uuringuvalimid ulatuvad kaugemale enesekindlatest, võimekatest, ühendatud kasutajatest, keda on kõige lihtsam leida, ning kas hanke- ja tarneajad jätavad ruumi tõeliseks kaaskujunduseks, mitte sümboolseks konsultatsiooniks. Mõelge, kellel on osalejatasude eelarve ja kas „eelarvet pole“ jätab vaikselt välja inimesed, keda kõige rohkem kuulda vajate. Aus vastus näitab tõrjutud inimesi otsuseid kujundamas, mitte ainult kinnitamas, ning käsitleb nende kaasamist rahastatud korduva praktikana, mitte ühekordse harjutusena.
+
+5. **Kuidas digiteerimine selle teenuse õigluspilti muudab — kas võiksime lõhet suurendada, isegi kui põhinäitaja paraneb?**
+   Teenuse digiteerimine jaotab ümber vaeva, tähelepanu ja mugavuse ning harva teeb seda neutraalselt: inimesed, kes uue digitee kiiremini omaks võtavad, on sageli juba parimini teenindatud, nii et teenus võib keskmiselt paraneda, samal ajal kui kõige tõrjutumad jäävad veelgi maha. See on „pöördhoolduse seadus“ uues meediumis ning tervishoius ja hoolekandes kattub see peaaegu täpselt olemasoleva tervise ebavõrdsusega, mistõttu väärib see sõnaselget kontrolli, mitte optimistlikku eeldust. Kompromiss, mida nimetada, on see, et tõhususe ja kokkuhoiu, mis digiprogrammi õigustavad, on tõelised, kuid nende kättesaamine võib tähendada ressursside äravõtmist aeglasematelt ja kallimatelt teedelt, mis hoiavad kõige tõrjutumaid abiga ühenduses. Vaadake oma rahvastikku konkreetselt Core20PLUS5 ja kohalike andmete kaudu: millistel kohortidel on suurim vajadus, kuidas nad praegu teenuseni jõuavad ja mis nendega uue disaini all juhtub. Küsige, kas teie edumõõdik on „rohkem inimesi kasutab digi“ või „ükski rühm pole halvemas olukorras ja kõige tõrjutumad paranevad“ — need kaks võivad osutada vastassuundades. Hea vastus seab õigluse algusest peale sõnaselgeks disainieesmärgiks, modelleerib mõju kõige tõrjutumatele enne ehitamist ning kohustub seirama lõhet pärast kasutuselevõttu, mitte eeldama, et digiteerimine tõstab kõiki.
+
+6. **Kui digitaalsed ja mittedigitaalsed eelarved konkureerivad, kuidas otsustame — ja kes vastutab inimeste eest, keda kärbe tõrjuks?**
+   Kaasatus on lõppkokkuvõttes ressursiotsus ja seda tehakse tavaliselt kaudselt, selle kaudu, kuhu raha ja juhtkonna tähelepanu voolab, mitte sõnaselge ja omatud valiku kaudu. See loeb, sest abistatud digi ja võrguvälised teed, mis kaitsevad kõige tõrjutumaid, on kõige lihtsam rida kärpida, kui eelarved pingestuvad, ning nende kasutajad on sageli need, kes suudavad kõige vähem valjult või nähtavalt kaevata. Tegelik pinge on see, et iga nael, mis kulub telefoni- või paberitee hoidmisele, on nael, mis ei lähe uuele digivõimekusele, ning programmi kokkuhoiujuhtum sõltub sageli nende teede lõpuks vähendamisest — seega on kärpesurve struktuurne, mitte juhuslik. Uurige, kas kaasatusel on nimeline kõrgem omanik tegeliku eelarvevolitusega, kas kaasatuse mõõdikud jõuavad juhatuseni koos finants- ja kliiniliste näitajatega ning kas keegi vastutab ametlikult, kui kärbe tõrjub uuesti rühma, kelleni jõudmiseks on organisatsioon seadusjärgselt kohustatud. Mõelge, kuidas kavandatud kokkuhoidu uuritaks: kas on õigluse mõju hinnang või arvestatakse number lihtsalt sisse. Aus vastus paneb tõrjutute eest vastutuse konkreetsele kõrgemale isikule, teeb kompromissi nähtavaks tasandil, kus raha jaotatakse, ning keeldub käsitlemast kaasatuse rahastust valikulise lisana, mida rüüstata, kui ajad on rasked.
+
+## Praktikas: näide tervishoiust ja hoolekandest
+
+Integreeritud hooldussüsteem (ICS) võtab kasutusele uue veebitee, kus patsiendid saavad broneerida ja hallata ambulatoorseid vastuvõtte, eesmärgiga vähendada broneerimismeeskondadele tehtavate kõnede mahtu ja vähendada vahelejäänud vastuvõtte. Esimene äriplaan on raamitud täielikult digikasutuse ja kõnekeskuse kokkuhoiu ümber.
+
+Digikaasatuse juht sekkub varakult, avastuse ajal. Ta vastendab ambulatoorse rahvastiku Core20PLUS5-ga ja leiab, et suur osa kõrgeima vajadusega patsientidest on eakad, elavad kõige ilmajäetumates naabruskondades või omavad Accessible Information Standardi alusel registreeritud suhtlusvajadust. Ta raamib edumõõdiku ümber: mitte „veebis tehtud broneeringute protsent“, vaid „ükski rühm pole halvemas olukorras kui enne ja kõige tõrjutumad rühmad paranevad“. Kasutajauuring värbab sihilikult eakaid patsiente, pimedat meest, kes kasutab ekraanilugejat, õpiraskustega naist ja peret, kes räägib kodus sylheti keelt, makstes neile nende aja eest.
+
+Uuring on kainestav. Prototüübi broneerimisvoog laguneb ainult klaviatuuriga navigeerimisel; kinnituskiri on kirjutatud lugemisvanusele, mis on kaugelt üle enamiku patsientide oma; puudub igasugune tee inimesele, kes ei saa rakendust kasutada. Meeskond parandab voo, et see vastaks WCAG 2.2 tasemele AA, kontrollituna käsitsi testides sama abitehnoloogiaga, mida päris patsiendid kasutavad. Sisudisainerid kirjutavad kirjad ümber lihtsas keeles, loetavust testides, ning need on saadaval easy-read ja tõlgitud versioonides, suhtlusvajaduse lipud kantakse edasi jagatud loost. Otsustavalt ei kärbita telefonitee, vaid seda *tugevdatakse*: see rahastatakse, saab teenindusstandardi ja töötajad, kes aitavad inimesi, kes ei saa või ei taha digiteed kasutada.
+
+Kasutuselevõtul segmenteerib töölaud broneerimise edukuse ja vastuvõtul käimise vanuse, ilmajäetuse detsiili, suhtlusvajaduse ja kanali järgi ning jälgib rühmadevahelist lõhet. Kolm kuud hiljem on digikasutus noorte patsientide seas terve ja — kõige olulisem näitaja — kõige ilmajäetuma kohordi vastuvõtul käimine on püsinud stabiilsena, mitte langenud, sest telefonitee võttis vastu need, kes ei saanud digisse minna. Kui juhatuse liige küsib, miks telefoniliine kokkuhoiu saamiseks ei suletud, osutab kaasatuse juht segmenteeritud andmetele: nende sulgemine oleks uuesti tõrjunud just need patsiendid, kelleni jõudmiseks ICS on seadusjärgselt kohustatud.
+
+## Sektorivaated
+
+### Iduettevõte
+
+Väikesel digitervise ettevõttel on kõige teravam kaasatuse kompromiss: ligipääsetavus ja abistatud teed maksavad nappi insenerivaeva ja tegutsemisaega ning kiireim tee demoni on kavandada enesekindlatele, võimekatele, ingliskeelsetele kasutajatele uutel telefonidel. Seiske sellele vastu. Ehitage WCAG 2.2 AA vastavus ja lihtne keel sisse esimesest sprindist, sest hilisem tagantjärele paikamine on palju kallim ja sest NHS-i ostjad nõuavad üha enam ligipääsetavuse tõendeid Digital Technology Assessment Criteria (DTAC) kaudu. Väikesed meeskonnad saavad ikkagi odavalt värvata käputäie puudega ja digiliselt tõrjutud testijaid ning selle varakult tegemine on ainus suurima mõjuga kaasatusinvesteering, mida iduettevõte saab teha. Käsitlege ausat ligipääsetavusteadet ja selget plaani tõrjutute jaoks müügivarana, mitte koormana.
+
+### Väikeettevõte
+
+Väljakujunenud väikesel teenuseosutajal — perearstipraksisel, kogukonnaapteegil, hooldekodul, koduhooldusasutusel, ühe asukohaga kliinikul või iduettevõtte etapi ületanud väikesel tervisetehnoloogia tarnijal — on samad ligipääsetavuse ja Accessible Information Standardi kohustused kui suurel haiglaühendusel, kuid päris patsiendid ja peaaegu mingit eraldi digi- või IT-võimekust nende täitmiseks. Praktiline risk on, et kaasatus kukub lünka valmisveebisaidi, broneerimisvidina ja tarnija patsiendirakenduse vahele, mida keegi kohapeal pole kunagi ekraanilugejaga testinud ega lugemisea suhtes kontrollinud. Kuna raha on napp ja tegevus käib, on taskukohased käigud nõuda ligipääsetavuse ja suhtlusvajaduse toe sõnaselgelt tarnijate valiku tingimustena (DTAC-laadsete küsimustega), parandada käputäis suure liiklusega materjale — vastuvõtukirjad, nõusolekuvormid, mis tahes veebiteenuse esiuks — lihtsas keeles ja ligipääsetavates vormides ning hoida telefoni- ja isiklikud teed tõeliselt avatuna, mitte kõrvale lükatuna. Patsiendi suhtlusvajaduse registreerimine ja austamine on õiguslik kohustus, mille väike teenuseosutaja saab täita distsiplineeritud protsessiga isegi ilma tehnoloogiata. Mõttemuutus on käsitleda kaasatust väikese hulga vaieldamatute alustena, mis on põimitud hankesse ja igapäevarutiini, mitte projektina, mida organisatsioonil pole töötajaid läbi viia.
+
+### Suurorganisatsioon
+
+NHS-i haiglaühendus või ICS tegutseb mastaabis, kus tõrjutus muutub rahvastiku tasandi õigluse tõrkeks ja õiguslikuks riskiks ning kus pärandsüsteemid ja killustunud andmed teevad suhtlusvajaduste jäädvustamise ja jagamise seadete vahel tõeliselt raskeks. Suurorganisatsiooni väljakutse on institutsionaalne: ligipääsetavus ja Accessible Information Standard jäävad kellelegi omada, võrguvälised teed jäetakse digisihtide täitmiseks vaikselt rahastamata ja kaasatus muutub poliitikaks, mida keegi ei operatsionaliseeri. Parandus on anda kaasatusele vastutav kõrgem omanik, ühendada Core20PLUS5 portfelli prioriseerimisega, nõuda ligipääsetavuse testimist igas tarne elutsüklis (vt Teema 3.5 — Tarne elutsüklid) ning raporteerida kaasatuse mõõdikuid juhatusele koos finants- ja kliiniliste näitajatega. Mastaap on ka vara: suurorganisatsioonil on rahvastikuandmed tõrjutuse korralikuks mõõtmiseks, kui ta otsustab vaadata.
+
+### Avalik sektor
+
+Riiklik asutus — NHS England, Department of Health and Social Care, detsentraliseeritud valitsus — kehtestab standardid ja kohustused, mida teised peavad täitma, nii et selle töövõtted kujundavad kaasatust kogu süsteemis: WCAG ootused, Accessible Information Standard, Core20PLUS5 ja ligipääsetavuse määrused on rahvastiku mastaabis õigluse vahendid. Selle otsused pälvivad õiguslikku, parlamentaarset ja avalikku tähelepanu, nii et läbipaistvus selle suhtes, kus teenused endiselt inimesi tõrjuvad, on kohustus, mitte viisakus. Selle mastaabi eripärane risk on digitee riiklik kohustuslikuks tegemine ilma abistatud ja võrguväliseid teid rahastamata, mis muudavad selle ohutuks, kinnistades seeläbi miljonite tõrjutuse ühe poliitikaga. Parandus on proportsionaalsed, hästi ressursistatud standardid, avaldatud kaasatusandmed ja kindel põhimõte, et ükski riiklik digiteenus ei lähe käiku ilma testitud ja rahastatud teeta nende jaoks, kes seda kasutada ei saa.
+
+## Levinud ebaõnnestumise mustrid
+
+- **Ligipääsetavuse tagantjärele paikamine.** Ligipääsetavuse külge poogitamine pärast ehitamist, kui see on kallis ja sageli võimatu. Vastumeede: kavandage sisse avastusest alates ja testige pidevalt.
+- **Vaikimisi digi muutub ainult digiks.** Telefoni- ja paberteede sulgemine enne ohutu alternatiivi olemasolu. Vastumeede: käsitlege võrguvälised teed esmaklassilistena; nõudke tõendeid enne mis tahes sulgemist.
+- **Vastavusteater.** Ligipääsetavusteade ja poliitika, ilma et selle taga oleks päris testimist. Vastumeede: käsitsi testimine abitehnoloogia ja puudega kasutajatega; ausad teated.
+- **Keskmised, mis peidavad tõrjutust.** Tugev üldmõõdik, mis varjab ebaõnnestumist rühmades, kes abi kõige rohkem vajavad. Vastumeede: segmenteerige ja jälgige rühmadevahelist lõhet, mitte keskmist.
+- **Mugavusvalimi uuring.** Testimine ainult enesekindlate, võimekate, ingliskeelsete kasutajatega. Vastumeede: värvake ja makske tõrjutud osalejatele sihilikult.
+- **Žargoon ja tihe sisu.** Kirjutamine üle rahvastiku tervisealase kirjaoskuse, põhjustades ohutusvigu. Vastumeede: lihtne keel, loetavuse testimine, easy-read ja tõlgitud versioonid.
+- **Accessible Information Standard riiulil.** Suhtlusvajaduste registreerimine, kuid nende jagamata ja täitmata jätmine. Vastumeede: operatsionaliseerige jäädvustamine, märgistamine, jagamine ja edastamine.
+
+## Küpsusmudel
+
+| Mõõde | Algatamine | Arendamine | Standardimine | Juhtimine | Orkestreerimine |
+|---|---|---|---|---|---|
+| Ligipääsetavus | Juhuslik; sagedased WCAG tõrked | Ainult automaatkontrollid | WCAG 2.2 AA kontrollitud käsitsi ja abitehnoloogia testimisega | Vastavust jälgitakse KPI-na; regressioonid püütakse kinnitatud, auditeeritud testivärava abil | Puudega kasutajad põimitud pidevasse testimisse; probleemid harvad ja kiiresti parandatud |
+| Mittedigitaalsed teed | Suletakse digisihtide täitmiseks | Hoitakse, kuid hooletusse jäetud | Esmaklassilised kanalid teenustasemetega | Teenustasemeid mõõdetakse ja raporteeritakse; tulemuslikkust juhitakse sihtide vastu | Aktiivselt parandatud; sulgemised ainult ohutu alternatiivi tõendamisel |
+| Accessible Information Standard | Ei täideta | Vajadused registreeritud, mitte jagatud | Jäädvustatud, märgistatud, jagatud ja edastatud seadete lõikes | Vastavust auditeeritakse mõõdikutega; edastustõrkeid logitakse ja juhitakse sulgemiseni | Täielikult põimitud ja auditeeritud; tõrkeid jälgitakse ja suletakse |
+| Sisu | Žargoon, kõrge lugemisvanus | Mõningane lihtsa keele pingutus | Lihtne keel + loetavus testitud; easy-read saadaval | Lugemisvanust ja vormide katvust mõõdetakse standardite vastu ning juhitakse | Kaaskujundatud madala lugemisoskuse ja EAL-kasutajatega; vaikimisi mitmekeelne |
+| Mõõtmine | Ainult põhikeskmised | Mõningane segmenteerimine | Mõõdikud segmenteeritud tõrjutustegurite järgi; lüngad jälgitud | Lünki juhitakse sõnaselgete sihtide vastu nimeliste omanike ja korrapärase ülevaatusega | Kaasatuse sihid OKR-ides; lõhe sulgemist juhitakse aktiivselt |
+
+## Kontrollnimekiri
+
+- [ ] Kaasatust ja ligipääsetavust arvestatakse avastusest alates, mitte ei paigata tagantjärele.
+- [ ] Teenus vastab WCAG 2.2 tasemele AA, kontrollituna käsitsi ja abitehnoloogiaga testimisega, ning kehtib ajakohane aus ligipääsetavusteade.
+- [ ] Suhtlusvajadused jäädvustatakse, märgistatakse, jagatakse ja täidetakse Accessible Information Standardi kohaselt.
+- [ ] Abistatud digi ja võrguvälised teed on rahastatud, seiratud ja käsitletud esmaklassiliste kanalitena.
+- [ ] Sisu on lihtsas keeles, loetavuse poolest testitud, vajadusel easy-read ja tõlgitud versioonidega.
+- [ ] Core20PLUS5 ja kohalikke andmeid kasutatakse kaasatustöö suunamiseks sinna, kus ebavõrdsus on suurim.
+- [ ] Uuringud ja testimine hõlmavad sihilikult tõrjutud osalejaid ning neile makstakse.
+- [ ] Mõõdikud on segmenteeritud tõrjutustegurite järgi ning jälgitakse rühmadevahelist lõhet, mitte ainult keskmist.
+- [ ] Ühtegi digiteed ei kõrvaldata kasutuselt ilma tõendita, et kõigil sellele toetujatel on ohutu alternatiiv.
+- [ ] Kaasatust omab vastutav kõrgem juht ja sellest raporteeritakse juhatusele.
+
+## Peamised allikad
+
+- NHS England — *Core20PLUS5* (lähenemine tervishoiu ebavõrdsuse vähendamiseks).
+- NHS England — *Accessible Information Standard (DCB1605)*.
+- World Wide Web Consortium (W3C) — *Web Content Accessibility Guidelines (WCAG) 2.2*.
+- GOV.UK — *Understanding accessibility requirements for public sector bodies* (Public Sector Bodies Accessibility Regulations 2018).
+- NHS Digital Service Manual — ligipääsetavuse, kaasava disaini ja sisu juhised.
+- GOV.UK Service Manual (GDS) — *Making your service accessible* ja *assisted digital support*.
+- Good Things Foundation — uuringud digitaalse kaasatuse ja digilõhe kohta.
+- Equality Act 2010 — kohustus teha mõistlikke kohandusi.
+
+## Viited
+
+1. Digital divide — Wikipedia — https://en.wikipedia.org/wiki/Digital_divide
+2. Health equity — Wikipedia — https://en.wikipedia.org/wiki/Health_equity
+3. Social determinants of health — Wikipedia — https://en.wikipedia.org/wiki/Social_determinants_of_health
+4. Web accessibility — Wikipedia — https://en.wikipedia.org/wiki/Web_accessibility
+5. Web Content Accessibility Guidelines — Wikipedia — https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines
+6. Inclusive design — Wikipedia — https://en.wikipedia.org/wiki/Inclusive_design
+7. Universal design — Wikipedia — https://en.wikipedia.org/wiki/Universal_design
+8. Assistive technology — Wikipedia — https://en.wikipedia.org/wiki/Assistive_technology
+9. Plain language — Wikipedia — https://en.wikipedia.org/wiki/Plain_language
+10. Readability — Wikipedia — https://en.wikipedia.org/wiki/Readability
+11. Health literacy — Wikipedia — https://en.wikipedia.org/wiki/Health_literacy
+12. Core20PLUS5 (adults) – reducing healthcare inequalities — NHS England — https://www.england.nhs.uk/about/equality/equality-hub/national-healthcare-inequalities-improvement-programme/core20plus5/
+13. Accessible Information Standard (DCB1605) — NHS England — https://www.england.nhs.uk/about/equality/equality-hub/patient-equalities-programme/equality-frameworks-and-information-standards/accessibleinfo/
+14. Web Content Accessibility Guidelines (WCAG) 2.2 — World Wide Web Consortium (W3C) — https://www.w3.org/TR/WCAG22/
+15. Understanding accessibility requirements for public sector bodies — GOV.UK — https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps
+16. The Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018 — legislation.gov.uk — https://www.legislation.gov.uk/uksi/2018/952/contents/made
+17. NHS Digital Service Manual — accessibility and inclusive design — NHS England — https://service-manual.nhs.uk/accessibility
+18. Making your service accessible: an introduction — GOV.UK Service Manual — https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction
+19. Equality Act 2010 — legislation.gov.uk — https://www.legislation.gov.uk/ukpga/2010/15/contents
