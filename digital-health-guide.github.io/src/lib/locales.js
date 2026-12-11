@@ -61,7 +61,8 @@ export const LOCALES = [
 	{ slug: 'cy-ar', label: 'Cymraeg - Ariannin', hreflang: 'cy-AR' },
 	{ slug: 'de-de', label: 'Deutsch - Deutschland', hreflang: 'de-DE' },
 	{ slug: 'de-at', label: 'Deutsch - Österreich', hreflang: 'de-AT' },
-	{ slug: 'da-dk', label: 'Dansk - Danmark', hreflang: 'da-DK' }
+	{ slug: 'da-dk', label: 'Dansk - Danmark', hreflang: 'da-DK' },
+	{ slug: 'fr-be', label: 'Français - Belgique', hreflang: 'fr-BE' }
 ];
 
 export const DEFAULT_LOCALE = 'en-gb';

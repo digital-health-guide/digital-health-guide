@@ -1332,6 +1332,7 @@ const TABLES = {
 	'es-es': es,
 	'es-mx': es,
 	'fr-001': fr,
+	'fr-be': fr,
 	'fr-ca': fr,
 	'fr-fr': fr,
 	'hi-001': hi,

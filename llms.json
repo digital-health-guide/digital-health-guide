@@ -21604,6 +21604,438 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "fr-be",
+   "label": "Français - Belgique",
+   "home": "https://digital-health-guide.github.io/fr-be/",
+   "parts": [
+    {
+     "number": "1",
+     "title": "Fondations",
+     "topics": [
+      {
+       "number": "1.0",
+       "title": "Façons de travailler dans la santé et l'action sociale numériques",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-00-introduction/"
+      },
+      {
+       "number": "1.1",
+       "title": "Le modèle opérationnel",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-01-mod%C3%A8le-op%C3%A9rationnel/"
+      },
+      {
+       "number": "1.2",
+       "title": "Stratégie numérique et feuille de route",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-02-strat%C3%A9gie-num%C3%A9rique-feuille-de-route/"
+      },
+      {
+       "number": "1.3",
+       "title": "Décisions fondées sur les preuves",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-03-d%C3%A9cisions-fond%C3%A9es-sur-les-preuves/"
+      },
+      {
+       "number": "1.4",
+       "title": "Rapports de risque",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-04-rapports-de-risque/"
+      },
+      {
+       "number": "1.5",
+       "title": "Paysage réglementaire et conformité",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-05-r%C3%A9glementation-conformit%C3%A9/"
+      },
+      {
+       "number": "1.6",
+       "title": "Sécurité clinique et gestion des risques",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-06-s%C3%A9curit%C3%A9-clinique/"
+      },
+      {
+       "number": "1.7",
+       "title": "Gouvernance de l'information, protection des données et cybersécurité",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-07-gouvernance-information-cybers%C3%A9curit%C3%A9/"
+      },
+      {
+       "number": "1.8",
+       "title": "Éthique des données, consentement et confiance publique",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-08-%C3%A9thique-donn%C3%A9es-consentement-confiance/"
+      },
+      {
+       "number": "1.9",
+       "title": "Inclusion numérique et accessibilité",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-09-inclusion-num%C3%A9rique-accessibilit%C3%A9/"
+      },
+      {
+       "number": "1.10",
+       "title": "Protection des personnes dans les services numériques",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/01-10-protection-services-num%C3%A9riques/"
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Gérer le flux de travail",
+     "topics": [
+      {
+       "number": "2.0",
+       "title": "Réception du travail",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/02-00-r%C3%A9ception-du-travail/"
+      },
+      {
+       "number": "2.1",
+       "title": "Triage du travail",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/02-01-triage-du-travail/"
+      },
+      {
+       "number": "2.2",
+       "title": "Priorisation du travail",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/02-02-priorisation-du-travail/"
+      }
+     ]
+    },
+    {
+     "number": "3",
+     "title": "Le cycle de vie de la livraison",
+     "topics": [
+      {
+       "number": "3.0",
+       "title": "Recherche utilisateur et conception de service",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-00-recherche-utilisateur-conception-de-services/"
+      },
+      {
+       "number": "3.1",
+       "title": "Conception de contenu et littératie en santé",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-01-conception-de-contenu-litt%C3%A9ratie-en-sant%C3%A9/"
+      },
+      {
+       "number": "3.2",
+       "title": "Systèmes de conception et prototypage",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-02-syst%C3%A8mes-de-conception-prototypage/"
+      },
+      {
+       "number": "3.3",
+       "title": "Services numériques destinés aux patients et citoyens",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-03-services-patients-citoyens/"
+      },
+      {
+       "number": "3.4",
+       "title": "Phases de découverte",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-04-phases-de-d%C3%A9couverte/"
+      },
+      {
+       "number": "3.5",
+       "title": "Cycles de vie de livraison",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-05-cycles-de-vie-de-livraison/"
+      },
+      {
+       "number": "3.6",
+       "title": "DevOps et excellence en ingénierie",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-06-devops-excellence-d-ing%C3%A9nierie/"
+      },
+      {
+       "number": "3.7",
+       "title": "Tests et assurance qualité",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-07-tests-assurance-qualit%C3%A9/"
+      },
+      {
+       "number": "3.8",
+       "title": "Gestion de service et opérations en production",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-08-gestion-de-service-op%C3%A9rations/"
+      },
+      {
+       "number": "3.9",
+       "title": "Continuité d'activité et reprise après sinistre",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-09-continuit%C3%A9-d-activit%C3%A9-reprise-apr%C3%A8s-sinistre/"
+      },
+      {
+       "number": "3.10",
+       "title": "Préparation, résilience et réponse aux urgences",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-10-pr%C3%A9paration-r%C3%A9ponse-aux-urgences/"
+      },
+      {
+       "number": "3.11",
+       "title": "Télésanté, consultation à distance et services virtuels",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/03-11-t%C3%A9l%C3%A9sant%C3%A9-services-virtuels/"
+      }
+     ]
+    },
+    {
+     "number": "4",
+     "title": "Technologie, architecture et données",
+     "topics": [
+      {
+       "number": "4.0",
+       "title": "Architecture technique, cloud et systèmes hérités",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-00-architecture-technique-cloud-h%C3%A9ritage/"
+      },
+      {
+       "number": "4.1",
+       "title": "Plateformes et services partagés",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-01-plateformes-services-partag%C3%A9s/"
+      },
+      {
+       "number": "4.2",
+       "title": "Gestion des identités et des accès",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-02-gestion-des-identit%C3%A9s-et-acc%C3%A8s/"
+      },
+      {
+       "number": "4.3",
+       "title": "Interopérabilité et normes de données",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-03-interop%C3%A9rabilit%C3%A9-normes-de-donn%C3%A9es/"
+      },
+      {
+       "number": "4.4",
+       "title": "Dispositifs connectés, IoT et ingénierie clinique",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-04-appareils-connect%C3%A9s-iot/"
+      },
+      {
+       "number": "4.5",
+       "title": "Données, analytique et gestion de la santé des populations",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-05-donn%C3%A9es-analytique-sant%C3%A9-population/"
+      },
+      {
+       "number": "4.6",
+       "title": "Dossiers patients électroniques et systèmes cliniques",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-06-dossiers-de-sant%C3%A9-%C3%A9lectroniques/"
+      },
+      {
+       "number": "4.7",
+       "title": "Aide à la décision clinique et informatique clinique",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-07-aide-%C3%A0-la-d%C3%A9cision-clinique/"
+      },
+      {
+       "number": "4.8",
+       "title": "Prescription électronique et gestion des médicaments",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-08-prescription-%C3%A9lectronique-m%C3%A9dicaments/"
+      },
+      {
+       "number": "4.9",
+       "title": "Qualité des données et gestion des données de référence",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-09-qualit%C3%A9-des-donn%C3%A9es-mdm/"
+      },
+      {
+       "number": "4.10",
+       "title": "Environnements de données sécurisés et accès aux données de recherche",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-10-environnements-de-donn%C3%A9es-s%C3%A9curis%C3%A9s/"
+      },
+      {
+       "number": "4.11",
+       "title": "Génomique et données de médecine de précision",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/04-11-g%C3%A9nomique-m%C3%A9decine-de-pr%C3%A9cision/"
+      }
+     ]
+    },
+    {
+     "number": "5",
+     "title": "Modes de livraison",
+     "topics": [
+      {
+       "number": "5.0",
+       "title": "Travail piloté par le produit",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/05-00-travail-pilot%C3%A9-par-le-produit/"
+      },
+      {
+       "number": "5.1",
+       "title": "Travail piloté par le projet",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/05-01-travail-pilot%C3%A9-par-le-projet/"
+      },
+      {
+       "number": "5.2",
+       "title": "Travail piloté par le programme",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/05-02-travail-pilot%C3%A9-par-le-programme/"
+      },
+      {
+       "number": "5.3",
+       "title": "Gestion de portefeuille de projets d'entreprise (EPPM)",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/05-03-gestion-de-portefeuille-eppm/"
+      },
+      {
+       "number": "5.4",
+       "title": "Planification des ressources d'entreprise (ERP)",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/05-04-planification-des-ressources-erp/"
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "title": "Argent, valeur et gouvernance",
+     "topics": [
+      {
+       "number": "6.0",
+       "title": "Gestion financière et dossiers d'analyse",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/06-00-gestion-financi%C3%A8re-dossiers-commerciaux/"
+      },
+      {
+       "number": "6.1",
+       "title": "Économie de la santé",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/06-01-%C3%A9conomie-de-la-sant%C3%A9/"
+      },
+      {
+       "number": "6.2",
+       "title": "Réalisation des bénéfices et gestion de la valeur",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/06-02-r%C3%A9alisation-des-b%C3%A9n%C3%A9fices-valeur/"
+      },
+      {
+       "number": "6.3",
+       "title": "Achats et commercial",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/06-03-achats-commercial/"
+      },
+      {
+       "number": "6.4",
+       "title": "Gouvernance et assurance",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/06-04-gouvernance-assurance/"
+      },
+      {
+       "number": "6.5",
+       "title": "Gestion des coûts technologiques et FinOps cloud",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/06-05-co%C3%BBts-technologiques-finops/"
+      },
+      {
+       "number": "6.6",
+       "title": "Gestion des fournisseurs et intégration de services (SIAM)",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/06-06-fournisseurs-siam/"
+      }
+     ]
+    },
+    {
+     "number": "7",
+     "title": "Personnes, équipes et personnel",
+     "topics": [
+      {
+       "number": "7.0",
+       "title": "Structures d'équipe, rôles et responsabilités",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/07-00-structures-d-%C3%A9quipe-r%C3%B4les/"
+      },
+      {
+       "number": "7.1",
+       "title": "Pratiques agiles de livraison et santé des équipes",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/07-01-livraison-agile-sant%C3%A9-d-%C3%A9quipe/"
+      },
+      {
+       "number": "7.2",
+       "title": "Planification des effectifs",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/07-02-planification-main-d-%C5%93uvre/"
+      },
+      {
+       "number": "7.3",
+       "title": "Stratégie des effectifs",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/07-03-strat%C3%A9gie-main-d-%C5%93uvre/"
+      },
+      {
+       "number": "7.4",
+       "title": "Compétences numériques et renforcement des capacités",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/07-04-comp%C3%A9tences-num%C3%A9riques-capacit%C3%A9/"
+      },
+      {
+       "number": "7.5",
+       "title": "Développement des personnes et de l'organisation",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/07-05-personnes-d%C3%A9veloppement-organisationnel/"
+      },
+      {
+       "number": "7.6",
+       "title": "Égalité, diversité et inclusion au travail",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/07-06-%C3%A9galit%C3%A9-diversit%C3%A9-inclusion/"
+      }
+     ]
+    },
+    {
+     "number": "8",
+     "title": "Changement et innovation",
+     "topics": [
+      {
+       "number": "8.0",
+       "title": "Déployer l'innovation par phases",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/08-00-%C3%A9chelonner-l-innovation/"
+      },
+      {
+       "number": "8.1",
+       "title": "Conduite du changement",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/08-01-gestion-du-changement/"
+      },
+      {
+       "number": "8.2",
+       "title": "Communications et engagement",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/08-02-communication-et-mobilisation/"
+      },
+      {
+       "number": "8.3",
+       "title": "Sciences comportementales et adoption",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/08-03-science-comportementale-adoption/"
+      },
+      {
+       "number": "8.4",
+       "title": "Gouvernance de l'IA et des technologies émergentes",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/08-04-ia-technologies-%C3%A9mergentes/"
+      },
+      {
+       "number": "8.5",
+       "title": "Durabilité et neutralité carbone",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/08-05-durabilit%C3%A9-z%C3%A9ro-net/"
+      },
+      {
+       "number": "8.6",
+       "title": "Recherche et évaluation en conditions réelles",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/08-06-recherche-%C3%A9valuation-conditions-r%C3%A9elles/"
+      }
+     ]
+    },
+    {
+     "number": "9",
+     "title": "Partenariats et gouvernement",
+     "topics": [
+      {
+       "number": "9.0",
+       "title": "Collaborer avec des organisations partenaires",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/09-00-collaborer-organisations-partenaires/"
+      },
+      {
+       "number": "9.1",
+       "title": "Travailler avec les gouvernements locaux et nationaux",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/09-01-travailler-avec-les-gouvernements/"
+      },
+      {
+       "number": "9.2",
+       "title": "Santé numérique mondiale et internationale",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/09-02-sant%C3%A9-num%C3%A9rique-mondiale/"
+      },
+      {
+       "number": "9.3",
+       "title": "Le numérique dans l'aide sociale aux adultes",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/09-03-num%C3%A9rique-action-sociale-adultes/"
+      }
+     ]
+    },
+    {
+     "number": "10",
+     "title": "Mesure, amélioration, connaissance et leadership",
+     "topics": [
+      {
+       "number": "10.0",
+       "title": "Objectifs et résultats clés (OKR)",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/10-00-objectifs-r%C3%A9sultats-cl%C3%A9s-okr/"
+      },
+      {
+       "number": "10.1",
+       "title": "Indicateurs clés de performance (ICP)",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/10-01-indicateurs-cl%C3%A9s-kpi/"
+      },
+      {
+       "number": "10.2",
+       "title": "Amélioration de la qualité et science de l'amélioration",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/10-02-am%C3%A9lioration-de-la-qualit%C3%A9/"
+      },
+      {
+       "number": "10.3",
+       "title": "Gestion des connaissances et documentation",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/10-03-gestion-des-connaissances/"
+      },
+      {
+       "number": "10.4",
+       "title": "Visibilité pour la direction générale et les cadres dirigeants",
+       "url": "https://digital-health-guide.github.io/fr-be/sujets/10-04-visibilit%C3%A9-dirigeants/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

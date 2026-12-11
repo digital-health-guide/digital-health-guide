@@ -67,6 +67,9 @@ export const HERO = {
  "fr-001": {
   "translations": "Traductions: "
  },
+ "fr-be": {
+  "translations": "Traductions: "
+ },
  "fr-ca": {
   "translations": "Traductions: "
  },
@@ -204,6 +207,7 @@ export const ENDONYMS = {
  "es-es": "Español (España)",
  "es-mx": "Español (México)",
  "fr-001": "Français",
+ "fr-be": "Français (Belgique)",
  "fr-ca": "Français (Canada)",
  "fr-fr": "Français (France)",
  "hi-001": "हिन्दी",
