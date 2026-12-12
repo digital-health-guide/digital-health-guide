@@ -25,6 +25,7 @@ fr-be	Français - Belgique	French (Belgium)
 fr-ca	Français - Canada	French (Canada)
 fr-fr	Français - France	French (France)
 hi-001	हिन्दी	Hindi
+hi-in	हिन्दी - भारत	Hindi (India)
 hi-np	हिन्दी - नेपाल	Hindi (Nepal)
 bho-in	भोजपुरी - भारत	Bhojpuri (India)
 bho-001	भोजपुरी	Bhojpuri
@@ -32,11 +33,15 @@ id-001	Bahasa Indonesia	Indonesian
 id-id	Bahasa Indonesia - Indonesia	Indonesian (Indonesia)
 id-my	Bahasa Indonesia - Malaysia	Indonesian (Malaysia)
 is-001	Íslenska	Icelandic
+is-is	Íslenska - Ísland	Icelandic (Iceland)
 it-001	Italiano	Italian
 it-it	Italiano - Italia	Italian (Italy)
 ja-001	日本語	Japanese
+ja-jp	日本語 - 日本	Japanese (Japan)
 ko-001	한국어	Korean
+ko-kr	한국어 - 대한민국	Korean (South Korea)
 nl-001	Nederlands	Dutch
+nl-nl	Nederlands - Nederland	Dutch (Netherlands)
 pt-001	Português	Portuguese
 pt-br	Português - Brasil	Portuguese (Brazil)
 pt-pt	Português - Portugal	Portuguese (Portugal)
@@ -44,7 +49,9 @@ ru-001	Русский	Russian
 ru-ru	Русский - Россия	Russian (Russia)
 ru-by	Русский - Беларусь	Russian (Belarus)
 sv-001	Svenska	Swedish
+sv-se	Svenska - Sverige	Swedish (Sweden)
 sw-001	Kiswahili	Swahili
+sw-tz	Kiswahili - Tanzania	Swahili (Tanzania)
 th-001	ไทย	Thai
 th-th	ไทย - ประเทศไทย	Thai (Thailand)
 tr-001	Türkçe	Turkish
@@ -56,5 +63,7 @@ tr-tr	Türkçe - Türkiye	Turkish (Türkiye)
 ur-001	اردو	Urdu
 ur-pk	اردو - پاکستان	Urdu (Pakistan)
 vi-001	Tiếng Việt	Vietnamese
+vi-vn	Tiếng Việt - Việt Nam	Vietnamese (Vietnam)
 zh-001	中文	Chinese
+zh-cn	中文 - 中国	Chinese (China)
 zh-th	中文 - 泰国	Chinese (Thailand)

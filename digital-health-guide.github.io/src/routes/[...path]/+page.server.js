@@ -1,13 +1,13 @@
 import { error, redirect } from '@sveltejs/kit';
 import { topicRouteByNumber, routes, sharedRoutes } from '#lib/book.js';
 import { loadDoc } from '#lib/pageData.js';
-import { DEFAULT_LOCALE, RETIRED_LOCALES, localePrefix } from '#lib/locales.js';
+import { DEFAULT_LOCALE, FORMER_CHAPTER_LOCALES, localePrefix } from '#lib/locales.js';
 
 const strip = (route) => route.replace(/^\/|\/$/g, '');
 
 /**
  * Prerender the shared reference pages and the
- * old unprefixed and retired-slug URLs (which redirect), without relying on crawling.
+ * old unprefixed and `/chapters/` URLs (which redirect), without relying on crawling.
  */
 export function entries() {
 	const prefix = localePrefix(DEFAULT_LOCALE);
@@ -18,11 +18,10 @@ export function entries() {
 		...routes(DEFAULT_LOCALE).map(({ route }) => ({
 			path: strip(route.slice(prefix.length).replace('/topics/', '/chapters/'))
 		})),
-		// Retired locale slugs: the home page and every topic, at the old URLs,
-		// which carried the English "chapters/<slug>" path.
-		...Object.keys(RETIRED_LOCALES).flatMap((from) =>
-			[`/`, ...routes(DEFAULT_LOCALE).map(({ route }) => route.slice(prefix.length).replace('/topics/', '/chapters/'))].map((route) => ({
-				path: strip(`/${from}${route}`)
+		// The same old URLs under locales that had their own "chapters/<slug>" path.
+		...FORMER_CHAPTER_LOCALES.flatMap((locale) =>
+			routes(DEFAULT_LOCALE).map(({ route }) => ({
+				path: strip(`/${locale}${route.slice(prefix.length).replace('/topics/', '/chapters/')}`)
 			}))
 		)
 	];
@@ -32,16 +31,13 @@ export function load({ params }) {
 	// A rest parameter keeps the trailing slash that trailingSlash: 'always' adds.
 	const route = `/${params.path.replace(/\/+$/, '')}/`;
 	const [first, ...rest] = params.path.split('/');
-	if (first in RETIRED_LOCALES) {
-		const to = RETIRED_LOCALES[first];
-		// Old topic URLs were "/<locale>/chapters/<english-slug>/"; the topic
-		// number leads the slug in every locale.
-		const number = rest[0] === 'chapters' ? /^\d{2}-\d{2}/.exec(rest[1] ?? '')?.[0] : null;
-		const target = number
-			? topicRouteByNumber(to, number)
-			: `/${to}/${rest.join('/')}`.replace(/\/+$/, '') + '/';
+	// Old topic URLs were "/<locale>/chapters/<english-slug>/"; the topic number
+	// leads the slug in every locale.
+	if (FORMER_CHAPTER_LOCALES.includes(first) && rest[0] === 'chapters') {
+		const number = /^\d{2}-\d{2}/.exec(rest[1] ?? '')?.[0];
+		const target = number && topicRouteByNumber(first, number);
 		// Redirect locations must be ASCII, so percent-encode translated slugs.
-		if (target && loadDoc(target)) redirect(308, encodeURI(target));
+		if (target) redirect(308, encodeURI(target));
 	}
 	const data = loadDoc(route);
 	if (data) return data;

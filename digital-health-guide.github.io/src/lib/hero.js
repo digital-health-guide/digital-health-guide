@@ -94,6 +94,9 @@ export const HERO = {
  "id-001": {
   "translations": "Terjemahan: "
  },
+ "id-id": {
+  "translations": "Terjemahan: "
+ },
  "id-my": {
   "translations": "Terjemahan: "
  },
@@ -237,6 +240,7 @@ export const ENDONYMS = {
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
  "id-001": "Bahasa Indonesia",
+ "id-id": "Bahasa Indonesia (Indonesia)",
  "id-my": "Bahasa Indonesia - Malaysia",
  "is-001": "Íslenska",
  "is-is": "Íslenska (Ísland)",

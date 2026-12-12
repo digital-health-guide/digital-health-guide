@@ -69,24 +69,26 @@ export const LOCALES = [
 	{ slug: 'bg-bg', label: 'Български - България', hreflang: 'bg-BG' },
 	{ slug: 'bg-001', label: 'Български', hreflang: 'bg-001' },
 	{ slug: 'bho-in', label: 'भोजपुरी - भारत', hreflang: 'bho-IN' },
-	{ slug: 'bho-001', label: 'भोजपुरी', hreflang: 'bho-001' }
+	{ slug: 'bho-001', label: 'भोजपुरी', hreflang: 'bho-001' },
+	{ slug: 'hi-in', label: 'हिन्दी - भारत', hreflang: 'hi-IN' },
+	{ slug: 'id-id', label: 'Bahasa Indonesia - Indonesia', hreflang: 'id-ID' },
+	{ slug: 'is-is', label: 'Íslenska - Ísland', hreflang: 'is-IS' },
+	{ slug: 'ja-jp', label: '日本語 - 日本', hreflang: 'ja-JP' },
+	{ slug: 'ko-kr', label: '한국어 - 대한민국', hreflang: 'ko-KR' },
+	{ slug: 'nl-nl', label: 'Nederlands - Nederland', hreflang: 'nl-NL' },
+	{ slug: 'sv-se', label: 'Svenska - Sverige', hreflang: 'sv-SE' },
+	{ slug: 'sw-tz', label: 'Kiswahili - Tanzania', hreflang: 'sw-TZ' },
+	{ slug: 'vi-vn', label: 'Tiếng Việt - Việt Nam', hreflang: 'vi-VN' },
+	{ slug: 'zh-cn', label: '中文 - 中国', hreflang: 'zh-CN' }
 ];
 
 export const DEFAULT_LOCALE = 'en-gb';
 
-/** @type {Record<string, string>} Retired locale slugs -> the slug that replaced them; their URLs redirect. */
-export const RETIRED_LOCALES = {
-	'hi-in': 'hi-001',
-	'id-id': 'id-001',
-	'is-is': 'is-001',
-	'ja-jp': 'ja-001',
-	'ko-kr': 'ko-001',
-	'nl-nl': 'nl-001',
-	'sv-se': 'sv-001',
-	'sw-tz': 'sw-001',
-	'vi-vn': 'vi-001',
-	'zh-cn': 'zh-001'
-};
+/**
+ * Locales that once redirected to their `-001` locale and are now published.
+ * Their old `/<slug>/chapters/…` URLs redirect to the same locale's topics.
+ */
+export const FORMER_CHAPTER_LOCALES = ['hi-in', 'id-id', 'is-is', 'ja-jp', 'ko-kr', 'nl-nl', 'sv-se', 'sw-tz', 'vi-vn', 'zh-cn'];
 
 /** @type {Set<string>} */
 export const LOCALE_SLUGS = new Set(LOCALES.map((l) => l.slug));

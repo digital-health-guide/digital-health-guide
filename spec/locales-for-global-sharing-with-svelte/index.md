@@ -20,9 +20,9 @@ Every locale directory uses the format `<language>-<region>`, in lowercase: a la
 Every locale is served under `/<slug>/`, where `<slug>` is its directory name (`/en-gb/`, `/cy-001/`). The routing rules:
 
 - **No two-letter routes.** `/en/`, `/cy/…` and the like are not routes and return 404. Every locale, world locales included, is served only at its full `<language>-<region>` slug (`/en-001/`, `/cy-001/`).
-- **Retired slugs** (`de-de`, `hi-in`, `ja-jp`, `zh-cn`) redirect to their replacement `-001` locale, mapping topics by their shared `NN-NN-` prefix.
+- **Every locale is published.** Each locale directory has its own routes; a regional locale (`ja-jp`, `zh-cn`) never redirects to its `-001` locale. Old `/<locale>/chapters/…` URLs redirect to the same locale's topic, mapped by the shared `NN-NN-` prefix.
 - **Old unprefixed URLs** (`/topics/…`, `/chapters/…`) redirect to the default locale's page.
-- **Reader's language on `/`.** A bare `/` (no query string; `/?…` is a search) reads `navigator.languages` (falling back to `navigator.language`) in the browser, before hydration, and redirects, trying each tag in order: (1) the exact locale: the tag, lowercased with `_` read as `-`, equals a locale slug or its `hreflang` (`en-GB` → `/en-gb/`, `cy_GB` has no exact locale and goes to step 3); (2) a retired slug maps to its replacement; (3) the tag's language maps to that language's international `-001` locale (`en-AU` → `/en-001/`, `cy_GB` → `/cy-001/`, `de-AT` → `/de-001/`). With no match the reader goes to the default locale (`/en-gb/`). Without JavaScript, `/` offers a link and a `<noscript>` refresh to the default locale.
+- **Reader's language on `/`.** A bare `/` (no query string; `/?…` is a search) reads `navigator.languages` (falling back to `navigator.language`) in the browser, before hydration, and redirects, trying each tag in order: (1) the exact locale: the tag, lowercased with `_` read as `-`, equals a locale slug or its `hreflang` (`en-GB` → `/en-gb/`, `cy_GB` → `/cy-gb/`); (2) the tag's language maps to that language's international `-001` locale (`en-AU` → `/en-001/`, `cy_XX` → `/cy-001/`, `de-CH` → `/de-001/`). With no match the reader goes to the default locale (`/en-gb/`). Without JavaScript, `/` offers a link and a `<noscript>` refresh to the default locale.
 
 ## .locale-peer.id file
 
