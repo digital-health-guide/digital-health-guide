@@ -175,3 +175,5 @@ The book is the source of truth; every page is plain prerendered HTML. Each topi
 - [Eesti (et-001)](https://digital-health-guide.github.io/et-001/)
 - [Български - България (bg-bg)](https://digital-health-guide.github.io/bg-bg/)
 - [Български (bg-001)](https://digital-health-guide.github.io/bg-001/)
+- [भोजपुरी - भारत (bho-in)](https://digital-health-guide.github.io/bho-in/)
+- [भोजपुरी (bho-001)](https://digital-health-guide.github.io/bho-001/)

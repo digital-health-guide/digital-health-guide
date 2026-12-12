@@ -67,7 +67,9 @@ export const LOCALES = [
 	{ slug: 'et-ee', label: 'Eesti - Eesti', hreflang: 'et-EE' },
 	{ slug: 'et-001', label: 'Eesti', hreflang: 'et-001' },
 	{ slug: 'bg-bg', label: 'Български - България', hreflang: 'bg-BG' },
-	{ slug: 'bg-001', label: 'Български', hreflang: 'bg-001' }
+	{ slug: 'bg-001', label: 'Български', hreflang: 'bg-001' },
+	{ slug: 'bho-in', label: 'भोजपुरी - भारत', hreflang: 'bho-IN' },
+	{ slug: 'bho-001', label: 'भोजपुरी', hreflang: 'bho-001' }
 ];
 
 export const DEFAULT_LOCALE = 'en-gb';

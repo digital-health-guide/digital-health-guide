@@ -24196,6 +24196,870 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "bho-in",
+   "label": "भोजपुरी - भारत",
+   "home": "https://digital-health-guide.github.io/bho-in/",
+   "parts": [
+    {
+     "number": "1",
+     "title": "आधार",
+     "topics": [
+      {
+       "number": "1.0",
+       "title": "डिजिटल स्वास्थ्य आ देखभाल में काम करे के तरीका",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-00-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%AF-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%BE%E0%A4%B2%E0%A5%80/"
+      },
+      {
+       "number": "1.1",
+       "title": "संचालन मॉडल",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-01-%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8-%E0%A4%AE%E0%A5%89%E0%A4%A1%E0%A4%B2/"
+      },
+      {
+       "number": "1.2",
+       "title": "डिजिटल रणनीति आ रोडमैपिंग",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-02-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B0%E0%A4%A3%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%BF-%E0%A4%B0%E0%A5%8B%E0%A4%A1%E0%A4%AE%E0%A5%88%E0%A4%AA/"
+      },
+      {
+       "number": "1.3",
+       "title": "साक्ष्य-आधारित निर्णय",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-03-%E0%A4%B8%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%8D%E0%A4%AF-%E0%A4%86%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%A4-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%AF/"
+      },
+      {
+       "number": "1.4",
+       "title": "हैज़र्ड अनुपात (Hazard Ratios)",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-04-%E0%A4%B9%E0%A5%88%E0%A4%9C%E0%A4%BC%E0%A4%B0%E0%A5%8D%E0%A4%A1-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%A4/"
+      },
+      {
+       "number": "1.5",
+       "title": "विनियमन आ अनुपालन परिदृश्य",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-05-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8-%E0%A4%94%E0%A4%B0-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%A8/"
+      },
+      {
+       "number": "1.6",
+       "title": "क्लिनिकल सुरक्षा आ जोखिम प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-06-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%B2-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE-%E0%A4%9C%E0%A5%8B%E0%A4%96%E0%A4%BF%E0%A4%AE/"
+      },
+      {
+       "number": "1.7",
+       "title": "सूचना प्रशासन, डेटा सुरक्षा आ साइबर सुरक्षा",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-07-%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8-%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A4%B0-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE/"
+      },
+      {
+       "number": "1.8",
+       "title": "डेटा नैतिकता, सहमति आ सार्वजनिक भरोसा",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-08-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%A8%E0%A5%88%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%BE-%E0%A4%B8%E0%A4%B9%E0%A4%AE%E0%A4%A4%E0%A4%BF-%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8/"
+      },
+      {
+       "number": "1.9",
+       "title": "डिजिटल समावेशन आ अभिगम्यता",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-09-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A5%87%E0%A4%B6%E0%A4%A8-%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%97%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A4%A4%E0%A4%BE/"
+      },
+      {
+       "number": "1.10",
+       "title": "डिजिटल सेवा में सुरक्षा-संरक्षण",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-10-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE-%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3/"
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "काम के प्रवाह के प्रबंधन",
+     "topics": [
+      {
+       "number": "2.0",
+       "title": "कार्य इनटेक",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/02-00-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF-%E0%A4%87%E0%A4%A8%E0%A4%9F%E0%A5%87%E0%A4%95/"
+      },
+      {
+       "number": "2.1",
+       "title": "कार्य ट्राइएज",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/02-01-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF-%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%86%E0%A4%9C/"
+      },
+      {
+       "number": "2.2",
+       "title": "कार्य प्राथमिकता निर्धारण",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/02-02-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A5%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%BE-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%A3/"
+      }
+     ]
+    },
+    {
+     "number": "3",
+     "title": "डिलीवरी जीवनचक्र",
+     "topics": [
+      {
+       "number": "3.0",
+       "title": "उपयोगकर्ता अनुसंधान आ सेवा डिजाइन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-00-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8/"
+      },
+      {
+       "number": "3.1",
+       "title": "सामग्री डिजाइन आ स्वास्थ्य साक्षरता",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-01-%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF-%E0%A4%B8%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B0%E0%A4%A4%E0%A4%BE/"
+      },
+      {
+       "number": "3.2",
+       "title": "डिजाइन सिस्टम आ प्रोटोटाइपिंग",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-02-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%B8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%8B%E0%A4%9F%E0%A4%BE%E0%A4%87%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97/"
+      },
+      {
+       "number": "3.3",
+       "title": "मरीज आ नागरिक-सामना डिजिटल सेवा",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-03-%E0%A4%B0%E0%A5%8B%E0%A4%97%E0%A5%80-%E0%A4%A8%E0%A4%BE%E0%A4%97%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%E0%A4%8F%E0%A4%82/"
+      },
+      {
+       "number": "3.4",
+       "title": "खोज चरण",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-04-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B5%E0%A4%B0%E0%A5%80-%E0%A4%9A%E0%A4%B0%E0%A4%A3/"
+      },
+      {
+       "number": "3.5",
+       "title": "डिलीवरी जीवनचक्र",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-05-%E0%A4%A1%E0%A4%BF%E0%A4%B2%E0%A5%80%E0%A4%B5%E0%A4%B0%E0%A5%80-%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A4%A8%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0/"
+      },
+      {
+       "number": "3.6",
+       "title": "DevOps आ इंजीनियरिंग उत्कृष्टता",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-06-%E0%A4%A1%E0%A5%87%E0%A4%B5%E0%A4%91%E0%A4%AA%E0%A5%8D%E0%A4%B8-%E0%A4%87%E0%A4%82%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%A4%E0%A4%BE/"
+      },
+      {
+       "number": "3.7",
+       "title": "परीक्षण आ गुणवत्ता आश्वासन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-07-%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3-%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%B5%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%86%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%A8/"
+      },
+      {
+       "number": "3.8",
+       "title": "सेवा प्रबंधन आ लाइव संचालन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-08-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B5-%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8/"
+      },
+      {
+       "number": "3.9",
+       "title": "व्यवसाय निरंतरता आ आपदा बहाली",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-09-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%B8%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A4%BE-%E0%A4%86%E0%A4%AA%E0%A4%A6%E0%A4%BE-%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%B5%E0%A4%B0%E0%A5%80/"
+      },
+      {
+       "number": "3.10",
+       "title": "आपातकालीन तैयारी, लचीलापन आ प्रतिक्रिया",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-10-%E0%A4%86%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A5%80%E0%A4%A8-%E0%A4%A4%E0%A5%88%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE/"
+      },
+      {
+       "number": "3.11",
+       "title": "टेलीहेल्थ, दूरस्थ परामर्श आ वर्चुअल वार्ड",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-11-%E0%A4%9F%E0%A5%87%E0%A4%B2%E0%A5%80%E0%A4%B9%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%A5-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%9A%E0%A5%81%E0%A4%85%E0%A4%B2-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1/"
+      }
+     ]
+    },
+    {
+     "number": "4",
+     "title": "प्रौद्योगिकी, वास्तुकला आ डेटा",
+     "topics": [
+      {
+       "number": "4.0",
+       "title": "तकनीकी वास्तुकला, क्लाउड आ विरासत",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-00-%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95%E0%A5%80-%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9A%E0%A4%B0-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%89%E0%A4%A1-%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A4%A4/"
+      },
+      {
+       "number": "4.1",
+       "title": "प्लेटफॉर्म आ साझा सेवा",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-01-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%AB%E0%A4%BC%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AE-%E0%A4%B8%E0%A4%BE%E0%A4%9D%E0%A4%BE-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%E0%A4%8F%E0%A4%82/"
+      },
+      {
+       "number": "4.2",
+       "title": "पहचान आ पहुँच प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-02-%E0%A4%AA%E0%A4%B9%E0%A4%9A%E0%A4%BE%E0%A4%A8-%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%97%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8/"
+      },
+      {
+       "number": "4.3",
+       "title": "अंतरसंचालनीयता आ डेटा मानक",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-03-%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8%E0%A5%80%E0%A4%AF%E0%A4%A4%E0%A4%BE-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%95/"
+      },
+      {
+       "number": "4.4",
+       "title": "जुड़ल उपकरण, IoT आ क्लिनिकल इंजीनियरिंग",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-04-%E0%A4%95%E0%A4%A8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%A1%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%87%E0%A4%B8-%E0%A4%86%E0%A4%88%E0%A4%93%E0%A4%9F%E0%A5%80/"
+      },
+      {
+       "number": "4.5",
+       "title": "डेटा, विश्लेषण आ आबादी स्वास्थ्य प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-05-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%B7%E0%A4%BF%E0%A4%95%E0%A5%80-%E0%A4%9C%E0%A4%A8%E0%A4%B8%E0%A4%82%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF/"
+      },
+      {
+       "number": "4.6",
+       "title": "इलेक्ट्रॉनिक मरीज रिकॉर्ड आ क्लिनिकल प्रणाली",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-06-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%B0%E0%A5%8B%E0%A4%97%E0%A5%80-%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%A1/"
+      },
+      {
+       "number": "4.7",
+       "title": "क्लिनिकल निर्णय सहायता आ क्लिनिकल सूचना विज्ञान",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-07-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%B2-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%AF-%E0%A4%B8%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%A8/"
+      },
+      {
+       "number": "4.8",
+       "title": "इलेक्ट्रॉनिक नुस्खा आ दवाई प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-08-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%A6%E0%A4%B5%E0%A4%BE%E0%A4%8F%E0%A4%82/"
+      },
+      {
+       "number": "4.9",
+       "title": "डेटा गुणवत्ता आ मास्टर डेटा प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-09-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%B5%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%AE%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE/"
+      },
+      {
+       "number": "4.10",
+       "title": "सुरक्षित डेटा वातावरण आ अनुसंधान डेटा पहुँच",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-10-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%A4-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A4%A3/"
+      },
+      {
+       "number": "4.11",
+       "title": "जीनोमिक्स आ परिशुद्ध-चिकित्सा डेटा",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-11-%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A5%8B%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A4%BF%E0%A4%9C%E0%A4%A8-%E0%A4%AE%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A4%BF%E0%A4%A8/"
+      }
+     ]
+    },
+    {
+     "number": "5",
+     "title": "डिलीवरी के तरीका",
+     "topics": [
+      {
+       "number": "5.0",
+       "title": "उत्पाद-नेतृत्व वाला काम",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-00-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%A6-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A4%BE%E0%A4%AE/"
+      },
+      {
+       "number": "5.1",
+       "title": "परियोजना-नेतृत्व वाला काम",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-01-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A4%BE%E0%A4%AE/"
+      },
+      {
+       "number": "5.2",
+       "title": "कार्यक्रम-नेतृत्व वाला काम",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-02-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A4%BE%E0%A4%AE/"
+      },
+      {
+       "number": "5.3",
+       "title": "उद्यम परियोजना पोर्टफोलियो प्रबंधन (EPPM)",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-03-%E0%A4%88%E0%A4%AA%E0%A5%80%E0%A4%AA%E0%A5%80%E0%A4%8F%E0%A4%AE/"
+      },
+      {
+       "number": "5.4",
+       "title": "एंटरप्राइज संसाधन योजना (ERP)",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-04-%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%AA%E0%A5%80/"
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "title": "पइसा, मूल्य आ शासन",
+     "topics": [
+      {
+       "number": "6.0",
+       "title": "वित्तीय प्रबंधन आ व्यवसाय मामला",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-00-%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%AF-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%B8%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95-%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87/"
+      },
+      {
+       "number": "6.1",
+       "title": "स्वास्थ्य अर्थशास्त्र",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-01-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF-%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0/"
+      },
+      {
+       "number": "6.2",
+       "title": "लाभ प्राप्ति आ मूल्य प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-02-%E0%A4%B2%E0%A4%BE%E0%A4%AD-%E0%A4%B8%E0%A4%BE%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A4%B0%E0%A4%A3-%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A5%8D%E0%A4%AF/"
+      },
+      {
+       "number": "6.3",
+       "title": "खरीद आ वाणिज्यिक",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-03-%E0%A4%96%E0%A4%B0%E0%A5%80%E0%A4%A6-%E0%A4%94%E0%A4%B0-%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A4%BF%E0%A4%95/"
+      },
+      {
+       "number": "6.4",
+       "title": "शासन आ आश्वासन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-04-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8-%E0%A4%94%E0%A4%B0-%E0%A4%86%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%A8/"
+      },
+      {
+       "number": "6.5",
+       "title": "प्रौद्योगिकी लागत प्रबंधन आ क्लाउड FinOps",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-05-%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95-%E0%A4%B2%E0%A4%BE%E0%A4%97%E0%A4%A4-%E0%A4%AB%E0%A4%BF%E0%A4%A8%E0%A4%91%E0%A4%AA%E0%A5%8D%E0%A4%B8/"
+      },
+      {
+       "number": "6.6",
+       "title": "विक्रेता आ सेवा एकीकरण प्रबंधन (SIAM)",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-06-%E0%A4%86%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%AE/"
+      }
+     ]
+    },
+    {
+     "number": "7",
+     "title": "लोग, टीम आ कार्यबल",
+     "topics": [
+      {
+       "number": "7.0",
+       "title": "टीम संरचना, भूमिका आ जिम्मेदारी",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-00-%E0%A4%9F%E0%A5%80%E0%A4%AE-%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%9A%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82-%E0%A4%AD%E0%A5%82%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%8F%E0%A4%82/"
+      },
+      {
+       "number": "7.1",
+       "title": "एजाइल पहुँचावल अभ्यास आ टीम स्वास्थ्य",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-01-%E0%A4%9A%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4-%E0%A4%A1%E0%A4%BF%E0%A4%B2%E0%A5%80%E0%A4%B5%E0%A4%B0%E0%A5%80-%E0%A4%9F%E0%A5%80%E0%A4%AE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF/"
+      },
+      {
+       "number": "7.2",
+       "title": "कार्यबल योजना",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-02-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AC%E0%A4%B2-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/"
+      },
+      {
+       "number": "7.3",
+       "title": "कार्यबल रणनीति",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-03-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AC%E0%A4%B2-%E0%A4%B0%E0%A4%A3%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%BF/"
+      },
+      {
+       "number": "7.4",
+       "title": "डिजिटल कौशल आ क्षमता निर्माण",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-04-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%95%E0%A5%8C%E0%A4%B6%E0%A4%B2-%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%AE%E0%A4%A4%E0%A4%BE/"
+      },
+      {
+       "number": "7.5",
+       "title": "लोग आ संगठनात्मक विकास",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-05-%E0%A4%B2%E0%A5%8B%E0%A4%97-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A0%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%95-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8/"
+      },
+      {
+       "number": "7.6",
+       "title": "कार्यबल समानता, विविधता आ समावेशन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-06-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AC%E0%A4%B2-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%A4%E0%A4%BE-%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%A4%E0%A4%BE/"
+      }
+     ]
+    },
+    {
+     "number": "8",
+     "title": "बदलाव आ नवाचार",
+     "topics": [
+      {
+       "number": "8.0",
+       "title": "नवाचार के चरणबद्ध लावल",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-00-%E0%A4%A8%E0%A4%B5%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%95%E0%A5%8B-%E0%A4%9A%E0%A4%B0%E0%A4%A3%E0%A4%AC%E0%A4%A6%E0%A5%8D%E0%A4%A7-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE/"
+      },
+      {
+       "number": "8.1",
+       "title": "बदलाव प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-01-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8/"
+      },
+      {
+       "number": "8.2",
+       "title": "संचार आ जुड़ाव",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-02-%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%94%E0%A4%B0-%E0%A4%9C%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A4%BE%E0%A4%B5/"
+      },
+      {
+       "number": "8.3",
+       "title": "व्यवहार विज्ञान आ अपनावल",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-03-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%B9%E0%A4%BE%E0%A4%B0-%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8-%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE/"
+      },
+      {
+       "number": "8.4",
+       "title": "AI आ उभरत प्रौद्योगिकी शासन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-04-%E0%A4%8F%E0%A4%86%E0%A4%88-%E0%A4%89%E0%A4%AD%E0%A4%B0%E0%A4%A4%E0%A5%80-%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95/"
+      },
+      {
+       "number": "8.5",
+       "title": "स्थिरता आ नेट जीरो",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-05-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%B0%E0%A4%A4%E0%A4%BE-%E0%A4%A8%E0%A5%87%E0%A4%9F-%E0%A4%9C%E0%A4%BC%E0%A5%80%E0%A4%B0%E0%A5%8B/"
+      },
+      {
+       "number": "8.6",
+       "title": "शोध आ वास्तविक-दुनिया मूल्यांकन",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-06-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B5%E0%A4%BF%E0%A4%95-%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5-%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%A8/"
+      }
+     ]
+    },
+    {
+     "number": "9",
+     "title": "साझेदारी आ सरकार",
+     "topics": [
+      {
+       "number": "9.0",
+       "title": "साझेदार संगठन के साथे सहयोग",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/09-00-%E0%A4%B8%E0%A4%BE%E0%A4%9D%E0%A5%87%E0%A4%A6%E0%A4%BE%E0%A4%B0-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A0%E0%A4%A8%E0%A5%8B%E0%A4%82-%E0%A4%B8%E0%A5%87-%E0%A4%B8%E0%A4%B9%E0%A4%AF%E0%A5%8B%E0%A4%97/"
+      },
+      {
+       "number": "9.1",
+       "title": "स्थानीय आ राष्ट्रीय सरकार के साथे काम करल",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/09-01-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B8%E0%A4%BE%E0%A4%A5-%E0%A4%95%E0%A4%BE%E0%A4%AE/"
+      },
+      {
+       "number": "9.2",
+       "title": "वैश्विक आ अंतरराष्ट्रीय डिजिटल स्वास्थ्य",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/09-02-%E0%A4%B5%E0%A5%88%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%95-%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF/"
+      },
+      {
+       "number": "9.3",
+       "title": "वयस्क सामाजिक देखभाल में डिजिटल",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/09-03-%E0%A4%B5%E0%A4%AF%E0%A4%B8%E0%A5%8D%E0%A4%95-%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%9C%E0%A4%BF%E0%A4%95-%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%AD%E0%A4%BE%E0%A4%B2/"
+      }
+     ]
+    },
+    {
+     "number": "10",
+     "title": "मापन, सुधार, ज्ञान आ नेतृत्व",
+     "topics": [
+      {
+       "number": "10.0",
+       "title": "उद्देश्य आ मुख्य परिणाम (OKRs)",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-00-%E0%A4%93%E0%A4%95%E0%A5%87%E0%A4%86%E0%A4%B0/"
+      },
+      {
+       "number": "10.1",
+       "title": "मुख्य प्रदर्शन संकेतक (KPIs)",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-01-%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88/"
+      },
+      {
+       "number": "10.2",
+       "title": "गुणवत्ता सुधार आ सुधार विज्ञान",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-02-%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%B5%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0/"
+      },
+      {
+       "number": "10.3",
+       "title": "ज्ञान प्रबंधन आ दस्तावेजीकरण",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-03-%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8/"
+      },
+      {
+       "number": "10.4",
+       "title": "CEO आ वरिष्ठ नेता खातिर दृश्यता",
+       "url": "https://digital-health-guide.github.io/bho-in/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-04-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%A4%E0%A4%BE/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bho-001",
+   "label": "भोजपुरी",
+   "home": "https://digital-health-guide.github.io/bho-001/",
+   "parts": [
+    {
+     "number": "1",
+     "title": "आधार",
+     "topics": [
+      {
+       "number": "1.0",
+       "title": "डिजिटल स्वास्थ्य आ देखभाल में काम करे के तरीका",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-00-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%AF-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%BE%E0%A4%B2%E0%A5%80/"
+      },
+      {
+       "number": "1.1",
+       "title": "संचालन मॉडल",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-01-%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8-%E0%A4%AE%E0%A5%89%E0%A4%A1%E0%A4%B2/"
+      },
+      {
+       "number": "1.2",
+       "title": "डिजिटल रणनीति आ रोडमैपिंग",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-02-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B0%E0%A4%A3%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%BF-%E0%A4%B0%E0%A5%8B%E0%A4%A1%E0%A4%AE%E0%A5%88%E0%A4%AA/"
+      },
+      {
+       "number": "1.3",
+       "title": "साक्ष्य-आधारित निर्णय",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-03-%E0%A4%B8%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%8D%E0%A4%AF-%E0%A4%86%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%A4-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%AF/"
+      },
+      {
+       "number": "1.4",
+       "title": "हैज़र्ड अनुपात (Hazard Ratios)",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-04-%E0%A4%B9%E0%A5%88%E0%A4%9C%E0%A4%BC%E0%A4%B0%E0%A5%8D%E0%A4%A1-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%A4/"
+      },
+      {
+       "number": "1.5",
+       "title": "विनियमन आ अनुपालन परिदृश्य",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-05-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8-%E0%A4%94%E0%A4%B0-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%A8/"
+      },
+      {
+       "number": "1.6",
+       "title": "क्लिनिकल सुरक्षा आ जोखिम प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-06-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%B2-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE-%E0%A4%9C%E0%A5%8B%E0%A4%96%E0%A4%BF%E0%A4%AE/"
+      },
+      {
+       "number": "1.7",
+       "title": "सूचना प्रशासन, डेटा सुरक्षा आ साइबर सुरक्षा",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-07-%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8-%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A4%B0-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE/"
+      },
+      {
+       "number": "1.8",
+       "title": "डेटा नैतिकता, सहमति आ सार्वजनिक भरोसा",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-08-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%A8%E0%A5%88%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%BE-%E0%A4%B8%E0%A4%B9%E0%A4%AE%E0%A4%A4%E0%A4%BF-%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8/"
+      },
+      {
+       "number": "1.9",
+       "title": "डिजिटल समावेशन आ अभिगम्यता",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-09-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A5%87%E0%A4%B6%E0%A4%A8-%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%97%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A4%A4%E0%A4%BE/"
+      },
+      {
+       "number": "1.10",
+       "title": "डिजिटल सेवा में सुरक्षा-संरक्षण",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/01-10-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE-%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3/"
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "काम के प्रवाह के प्रबंधन",
+     "topics": [
+      {
+       "number": "2.0",
+       "title": "कार्य इनटेक",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/02-00-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF-%E0%A4%87%E0%A4%A8%E0%A4%9F%E0%A5%87%E0%A4%95/"
+      },
+      {
+       "number": "2.1",
+       "title": "कार्य ट्राइएज",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/02-01-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF-%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%86%E0%A4%9C/"
+      },
+      {
+       "number": "2.2",
+       "title": "कार्य प्राथमिकता निर्धारण",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/02-02-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A5%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%A4%E0%A4%BE-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%A3/"
+      }
+     ]
+    },
+    {
+     "number": "3",
+     "title": "डिलीवरी जीवनचक्र",
+     "topics": [
+      {
+       "number": "3.0",
+       "title": "उपयोगकर्ता अनुसंधान आ सेवा डिजाइन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-00-%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8/"
+      },
+      {
+       "number": "3.1",
+       "title": "सामग्री डिजाइन आ स्वास्थ्य साक्षरता",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-01-%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF-%E0%A4%B8%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B0%E0%A4%A4%E0%A4%BE/"
+      },
+      {
+       "number": "3.2",
+       "title": "डिजाइन सिस्टम आ प्रोटोटाइपिंग",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-02-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%B8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%8B%E0%A4%9F%E0%A4%BE%E0%A4%87%E0%A4%AA%E0%A4%BF%E0%A4%82%E0%A4%97/"
+      },
+      {
+       "number": "3.3",
+       "title": "मरीज आ नागरिक-सामना डिजिटल सेवा",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-03-%E0%A4%B0%E0%A5%8B%E0%A4%97%E0%A5%80-%E0%A4%A8%E0%A4%BE%E0%A4%97%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%E0%A4%8F%E0%A4%82/"
+      },
+      {
+       "number": "3.4",
+       "title": "खोज चरण",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-04-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B5%E0%A4%B0%E0%A5%80-%E0%A4%9A%E0%A4%B0%E0%A4%A3/"
+      },
+      {
+       "number": "3.5",
+       "title": "डिलीवरी जीवनचक्र",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-05-%E0%A4%A1%E0%A4%BF%E0%A4%B2%E0%A5%80%E0%A4%B5%E0%A4%B0%E0%A5%80-%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A4%A8%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0/"
+      },
+      {
+       "number": "3.6",
+       "title": "DevOps आ इंजीनियरिंग उत्कृष्टता",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-06-%E0%A4%A1%E0%A5%87%E0%A4%B5%E0%A4%91%E0%A4%AA%E0%A5%8D%E0%A4%B8-%E0%A4%87%E0%A4%82%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%A4%E0%A4%BE/"
+      },
+      {
+       "number": "3.7",
+       "title": "परीक्षण आ गुणवत्ता आश्वासन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-07-%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3-%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%B5%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%86%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%A8/"
+      },
+      {
+       "number": "3.8",
+       "title": "सेवा प्रबंधन आ लाइव संचालन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-08-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B5-%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8/"
+      },
+      {
+       "number": "3.9",
+       "title": "व्यवसाय निरंतरता आ आपदा बहाली",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-09-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%B8%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%A4%E0%A4%BE-%E0%A4%86%E0%A4%AA%E0%A4%A6%E0%A4%BE-%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%B5%E0%A4%B0%E0%A5%80/"
+      },
+      {
+       "number": "3.10",
+       "title": "आपातकालीन तैयारी, लचीलापन आ प्रतिक्रिया",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-10-%E0%A4%86%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A5%80%E0%A4%A8-%E0%A4%A4%E0%A5%88%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE/"
+      },
+      {
+       "number": "3.11",
+       "title": "टेलीहेल्थ, दूरस्थ परामर्श आ वर्चुअल वार्ड",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/03-11-%E0%A4%9F%E0%A5%87%E0%A4%B2%E0%A5%80%E0%A4%B9%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%A5-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%9A%E0%A5%81%E0%A4%85%E0%A4%B2-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1/"
+      }
+     ]
+    },
+    {
+     "number": "4",
+     "title": "प्रौद्योगिकी, वास्तुकला आ डेटा",
+     "topics": [
+      {
+       "number": "4.0",
+       "title": "तकनीकी वास्तुकला, क्लाउड आ विरासत",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-00-%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95%E0%A5%80-%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9A%E0%A4%B0-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%89%E0%A4%A1-%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%B8%E0%A4%A4/"
+      },
+      {
+       "number": "4.1",
+       "title": "प्लेटफॉर्म आ साझा सेवा",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-01-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%AB%E0%A4%BC%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AE-%E0%A4%B8%E0%A4%BE%E0%A4%9D%E0%A4%BE-%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%E0%A4%8F%E0%A4%82/"
+      },
+      {
+       "number": "4.2",
+       "title": "पहचान आ पहुँच प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-02-%E0%A4%AA%E0%A4%B9%E0%A4%9A%E0%A4%BE%E0%A4%A8-%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%97%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8/"
+      },
+      {
+       "number": "4.3",
+       "title": "अंतरसंचालनीयता आ डेटा मानक",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-03-%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8%E0%A5%80%E0%A4%AF%E0%A4%A4%E0%A4%BE-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%95/"
+      },
+      {
+       "number": "4.4",
+       "title": "जुड़ल उपकरण, IoT आ क्लिनिकल इंजीनियरिंग",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-04-%E0%A4%95%E0%A4%A8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%A1%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%87%E0%A4%B8-%E0%A4%86%E0%A4%88%E0%A4%93%E0%A4%9F%E0%A5%80/"
+      },
+      {
+       "number": "4.5",
+       "title": "डेटा, विश्लेषण आ आबादी स्वास्थ्य प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-05-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%B7%E0%A4%BF%E0%A4%95%E0%A5%80-%E0%A4%9C%E0%A4%A8%E0%A4%B8%E0%A4%82%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF/"
+      },
+      {
+       "number": "4.6",
+       "title": "इलेक्ट्रॉनिक मरीज रिकॉर्ड आ क्लिनिकल प्रणाली",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-06-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%B0%E0%A5%8B%E0%A4%97%E0%A5%80-%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%A1/"
+      },
+      {
+       "number": "4.7",
+       "title": "क्लिनिकल निर्णय सहायता आ क्लिनिकल सूचना विज्ञान",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-07-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%B2-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%AF-%E0%A4%B8%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%A8/"
+      },
+      {
+       "number": "4.8",
+       "title": "इलेक्ट्रॉनिक नुस्खा आ दवाई प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-08-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%A6%E0%A4%B5%E0%A4%BE%E0%A4%8F%E0%A4%82/"
+      },
+      {
+       "number": "4.9",
+       "title": "डेटा गुणवत्ता आ मास्टर डेटा प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-09-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%B5%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%AE%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE/"
+      },
+      {
+       "number": "4.10",
+       "title": "सुरक्षित डेटा वातावरण आ अनुसंधान डेटा पहुँच",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-10-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%A4-%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE-%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A4%BE%E0%A4%B5%E0%A4%B0%E0%A4%A3/"
+      },
+      {
+       "number": "4.11",
+       "title": "जीनोमिक्स आ परिशुद्ध-चिकित्सा डेटा",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/04-11-%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A5%8B%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A4%BF%E0%A4%9C%E0%A4%A8-%E0%A4%AE%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A4%BF%E0%A4%A8/"
+      }
+     ]
+    },
+    {
+     "number": "5",
+     "title": "डिलीवरी के तरीका",
+     "topics": [
+      {
+       "number": "5.0",
+       "title": "उत्पाद-नेतृत्व वाला काम",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-00-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%A6-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A4%BE%E0%A4%AE/"
+      },
+      {
+       "number": "5.1",
+       "title": "परियोजना-नेतृत्व वाला काम",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-01-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A4%BE%E0%A4%AE/"
+      },
+      {
+       "number": "5.2",
+       "title": "कार्यक्रम-नेतृत्व वाला काम",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-02-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%95%E0%A4%BE%E0%A4%AE/"
+      },
+      {
+       "number": "5.3",
+       "title": "उद्यम परियोजना पोर्टफोलियो प्रबंधन (EPPM)",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-03-%E0%A4%88%E0%A4%AA%E0%A5%80%E0%A4%AA%E0%A5%80%E0%A4%8F%E0%A4%AE/"
+      },
+      {
+       "number": "5.4",
+       "title": "एंटरप्राइज संसाधन योजना (ERP)",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/05-04-%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%AA%E0%A5%80/"
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "title": "पइसा, मूल्य आ शासन",
+     "topics": [
+      {
+       "number": "6.0",
+       "title": "वित्तीय प्रबंधन आ व्यवसाय मामला",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-00-%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%AF-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%B8%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95-%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87/"
+      },
+      {
+       "number": "6.1",
+       "title": "स्वास्थ्य अर्थशास्त्र",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-01-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF-%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0/"
+      },
+      {
+       "number": "6.2",
+       "title": "लाभ प्राप्ति आ मूल्य प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-02-%E0%A4%B2%E0%A4%BE%E0%A4%AD-%E0%A4%B8%E0%A4%BE%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A4%B0%E0%A4%A3-%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A5%8D%E0%A4%AF/"
+      },
+      {
+       "number": "6.3",
+       "title": "खरीद आ वाणिज्यिक",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-03-%E0%A4%96%E0%A4%B0%E0%A5%80%E0%A4%A6-%E0%A4%94%E0%A4%B0-%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A4%BF%E0%A4%95/"
+      },
+      {
+       "number": "6.4",
+       "title": "शासन आ आश्वासन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-04-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8-%E0%A4%94%E0%A4%B0-%E0%A4%86%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%A8/"
+      },
+      {
+       "number": "6.5",
+       "title": "प्रौद्योगिकी लागत प्रबंधन आ क्लाउड FinOps",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-05-%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95-%E0%A4%B2%E0%A4%BE%E0%A4%97%E0%A4%A4-%E0%A4%AB%E0%A4%BF%E0%A4%A8%E0%A4%91%E0%A4%AA%E0%A5%8D%E0%A4%B8/"
+      },
+      {
+       "number": "6.6",
+       "title": "विक्रेता आ सेवा एकीकरण प्रबंधन (SIAM)",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/06-06-%E0%A4%86%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%AE/"
+      }
+     ]
+    },
+    {
+     "number": "7",
+     "title": "लोग, टीम आ कार्यबल",
+     "topics": [
+      {
+       "number": "7.0",
+       "title": "टीम संरचना, भूमिका आ जिम्मेदारी",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-00-%E0%A4%9F%E0%A5%80%E0%A4%AE-%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%9A%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82-%E0%A4%AD%E0%A5%82%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%8F%E0%A4%82/"
+      },
+      {
+       "number": "7.1",
+       "title": "एजाइल पहुँचावल अभ्यास आ टीम स्वास्थ्य",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-01-%E0%A4%9A%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4-%E0%A4%A1%E0%A4%BF%E0%A4%B2%E0%A5%80%E0%A4%B5%E0%A4%B0%E0%A5%80-%E0%A4%9F%E0%A5%80%E0%A4%AE-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF/"
+      },
+      {
+       "number": "7.2",
+       "title": "कार्यबल योजना",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-02-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AC%E0%A4%B2-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE/"
+      },
+      {
+       "number": "7.3",
+       "title": "कार्यबल रणनीति",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-03-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AC%E0%A4%B2-%E0%A4%B0%E0%A4%A3%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%BF/"
+      },
+      {
+       "number": "7.4",
+       "title": "डिजिटल कौशल आ क्षमता निर्माण",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-04-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%95%E0%A5%8C%E0%A4%B6%E0%A4%B2-%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%AE%E0%A4%A4%E0%A4%BE/"
+      },
+      {
+       "number": "7.5",
+       "title": "लोग आ संगठनात्मक विकास",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-05-%E0%A4%B2%E0%A5%8B%E0%A4%97-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A0%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%95-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8/"
+      },
+      {
+       "number": "7.6",
+       "title": "कार्यबल समानता, विविधता आ समावेशन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/07-06-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AC%E0%A4%B2-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%A4%E0%A4%BE-%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%A4%E0%A4%BE/"
+      }
+     ]
+    },
+    {
+     "number": "8",
+     "title": "बदलाव आ नवाचार",
+     "topics": [
+      {
+       "number": "8.0",
+       "title": "नवाचार के चरणबद्ध लावल",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-00-%E0%A4%A8%E0%A4%B5%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%95%E0%A5%8B-%E0%A4%9A%E0%A4%B0%E0%A4%A3%E0%A4%AC%E0%A4%A6%E0%A5%8D%E0%A4%A7-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE/"
+      },
+      {
+       "number": "8.1",
+       "title": "बदलाव प्रबंधन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-01-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8/"
+      },
+      {
+       "number": "8.2",
+       "title": "संचार आ जुड़ाव",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-02-%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B0-%E0%A4%94%E0%A4%B0-%E0%A4%9C%E0%A5%81%E0%A4%A1%E0%A4%BC%E0%A4%BE%E0%A4%B5/"
+      },
+      {
+       "number": "8.3",
+       "title": "व्यवहार विज्ञान आ अपनावल",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-03-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A4%B9%E0%A4%BE%E0%A4%B0-%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8-%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE/"
+      },
+      {
+       "number": "8.4",
+       "title": "AI आ उभरत प्रौद्योगिकी शासन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-04-%E0%A4%8F%E0%A4%86%E0%A4%88-%E0%A4%89%E0%A4%AD%E0%A4%B0%E0%A4%A4%E0%A5%80-%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95/"
+      },
+      {
+       "number": "8.5",
+       "title": "स्थिरता आ नेट जीरो",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-05-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%B0%E0%A4%A4%E0%A4%BE-%E0%A4%A8%E0%A5%87%E0%A4%9F-%E0%A4%9C%E0%A4%BC%E0%A5%80%E0%A4%B0%E0%A5%8B/"
+      },
+      {
+       "number": "8.6",
+       "title": "शोध आ वास्तविक-दुनिया मूल्यांकन",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/08-06-%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A4%BE%E0%A4%A8-%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B5%E0%A4%BF%E0%A4%95-%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5-%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%A8/"
+      }
+     ]
+    },
+    {
+     "number": "9",
+     "title": "साझेदारी आ सरकार",
+     "topics": [
+      {
+       "number": "9.0",
+       "title": "साझेदार संगठन के साथे सहयोग",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/09-00-%E0%A4%B8%E0%A4%BE%E0%A4%9D%E0%A5%87%E0%A4%A6%E0%A4%BE%E0%A4%B0-%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A4%A0%E0%A4%A8%E0%A5%8B%E0%A4%82-%E0%A4%B8%E0%A5%87-%E0%A4%B8%E0%A4%B9%E0%A4%AF%E0%A5%8B%E0%A4%97/"
+      },
+      {
+       "number": "9.1",
+       "title": "स्थानीय आ राष्ट्रीय सरकार के साथे काम करल",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/09-01-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B8%E0%A4%BE%E0%A4%A5-%E0%A4%95%E0%A4%BE%E0%A4%AE/"
+      },
+      {
+       "number": "9.2",
+       "title": "वैश्विक आ अंतरराष्ट्रीय डिजिटल स्वास्थ्य",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/09-02-%E0%A4%B5%E0%A5%88%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%95-%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF/"
+      },
+      {
+       "number": "9.3",
+       "title": "वयस्क सामाजिक देखभाल में डिजिटल",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/09-03-%E0%A4%B5%E0%A4%AF%E0%A4%B8%E0%A5%8D%E0%A4%95-%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%9C%E0%A4%BF%E0%A4%95-%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%AD%E0%A4%BE%E0%A4%B2/"
+      }
+     ]
+    },
+    {
+     "number": "10",
+     "title": "मापन, सुधार, ज्ञान आ नेतृत्व",
+     "topics": [
+      {
+       "number": "10.0",
+       "title": "उद्देश्य आ मुख्य परिणाम (OKRs)",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-00-%E0%A4%93%E0%A4%95%E0%A5%87%E0%A4%86%E0%A4%B0/"
+      },
+      {
+       "number": "10.1",
+       "title": "मुख्य प्रदर्शन संकेतक (KPIs)",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-01-%E0%A4%95%E0%A5%87%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88/"
+      },
+      {
+       "number": "10.2",
+       "title": "गुणवत्ता सुधार आ सुधार विज्ञान",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-02-%E0%A4%97%E0%A5%81%E0%A4%A3%E0%A4%B5%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0/"
+      },
+      {
+       "number": "10.3",
+       "title": "ज्ञान प्रबंधन आ दस्तावेजीकरण",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-03-%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8/"
+      },
+      {
+       "number": "10.4",
+       "title": "CEO आ वरिष्ठ नेता खातिर दृश्यता",
+       "url": "https://digital-health-guide.github.io/bho-001/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF/10-04-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%A6%E0%A5%83%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A4%A4%E0%A4%BE/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

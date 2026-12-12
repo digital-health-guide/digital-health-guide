@@ -79,6 +79,12 @@ export const HERO = {
  "hi-001": {
   "translations": "अनुवाद: "
  },
+ "bho-in": {
+  "translations": "अनुवाद: "
+ },
+ "bho-001": {
+  "translations": "अनुवाद: "
+ },
  "hi-in": {
   "translations": "अनुवाद: "
  },
@@ -226,6 +232,8 @@ export const ENDONYMS = {
  "fr-ca": "Français (Canada)",
  "fr-fr": "Français (France)",
  "hi-001": "हिन्दी",
+ "bho-in": "भोजपुरी (भारत)",
+ "bho-001": "भोजपुरी",
  "hi-in": "हिन्दी (भारत)",
  "hi-np": "हिन्दी (नेपाल)",
  "id-001": "Bahasa Indonesia",
