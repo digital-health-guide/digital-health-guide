@@ -23332,6 +23332,870 @@
      ]
     }
    ]
+  },
+  {
+   "slug": "bg-bg",
+   "label": "Български - България",
+   "home": "https://digital-health-guide.github.io/bg-bg/",
+   "parts": [
+    {
+     "number": "1",
+     "title": "Основи",
+     "topics": [
+      {
+       "number": "1.0",
+       "title": "Начин на работа в цифровото здравеопазване и грижите",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-00-%D0%B2%D1%8A%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5/"
+      },
+      {
+       "number": "1.1",
+       "title": "Оперативният модел",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-01-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%B5%D0%BD-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB/"
+      },
+      {
+       "number": "1.2",
+       "title": "Дигитална стратегия и пътна карта",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-02-%D0%B4%D0%B8%D0%B3%D0%B8%D1%82%D0%B0%D0%BB%D0%BD%D0%B0-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F-%D0%BF%D1%8A%D1%82%D0%BD%D0%B0-%D0%BA%D0%B0%D1%80%D1%82%D0%B0/"
+      },
+      {
+       "number": "1.3",
+       "title": "Решения, основани на доказателства",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-03-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2%D1%8A%D0%B7-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%B0/"
+      },
+      {
+       "number": "1.4",
+       "title": "Съотношения на риска",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-04-%D1%81%D1%8A%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D0%B8%D1%81%D0%BA%D0%B0/"
+      },
+      {
+       "number": "1.5",
+       "title": "Регулаторна среда и съответствие",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-05-%D1%80%D0%B5%D0%B3%D1%83%D0%BB%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%B8-%D1%81%D1%8A%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B8%D0%B5/"
+      },
+      {
+       "number": "1.6",
+       "title": "Клинична безопасност и управление на риска",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-06-%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D1%87%D0%BD%D0%B0-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82/"
+      },
+      {
+       "number": "1.7",
+       "title": "Управление на информацията, защита на данните и киберсигурност",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-07-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F%D1%82%D0%B0-%D0%BA%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82/"
+      },
+      {
+       "number": "1.8",
+       "title": "Етика на данните, съгласие и обществено доверие",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-08-%D0%B5%D1%82%D0%B8%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8%D1%82%D0%B5-%D1%81%D1%8A%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D0%B5-%D0%B4%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D0%B5/"
+      },
+      {
+       "number": "1.9",
+       "title": "Дигитално приобщаване и достъпност",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-09-%D0%B4%D0%B8%D0%B3%D0%B8%D1%82%D0%B0%D0%BB%D0%BD%D0%BE-%D0%BF%D1%80%D0%B8%D0%BE%D0%B1%D1%89%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D1%8A%D0%BF%D0%BD%D0%BE%D1%81%D1%82/"
+      },
+      {
+       "number": "1.10",
+       "title": "Защита на уязвими хора в цифровите услуги",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/01-10-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BD%D0%B0-%D1%83%D1%8F%D0%B7%D0%B2%D0%B8%D0%BC%D0%B8-%D1%85%D0%BE%D1%80%D0%B0/"
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Управление на потока от работа",
+     "topics": [
+      {
+       "number": "2.0",
+       "title": "Приемане на работа",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/02-00-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/"
+      },
+      {
+       "number": "2.1",
+       "title": "Триаж на работата",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/02-01-%D1%82%D1%80%D0%B8%D0%B0%D0%B6-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D0%B0/"
+      },
+      {
+       "number": "2.2",
+       "title": "Приоритизиране на работата",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/02-02-%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D0%B0/"
+      }
+     ]
+    },
+    {
+     "number": "3",
+     "title": "Жизненият цикъл на доставката",
+     "topics": [
+      {
+       "number": "3.0",
+       "title": "Проучване на потребителите и дизайн на услуги",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-00-%D0%BF%D1%80%D0%BE%D1%83%D1%87%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D0%BD%D0%B0-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/"
+      },
+      {
+       "number": "3.1",
+       "title": "Дизайн на съдържанието и здравна грамотност",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-01-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D0%BD%D0%B0-%D1%81%D1%8A%D0%B4%D1%8A%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D0%B5%D1%82%D0%BE-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%BD%D0%B0-%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82/"
+      },
+      {
+       "number": "3.2",
+       "title": "Дизайн системи и прототипиране",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-02-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D0%B8%D1%80%D0%B0%D0%BD%D0%B5/"
+      },
+      {
+       "number": "3.3",
+       "title": "Цифрови услуги за пациенти и граждани",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-03-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/"
+      },
+      {
+       "number": "3.4",
+       "title": "Фази на откриване",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-04-%D1%84%D0%B0%D0%B7%D0%B8-%D0%BD%D0%B0-%D0%BE%D1%82%D0%BA%D1%80%D0%B8%D0%B2%D0%B0%D0%BD%D0%B5/"
+      },
+      {
+       "number": "3.5",
+       "title": "Жизнени цикли на доставката",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-05-%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D0%BD%D0%B8-%D1%86%D0%B8%D0%BA%D0%BB%D0%B8-%D0%BD%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D1%82%D0%B0/"
+      },
+      {
+       "number": "3.6",
+       "title": "DevOps и инженерно съвършенство",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-06-devops-%D0%B8-%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D0%BE-%D1%81%D1%8A%D0%B2%D1%8A%D1%80%D1%88%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE/"
+      },
+      {
+       "number": "3.7",
+       "title": "Тестване и осигуряване на качеството",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-07-%D1%82%D0%B5%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B8-%D0%BE%D1%81%D0%B8%D0%B3%D1%83%D1%80%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE/"
+      },
+      {
+       "number": "3.8",
+       "title": "Управление на услугите и текуща експлоатация",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-08-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8%D1%82%D0%B5-%D0%B8-%D0%B5%D0%BA%D1%81%D0%BF%D0%BB%D0%BE%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D1%8F/"
+      },
+      {
+       "number": "3.9",
+       "title": "Непрекъсваемост на дейността и възстановяване след бедствия",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-09-%D0%BD%D0%B5%D0%BF%D1%80%D0%B5%D0%BA%D1%8A%D1%81%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D1%81%D1%82-%D0%B8-%D0%B2%D1%8A%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D1%81%D0%BB%D0%B5%D0%B4-%D0%B1%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F/"
+      },
+      {
+       "number": "3.10",
+       "title": "Готовност, устойчивост и реагиране при извънредни ситуации",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-10-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BD%D0%BE%D1%81%D1%82-%D1%83%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D0%BE%D1%81%D1%82-%D0%B8-%D1%80%D0%B5%D0%B0%D0%B3%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BF%D1%80%D0%B8-%D0%B8%D0%B7%D0%B2%D1%8A%D0%BD%D1%80%D0%B5%D0%B4%D0%BD%D0%B8-%D1%81%D0%B8%D1%82%D1%83%D0%B0%D1%86%D0%B8%D0%B8/"
+      },
+      {
+       "number": "3.11",
+       "title": "Телездраве, дистанционни консултации и виртуални отделения",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/03-11-%D1%82%D0%B5%D0%BB%D0%B5%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%B2%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D0%BD%D0%B8-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/"
+      }
+     ]
+    },
+    {
+     "number": "4",
+     "title": "Технологии, архитектура и данни",
+     "topics": [
+      {
+       "number": "4.0",
+       "title": "Техническа архитектура, облак и наследени системи",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-00-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8/"
+      },
+      {
+       "number": "4.1",
+       "title": "Платформи и споделени услуги",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-01-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B8-%D0%B8-%D1%81%D0%BF%D0%BE%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/"
+      },
+      {
+       "number": "4.2",
+       "title": "Управление на идентичността и достъпа",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-02-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D1%8A%D0%BF%D0%B0/"
+      },
+      {
+       "number": "4.3",
+       "title": "Оперативна съвместимост и стандарти за данни",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-03-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0-%D1%81%D1%8A%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82-%D0%B8-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%B8-%D0%B7%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8/"
+      },
+      {
+       "number": "4.4",
+       "title": "Свързани устройства, интернет на нещата и клинично инженерство",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-04-%D1%81%D0%B2%D1%8A%D1%80%D0%B7%D0%B0%D0%BD%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-iot/"
+      },
+      {
+       "number": "4.5",
+       "title": "Данни, анализи и управление на здравето на населението",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-05-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8-%D0%B8-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5-%D0%BD%D0%B0-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D1%82%D0%BE/"
+      },
+      {
+       "number": "4.6",
+       "title": "Електронни пациентски досиета и клинични системи",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-06-%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B8-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D1%81%D0%B8%D0%B5%D1%82%D0%B0/"
+      },
+      {
+       "number": "4.7",
+       "title": "Подкрепа на клиничните решения и клинична информатика",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-07-%D0%BF%D0%BE%D0%B4%D0%BA%D1%80%D0%B5%D0%BF%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/"
+      },
+      {
+       "number": "4.8",
+       "title": "Електронно предписване и управление на лекарствата",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-08-%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D0%B8%D1%81%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B8-%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B0/"
+      },
+      {
+       "number": "4.9",
+       "title": "Качество на данните и управление на основните данни",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-09-%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8/"
+      },
+      {
+       "number": "4.10",
+       "title": "Защитени среди за данни и достъп до данни за научни изследвания",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-10-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B5%D0%BD%D0%B8-%D1%81%D1%80%D0%B5%D0%B4%D0%B8-%D0%B7%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8/"
+      },
+      {
+       "number": "4.11",
+       "title": "Данни за геномика и прецизна медицина",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/04-11-%D0%B3%D0%B5%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0-%D0%B8-%D0%BF%D1%80%D0%B5%D1%86%D0%B8%D0%B7%D0%BD%D0%B0-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0/"
+      }
+     ]
+    },
+    {
+     "number": "5",
+     "title": "Начини на доставка",
+     "topics": [
+      {
+       "number": "5.0",
+       "title": "Работа, ръководена от продукта",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/05-00-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%80%D1%8A%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B5%D0%BD%D0%B0-%D0%BE%D1%82-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B0/"
+      },
+      {
+       "number": "5.1",
+       "title": "Работа, ръководена от проекти",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/05-01-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%80%D1%8A%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B5%D0%BD%D0%B0-%D0%BE%D1%82-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8/"
+      },
+      {
+       "number": "5.2",
+       "title": "Работа, ръководена от програми",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/05-02-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%80%D1%8A%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B5%D0%BD%D0%B0-%D0%BE%D1%82-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+      },
+      {
+       "number": "5.3",
+       "title": "Управление на корпоративното портфолио от проекти (EPPM)",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/05-03-eppm/"
+      },
+      {
+       "number": "5.4",
+       "title": "Планиране на корпоративните ресурси (ERP)",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/05-04-erp/"
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "title": "Пари, стойност и управление",
+     "topics": [
+      {
+       "number": "6.0",
+       "title": "Финансово управление и бизнес обосновки",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/06-00-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%BE-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BA%D0%B0%D0%B7%D1%83%D1%81%D0%B8/"
+      },
+      {
+       "number": "6.1",
+       "title": "Икономика на здравеопазването",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/06-01-%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5%D0%BE%D0%BF%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B5%D1%82%D0%BE/"
+      },
+      {
+       "number": "6.2",
+       "title": "Реализиране на ползите и управление на стойността",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/06-02-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B7%D0%B8%D1%82%D0%B5-%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%81%D1%82%D0%BE%D0%B9%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0/"
+      },
+      {
+       "number": "6.3",
+       "title": "Обществени поръчки и търговски отношения",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/06-03-%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%B8-%D0%BF%D0%BE%D1%80%D1%8A%D1%87%D0%BA%D0%B8-%D0%B8-%D1%82%D1%8A%D1%80%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B8-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/"
+      },
+      {
+       "number": "6.4",
+       "title": "Управление и осигуряване на увереност",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/06-04-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%B3%D0%B0%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8/"
+      },
+      {
+       "number": "6.5",
+       "title": "Управление на технологичните разходи и облачен FinOps",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/06-05-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D0%B7%D1%85%D0%BE%D0%B4%D0%B8-finops/"
+      },
+      {
+       "number": "6.6",
+       "title": "Управление на доставчици и интеграция на услуги (SIAM)",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/06-06-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%87%D0%B8%D1%86%D0%B8-%D0%B8-siam/"
+      }
+     ]
+    },
+    {
+     "number": "7",
+     "title": "Хора, екипи и работна сила",
+     "topics": [
+      {
+       "number": "7.0",
+       "title": "Структури на екипите, роли и отговорности",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/07-00-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8-%D0%BD%D0%B0-%D0%B5%D0%BA%D0%B8%D0%BF%D0%B8%D1%82%D0%B5-%D1%80%D0%BE%D0%BB%D0%B8/"
+      },
+      {
+       "number": "7.1",
+       "title": "Гъвкави практики за доставка и здраве на екипа",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/07-01-%D0%B3%D1%8A%D0%B2%D0%BA%D0%B0%D0%B2%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5-%D0%BD%D0%B0-%D0%B5%D0%BA%D0%B8%D0%BF%D0%B0/"
+      },
+      {
+       "number": "7.2",
+       "title": "Планиране на работната сила",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/07-02-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B0%D1%82%D0%B0-%D1%81%D0%B8%D0%BB%D0%B0/"
+      },
+      {
+       "number": "7.3",
+       "title": "Стратегия за работната сила",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/07-03-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F-%D0%B7%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B0%D1%82%D0%B0-%D1%81%D0%B8%D0%BB%D0%B0/"
+      },
+      {
+       "number": "7.4",
+       "title": "Дигитални умения и изграждане на капацитет",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/07-04-%D0%B4%D0%B8%D0%B3%D0%B8%D1%82%D0%B0%D0%BB%D0%BD%D0%B8-%D1%83%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%B0%D0%BF%D0%B0%D1%86%D0%B8%D1%82%D0%B5%D1%82/"
+      },
+      {
+       "number": "7.5",
+       "title": "Развитие на хората и организацията",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/07-05-%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%85%D0%BE%D1%80%D0%B0%D1%82%D0%B0-%D0%B8-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%D1%82%D0%B0/"
+      },
+      {
+       "number": "7.6",
+       "title": "Равенство, многообразие и приобщаване в работната сила",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/07-06-%D1%80%D0%B0%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE-%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5-%D0%B8-%D0%BF%D1%80%D0%B8%D0%BE%D0%B1%D1%89%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5/"
+      }
+     ]
+    },
+    {
+     "number": "8",
+     "title": "Промяна и иновации",
+     "topics": [
+      {
+       "number": "8.0",
+       "title": "Поетапно въвеждане на иновации",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/08-00-%D0%BF%D0%BE%D0%B5%D1%82%D0%B0%D0%BF%D0%BD%D0%BE-%D0%B2%D1%8A%D0%B2%D0%B5%D0%B6%D0%B4%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%B8/"
+      },
+      {
+       "number": "8.1",
+       "title": "Управление на промяната",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/08-01-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%BC%D1%8F%D0%BD%D0%B0%D1%82%D0%B0/"
+      },
+      {
+       "number": "8.2",
+       "title": "Комуникации и ангажиране",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/08-02-%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%B0%D0%BD%D0%B3%D0%B0%D0%B6%D0%B8%D1%80%D0%B0%D0%BD%D0%B5/"
+      },
+      {
+       "number": "8.3",
+       "title": "Поведенческа наука и възприемане",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/08-03-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B0-%D0%BD%D0%B0%D1%83%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8A%D0%B7%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5/"
+      },
+      {
+       "number": "8.4",
+       "title": "Управление на изкуствения интелект и нововъзникващите технологии",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/08-04-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%B8-%D0%B8-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B2%D1%8A%D0%B7%D0%BD%D0%B8%D0%BA%D0%B2%D0%B0%D1%89%D0%B8%D1%82%D0%B5-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8/"
+      },
+      {
+       "number": "8.5",
+       "title": "Устойчивост и нулеви нетни емисии",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/08-05-%D1%83%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D0%BE%D1%81%D1%82-%D0%B8-%D0%BD%D1%83%D0%BB%D0%B5%D0%B2%D0%B8-%D0%BD%D0%B5%D1%82%D0%BD%D0%B8-%D0%B5%D0%BC%D0%B8%D1%81%D0%B8%D0%B8/"
+      },
+      {
+       "number": "8.6",
+       "title": "Научни изследвания и оценка в реални условия",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/08-06-%D0%BD%D0%B0%D1%83%D1%87%D0%BD%D0%B8-%D0%B8%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B0-%D0%B2-%D1%80%D0%B5%D0%B0%D0%BB%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F/"
+      }
+     ]
+    },
+    {
+     "number": "9",
+     "title": "Партньорства и власти",
+     "topics": [
+      {
+       "number": "9.0",
+       "title": "Сътрудничество с партньорски организации",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/09-00-%D1%81%D1%8A%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D1%81-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%8C%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8/"
+      },
+      {
+       "number": "9.1",
+       "title": "Работа с местните и националните власти",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/09-01-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%B0%D1%82%D0%B0/"
+      },
+      {
+       "number": "9.2",
+       "title": "Глобално и международно цифрово здраве",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/09-02-%D0%B3%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D0%BD%D0%BE-%D0%B8-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE-%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5/"
+      },
+      {
+       "number": "9.3",
+       "title": "Цифрови решения в социалните грижи за възрастни",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/09-03-%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B8-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%B8%D1%82%D0%B5-%D0%B3%D1%80%D0%B8%D0%B6%D0%B8-%D0%B7%D0%B0-%D0%B2%D1%8A%D0%B7%D1%80%D0%B0%D1%81%D1%82%D0%BD%D0%B8/"
+      }
+     ]
+    },
+    {
+     "number": "10",
+     "title": "Измерване, подобряване, знания и лидерство",
+     "topics": [
+      {
+       "number": "10.0",
+       "title": "Цели и ключови резултати (OKR)",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/10-00-okr/"
+      },
+      {
+       "number": "10.1",
+       "title": "Ключови показатели за ефективност (KPI)",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/10-01-kpi/"
+      },
+      {
+       "number": "10.2",
+       "title": "Подобряване на качеството и наука за подобренията",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/10-02-%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE/"
+      },
+      {
+       "number": "10.3",
+       "title": "Управление на знанията и документация",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/10-03-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F%D1%82%D0%B0-%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F/"
+      },
+      {
+       "number": "10.4",
+       "title": "Видимост за изпълнителния директор и висшето ръководство",
+       "url": "https://digital-health-guide.github.io/bg-bg/%D1%82%D0%B5%D0%BC%D0%B8/10-04-%D0%B2%D0%B8%D0%B4%D0%B8%D0%BC%D0%BE%D1%81%D1%82-%D0%B7%D0%B0-%D0%B8%D0%B7%D0%BF%D1%8A%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "bg-001",
+   "label": "Български",
+   "home": "https://digital-health-guide.github.io/bg-001/",
+   "parts": [
+    {
+     "number": "1",
+     "title": "Основи",
+     "topics": [
+      {
+       "number": "1.0",
+       "title": "Начин на работа в цифровото здравеопазване и грижите",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-00-%D0%B2%D1%8A%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5/"
+      },
+      {
+       "number": "1.1",
+       "title": "Оперативният модел",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-01-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%B5%D0%BD-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB/"
+      },
+      {
+       "number": "1.2",
+       "title": "Дигитална стратегия и пътна карта",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-02-%D0%B4%D0%B8%D0%B3%D0%B8%D1%82%D0%B0%D0%BB%D0%BD%D0%B0-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F-%D0%BF%D1%8A%D1%82%D0%BD%D0%B0-%D0%BA%D0%B0%D1%80%D1%82%D0%B0/"
+      },
+      {
+       "number": "1.3",
+       "title": "Решения, основани на доказателства",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-03-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2%D1%8A%D0%B7-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%B0/"
+      },
+      {
+       "number": "1.4",
+       "title": "Съотношения на риска",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-04-%D1%81%D1%8A%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-%D1%80%D0%B8%D1%81%D0%BA%D0%B0/"
+      },
+      {
+       "number": "1.5",
+       "title": "Регулаторна среда и съответствие",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-05-%D1%80%D0%B5%D0%B3%D1%83%D0%BB%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%B8-%D1%81%D1%8A%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B8%D0%B5/"
+      },
+      {
+       "number": "1.6",
+       "title": "Клинична безопасност и управление на риска",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-06-%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D1%87%D0%BD%D0%B0-%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82/"
+      },
+      {
+       "number": "1.7",
+       "title": "Управление на информацията, защита на данните и киберсигурност",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-07-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F%D1%82%D0%B0-%D0%BA%D0%B8%D0%B1%D0%B5%D1%80%D1%81%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D0%BE%D1%81%D1%82/"
+      },
+      {
+       "number": "1.8",
+       "title": "Етика на данните, съгласие и обществено доверие",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-08-%D0%B5%D1%82%D0%B8%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8%D1%82%D0%B5-%D1%81%D1%8A%D0%B3%D0%BB%D0%B0%D1%81%D0%B8%D0%B5-%D0%B4%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D0%B5/"
+      },
+      {
+       "number": "1.9",
+       "title": "Дигитално приобщаване и достъпност",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-09-%D0%B4%D0%B8%D0%B3%D0%B8%D1%82%D0%B0%D0%BB%D0%BD%D0%BE-%D0%BF%D1%80%D0%B8%D0%BE%D0%B1%D1%89%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B4%D0%BE%D1%81%D1%82%D1%8A%D0%BF%D0%BD%D0%BE%D1%81%D1%82/"
+      },
+      {
+       "number": "1.10",
+       "title": "Защита на уязвими хора в цифровите услуги",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/01-10-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0-%D0%BD%D0%B0-%D1%83%D1%8F%D0%B7%D0%B2%D0%B8%D0%BC%D0%B8-%D1%85%D0%BE%D1%80%D0%B0/"
+      }
+     ]
+    },
+    {
+     "number": "2",
+     "title": "Управление на потока от работа",
+     "topics": [
+      {
+       "number": "2.0",
+       "title": "Приемане на работа",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/02-00-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/"
+      },
+      {
+       "number": "2.1",
+       "title": "Триаж на работата",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/02-01-%D1%82%D1%80%D0%B8%D0%B0%D0%B6-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D0%B0/"
+      },
+      {
+       "number": "2.2",
+       "title": "Приоритизиране на работата",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/02-02-%D0%BF%D1%80%D0%B8%D0%BE%D1%80%D0%B8%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%82%D0%B0/"
+      }
+     ]
+    },
+    {
+     "number": "3",
+     "title": "Жизненият цикъл на доставката",
+     "topics": [
+      {
+       "number": "3.0",
+       "title": "Проучване на потребителите и дизайн на услуги",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-00-%D0%BF%D1%80%D0%BE%D1%83%D1%87%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D0%B8%D1%82%D0%B5-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D0%BD%D0%B0-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/"
+      },
+      {
+       "number": "3.1",
+       "title": "Дизайн на съдържанието и здравна грамотност",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-01-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D0%BD%D0%B0-%D1%81%D1%8A%D0%B4%D1%8A%D1%80%D0%B6%D0%B0%D0%BD%D0%B8%D0%B5%D1%82%D0%BE-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%BD%D0%B0-%D0%B3%D1%80%D0%B0%D0%BC%D0%BE%D1%82%D0%BD%D0%BE%D1%81%D1%82/"
+      },
+      {
+       "number": "3.2",
+       "title": "Дизайн системи и прототипиране",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-02-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8-%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D0%B8%D1%80%D0%B0%D0%BD%D0%B5/"
+      },
+      {
+       "number": "3.3",
+       "title": "Цифрови услуги за пациенти и граждани",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-03-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D0%B7%D0%B0-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8/"
+      },
+      {
+       "number": "3.4",
+       "title": "Фази на откриване",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-04-%D1%84%D0%B0%D0%B7%D0%B8-%D0%BD%D0%B0-%D0%BE%D1%82%D0%BA%D1%80%D0%B8%D0%B2%D0%B0%D0%BD%D0%B5/"
+      },
+      {
+       "number": "3.5",
+       "title": "Жизнени цикли на доставката",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-05-%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D0%BD%D0%B8-%D1%86%D0%B8%D0%BA%D0%BB%D0%B8-%D0%BD%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D1%82%D0%B0/"
+      },
+      {
+       "number": "3.6",
+       "title": "DevOps и инженерно съвършенство",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-06-devops-%D0%B8-%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D0%BE-%D1%81%D1%8A%D0%B2%D1%8A%D1%80%D1%88%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE/"
+      },
+      {
+       "number": "3.7",
+       "title": "Тестване и осигуряване на качеството",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-07-%D1%82%D0%B5%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B8-%D0%BE%D1%81%D0%B8%D0%B3%D1%83%D1%80%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE/"
+      },
+      {
+       "number": "3.8",
+       "title": "Управление на услугите и текуща експлоатация",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-08-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8%D1%82%D0%B5-%D0%B8-%D0%B5%D0%BA%D1%81%D0%BF%D0%BB%D0%BE%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D1%8F/"
+      },
+      {
+       "number": "3.9",
+       "title": "Непрекъсваемост на дейността и възстановяване след бедствия",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-09-%D0%BD%D0%B5%D0%BF%D1%80%D0%B5%D0%BA%D1%8A%D1%81%D0%B2%D0%B0%D0%B5%D0%BC%D0%BE%D1%81%D1%82-%D0%B8-%D0%B2%D1%8A%D0%B7%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D1%81%D0%BB%D0%B5%D0%B4-%D0%B1%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B8%D1%8F/"
+      },
+      {
+       "number": "3.10",
+       "title": "Готовност, устойчивост и реагиране при извънредни ситуации",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-10-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BD%D0%BE%D1%81%D1%82-%D1%83%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D0%BE%D1%81%D1%82-%D0%B8-%D1%80%D0%B5%D0%B0%D0%B3%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BF%D1%80%D0%B8-%D0%B8%D0%B7%D0%B2%D1%8A%D0%BD%D1%80%D0%B5%D0%B4%D0%BD%D0%B8-%D1%81%D0%B8%D1%82%D1%83%D0%B0%D1%86%D0%B8%D0%B8/"
+      },
+      {
+       "number": "3.11",
+       "title": "Телездраве, дистанционни консултации и виртуални отделения",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/03-11-%D1%82%D0%B5%D0%BB%D0%B5%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5-%D0%B8-%D0%B2%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D0%BD%D0%B8-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/"
+      }
+     ]
+    },
+    {
+     "number": "4",
+     "title": "Технологии, архитектура и данни",
+     "topics": [
+      {
+       "number": "4.0",
+       "title": "Техническа архитектура, облак и наследени системи",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-00-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0-%D0%B0%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA-%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B8/"
+      },
+      {
+       "number": "4.1",
+       "title": "Платформи и споделени услуги",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-01-%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B8-%D0%B8-%D1%81%D0%BF%D0%BE%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/"
+      },
+      {
+       "number": "4.2",
+       "title": "Управление на идентичността и достъпа",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-02-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0-%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D1%8A%D0%BF%D0%B0/"
+      },
+      {
+       "number": "4.3",
+       "title": "Оперативна съвместимост и стандарти за данни",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-03-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0-%D1%81%D1%8A%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D0%BE%D1%81%D1%82-%D0%B8-%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D0%B0%D1%80%D1%82%D0%B8-%D0%B7%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8/"
+      },
+      {
+       "number": "4.4",
+       "title": "Свързани устройства, интернет на нещата и клинично инженерство",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-04-%D1%81%D0%B2%D1%8A%D1%80%D0%B7%D0%B0%D0%BD%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-iot/"
+      },
+      {
+       "number": "4.5",
+       "title": "Данни, анализи и управление на здравето на населението",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-05-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8-%D0%B8-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5-%D0%BD%D0%B0-%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D1%82%D0%BE/"
+      },
+      {
+       "number": "4.6",
+       "title": "Електронни пациентски досиета и клинични системи",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-06-%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B8-%D0%BF%D0%B0%D1%86%D0%B8%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8-%D0%B4%D0%BE%D1%81%D0%B8%D0%B5%D1%82%D0%B0/"
+      },
+      {
+       "number": "4.7",
+       "title": "Подкрепа на клиничните решения и клинична информатика",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-07-%D0%BF%D0%BE%D0%B4%D0%BA%D1%80%D0%B5%D0%BF%D0%B0-%D0%BD%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/"
+      },
+      {
+       "number": "4.8",
+       "title": "Електронно предписване и управление на лекарствата",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-08-%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE-%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D0%B8%D1%81%D0%B2%D0%B0%D0%BD%D0%B5-%D0%B8-%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B0/"
+      },
+      {
+       "number": "4.9",
+       "title": "Качество на данните и управление на основните данни",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-09-%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8%D1%82%D0%B5-%D0%B8-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8/"
+      },
+      {
+       "number": "4.10",
+       "title": "Защитени среди за данни и достъп до данни за научни изследвания",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-10-%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B5%D0%BD%D0%B8-%D1%81%D1%80%D0%B5%D0%B4%D0%B8-%D0%B7%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D0%B8/"
+      },
+      {
+       "number": "4.11",
+       "title": "Данни за геномика и прецизна медицина",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/04-11-%D0%B3%D0%B5%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0-%D0%B8-%D0%BF%D1%80%D0%B5%D1%86%D0%B8%D0%B7%D0%BD%D0%B0-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0/"
+      }
+     ]
+    },
+    {
+     "number": "5",
+     "title": "Начини на доставка",
+     "topics": [
+      {
+       "number": "5.0",
+       "title": "Работа, ръководена от продукта",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/05-00-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%80%D1%8A%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B5%D0%BD%D0%B0-%D0%BE%D1%82-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B0/"
+      },
+      {
+       "number": "5.1",
+       "title": "Работа, ръководена от проекти",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/05-01-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%80%D1%8A%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B5%D0%BD%D0%B0-%D0%BE%D1%82-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8/"
+      },
+      {
+       "number": "5.2",
+       "title": "Работа, ръководена от програми",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/05-02-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%80%D1%8A%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B5%D0%BD%D0%B0-%D0%BE%D1%82-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B8/"
+      },
+      {
+       "number": "5.3",
+       "title": "Управление на корпоративното портфолио от проекти (EPPM)",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/05-03-eppm/"
+      },
+      {
+       "number": "5.4",
+       "title": "Планиране на корпоративните ресурси (ERP)",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/05-04-erp/"
+      }
+     ]
+    },
+    {
+     "number": "6",
+     "title": "Пари, стойност и управление",
+     "topics": [
+      {
+       "number": "6.0",
+       "title": "Финансово управление и бизнес обосновки",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/06-00-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D0%BE-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%BA%D0%B0%D0%B7%D1%83%D1%81%D0%B8/"
+      },
+      {
+       "number": "6.1",
+       "title": "Икономика на здравеопазването",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/06-01-%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%B0-%D0%BD%D0%B0-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5%D0%BE%D0%BF%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B5%D1%82%D0%BE/"
+      },
+      {
+       "number": "6.2",
+       "title": "Реализиране на ползите и управление на стойността",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/06-02-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BB%D0%B7%D0%B8%D1%82%D0%B5-%D0%B8-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%81%D1%82%D0%BE%D0%B9%D0%BD%D0%BE%D1%81%D1%82%D1%82%D0%B0/"
+      },
+      {
+       "number": "6.3",
+       "title": "Обществени поръчки и търговски отношения",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/06-03-%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%B8-%D0%BF%D0%BE%D1%80%D1%8A%D1%87%D0%BA%D0%B8-%D0%B8-%D1%82%D1%8A%D1%80%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B8-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D1%8F/"
+      },
+      {
+       "number": "6.4",
+       "title": "Управление и осигуряване на увереност",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/06-04-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%B3%D0%B0%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8/"
+      },
+      {
+       "number": "6.5",
+       "title": "Управление на технологичните разходи и облачен FinOps",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/06-05-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BD%D0%B8%D1%82%D0%B5-%D1%80%D0%B0%D0%B7%D1%85%D0%BE%D0%B4%D0%B8-finops/"
+      },
+      {
+       "number": "6.6",
+       "title": "Управление на доставчици и интеграция на услуги (SIAM)",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/06-06-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%87%D0%B8%D1%86%D0%B8-%D0%B8-siam/"
+      }
+     ]
+    },
+    {
+     "number": "7",
+     "title": "Хора, екипи и работна сила",
+     "topics": [
+      {
+       "number": "7.0",
+       "title": "Структури на екипите, роли и отговорности",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/07-00-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8-%D0%BD%D0%B0-%D0%B5%D0%BA%D0%B8%D0%BF%D0%B8%D1%82%D0%B5-%D1%80%D0%BE%D0%BB%D0%B8/"
+      },
+      {
+       "number": "7.1",
+       "title": "Гъвкави практики за доставка и здраве на екипа",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/07-01-%D0%B3%D1%8A%D0%B2%D0%BA%D0%B0%D0%B2%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5-%D0%BD%D0%B0-%D0%B5%D0%BA%D0%B8%D0%BF%D0%B0/"
+      },
+      {
+       "number": "7.2",
+       "title": "Планиране на работната сила",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/07-02-%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B0%D1%82%D0%B0-%D1%81%D0%B8%D0%BB%D0%B0/"
+      },
+      {
+       "number": "7.3",
+       "title": "Стратегия за работната сила",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/07-03-%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F-%D0%B7%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B0%D1%82%D0%B0-%D1%81%D0%B8%D0%BB%D0%B0/"
+      },
+      {
+       "number": "7.4",
+       "title": "Дигитални умения и изграждане на капацитет",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/07-04-%D0%B4%D0%B8%D0%B3%D0%B8%D1%82%D0%B0%D0%BB%D0%BD%D0%B8-%D1%83%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BA%D0%B0%D0%BF%D0%B0%D1%86%D0%B8%D1%82%D0%B5%D1%82/"
+      },
+      {
+       "number": "7.5",
+       "title": "Развитие на хората и организацията",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/07-05-%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D0%B5-%D0%BD%D0%B0-%D1%85%D0%BE%D1%80%D0%B0%D1%82%D0%B0-%D0%B8-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%D1%82%D0%B0/"
+      },
+      {
+       "number": "7.6",
+       "title": "Равенство, многообразие и приобщаване в работната сила",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/07-06-%D1%80%D0%B0%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE-%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%B8%D0%B5-%D0%B8-%D0%BF%D1%80%D0%B8%D0%BE%D0%B1%D1%89%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5/"
+      }
+     ]
+    },
+    {
+     "number": "8",
+     "title": "Промяна и иновации",
+     "topics": [
+      {
+       "number": "8.0",
+       "title": "Поетапно въвеждане на иновации",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/08-00-%D0%BF%D0%BE%D0%B5%D1%82%D0%B0%D0%BF%D0%BD%D0%BE-%D0%B2%D1%8A%D0%B2%D0%B5%D0%B6%D0%B4%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%B8/"
+      },
+      {
+       "number": "8.1",
+       "title": "Управление на промяната",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/08-01-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%BF%D1%80%D0%BE%D0%BC%D1%8F%D0%BD%D0%B0%D1%82%D0%B0/"
+      },
+      {
+       "number": "8.2",
+       "title": "Комуникации и ангажиране",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/08-02-%D0%BA%D0%BE%D0%BC%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-%D0%B8-%D0%B0%D0%BD%D0%B3%D0%B0%D0%B6%D0%B8%D1%80%D0%B0%D0%BD%D0%B5/"
+      },
+      {
+       "number": "8.3",
+       "title": "Поведенческа наука и възприемане",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/08-03-%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B0-%D0%BD%D0%B0%D1%83%D0%BA%D0%B0-%D0%B8-%D0%B2%D1%8A%D0%B7%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5/"
+      },
+      {
+       "number": "8.4",
+       "title": "Управление на изкуствения интелект и нововъзникващите технологии",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/08-04-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B8%D0%B8-%D0%B8-%D0%BD%D0%BE%D0%B2%D0%BE%D0%B2%D1%8A%D0%B7%D0%BD%D0%B8%D0%BA%D0%B2%D0%B0%D1%89%D0%B8%D1%82%D0%B5-%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8/"
+      },
+      {
+       "number": "8.5",
+       "title": "Устойчивост и нулеви нетни емисии",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/08-05-%D1%83%D1%81%D1%82%D0%BE%D0%B9%D1%87%D0%B8%D0%B2%D0%BE%D1%81%D1%82-%D0%B8-%D0%BD%D1%83%D0%BB%D0%B5%D0%B2%D0%B8-%D0%BD%D0%B5%D1%82%D0%BD%D0%B8-%D0%B5%D0%BC%D0%B8%D1%81%D0%B8%D0%B8/"
+      },
+      {
+       "number": "8.6",
+       "title": "Научни изследвания и оценка в реални условия",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/08-06-%D0%BD%D0%B0%D1%83%D1%87%D0%BD%D0%B8-%D0%B8%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%B8-%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B0-%D0%B2-%D1%80%D0%B5%D0%B0%D0%BB%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F/"
+      }
+     ]
+    },
+    {
+     "number": "9",
+     "title": "Партньорства и власти",
+     "topics": [
+      {
+       "number": "9.0",
+       "title": "Сътрудничество с партньорски организации",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/09-00-%D1%81%D1%8A%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D1%81-%D0%BF%D0%B0%D1%80%D1%82%D0%BD%D1%8C%D0%BE%D1%80%D1%81%D0%BA%D0%B8-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8/"
+      },
+      {
+       "number": "9.1",
+       "title": "Работа с местните и националните власти",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/09-01-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%B0%D1%82%D0%B0/"
+      },
+      {
+       "number": "9.2",
+       "title": "Глобално и международно цифрово здраве",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/09-02-%D0%B3%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D0%BD%D0%BE-%D0%B8-%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE-%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE-%D0%B7%D0%B4%D1%80%D0%B0%D0%B2%D0%B5/"
+      },
+      {
+       "number": "9.3",
+       "title": "Цифрови решения в социалните грижи за възрастни",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/09-03-%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B8-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%BD%D0%B8%D1%82%D0%B5-%D0%B3%D1%80%D0%B8%D0%B6%D0%B8-%D0%B7%D0%B0-%D0%B2%D1%8A%D0%B7%D1%80%D0%B0%D1%81%D1%82%D0%BD%D0%B8/"
+      }
+     ]
+    },
+    {
+     "number": "10",
+     "title": "Измерване, подобряване, знания и лидерство",
+     "topics": [
+      {
+       "number": "10.0",
+       "title": "Цели и ключови резултати (OKR)",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/10-00-okr/"
+      },
+      {
+       "number": "10.1",
+       "title": "Ключови показатели за ефективност (KPI)",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/10-01-kpi/"
+      },
+      {
+       "number": "10.2",
+       "title": "Подобряване на качеството и наука за подобренията",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/10-02-%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D1%8F%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D1%82%D0%BE/"
+      },
+      {
+       "number": "10.3",
+       "title": "Управление на знанията и документация",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/10-03-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BD%D0%B0-%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F%D1%82%D0%B0-%D0%B8-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F/"
+      },
+      {
+       "number": "10.4",
+       "title": "Видимост за изпълнителния директор и висшето ръководство",
+       "url": "https://digital-health-guide.github.io/bg-001/%D1%82%D0%B5%D0%BC%D0%B8/10-04-%D0%B2%D0%B8%D0%B4%D0%B8%D0%BC%D0%BE%D1%81%D1%82-%D0%B7%D0%B0-%D0%B8%D0%B7%D0%BF%D1%8A%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%B8%D1%8F-%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
