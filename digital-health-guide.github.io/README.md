@@ -78,7 +78,7 @@ The header carries one control, `PickerBar`, composing six Lily helpers:
 - **Project links** — a home-icon picker (leftmost) listing GitHub, GitLab, Lily Design System, `llms.txt` and `sitemap.xml`; the list is `PROJECT_LINKS` in `src/lib/site.js`, and only the picker's accessible name is translated.
 - **Search** — a field that opens a panel and searches the book (see `spec/search/`); on narrow screens it opens over the row of buttons.
 - **Language** — the locales above; switches to the equivalent page, not just the locale's home. Arabic (ar-001) automatically switches the page to right-to-left.
-- **Theme** — Light, Dark, NHS England / Scotland / Wales (patients and practitioners), and GOV.UK. The choice is persisted, and the first visit follows the operating system's light/dark preference.
+- **Theme** — Light, Dark, NHS England / Scotland / Wales (patients and practitioners), NHS Wales DHCW (Light and Dark), and GOV.UK. The choice is persisted, and the first visit follows the operating system's light/dark preference.
 - **Language on reference pages** — the glossary, index, style guide and spec have no locale in their URL, so their navigation, breadcrumb and picker follow the locale you last read (remembered in `localStorage`); see `spec/locales-for-global-sharing-with-svelte/`.
 - **Text size** — small, medium, large, x-large, persisted in `localStorage`.
 - **Share** — copy link, plus any configured share targets.

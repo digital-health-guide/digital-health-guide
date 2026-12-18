@@ -30,6 +30,8 @@ export const THEMES = [
 	'united-kingdom-national-health-service-scotland-for-practitioners',
 	'united-kingdom-national-health-service-wales-for-patients',
 	'united-kingdom-national-health-service-wales-for-practitioners',
+	'united-kingdom-national-health-service-wales-dhcw-design-system',
+	'united-kingdom-national-health-service-wales-dhcw-design-system-dark',
 	'united-kingdom-government-digital-service'
 ];
 
@@ -43,5 +45,7 @@ export const THEME_LABELS = {
 		'NHS Scotland — practitioners',
 	'united-kingdom-national-health-service-wales-for-patients': 'NHS Wales — patients',
 	'united-kingdom-national-health-service-wales-for-practitioners': 'NHS Wales — practitioners',
+	'united-kingdom-national-health-service-wales-dhcw-design-system': 'NHS Wales DHCW Light',
+	'united-kingdom-national-health-service-wales-dhcw-design-system-dark': 'NHS Wales DHCW Dark',
 	'united-kingdom-government-digital-service': 'GOV.UK'
 };

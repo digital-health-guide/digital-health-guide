@@ -20,10 +20,9 @@ const siteRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const lily = resolve(process.env.LILY ?? join(homedir(), 'git', 'lilydesignsystem', 'lily-design-system'));
 
 const headless = join(lily, 'lily-design-system-svelte-headless', 'components');
-const helpers = join(lily, 'lily-design-system-svelte-helpers');
 const themes = join(lily, 'themes');
 
-if (!existsSync(headless)) {
+if (!existsSync(headless) || !existsSync(themes)) {
 	console.error(`No Lily checkout at ${lily}. Set LILY=/path/to/lily-design-system.`);
 	process.exit(1);
 }
@@ -51,6 +50,17 @@ const components = [
 	'Listbox'
 ];
 
+// Plain modules the components above import: [source under the headless
+// components directory, destination under src/lib/lily]. The components are
+// vendored flat, so their "../dev-warning" resolves one level up from
+// components/ and Listbox's "./…" siblings resolve inside it.
+const componentModules = [
+	['dev-warning.ts', 'dev-warning.ts'],
+	['Listbox/listbox-machine.ts', 'components/listbox-machine.ts'],
+	['Listbox/typeahead.ts', 'components/typeahead.ts'],
+	['Listbox/search-text.ts', 'components/search-text.ts']
+];
+
 /**
  * Helper packages the header's PickerBar needs: source directory name ->
  * files to copy verbatim (component(s), the real index.ts barrel, and any
@@ -61,7 +71,11 @@ const components = [
  * editing, no duplicated re-export code to keep in sync by hand.
  */
 const helperPackages = [
-	['lily-design-system-svelte-theme-picker', 'theme-picker', ['ThemePicker.svelte', 'index.ts']],
+	[
+		'lily-design-system-svelte-theme-picker',
+		'theme-picker',
+		['ThemePicker.svelte', 'theme-choice.ts', 'theme-color.ts', 'view-transition.ts', 'index.ts']
+	],
 	[
 		'lily-design-system-svelte-locale-picker',
 		'locale-picker',
@@ -75,8 +89,26 @@ const helperPackages = [
 	['lily-design-system-svelte-search-picker', 'search-picker', ['SearchPicker.svelte', 'index.ts']],
 	['lily-design-system-svelte-share-picker', 'share-picker', ['SharePicker.svelte', 'index.ts']],
 	['lily-design-system-svelte-link-picker', 'link-picker', ['LinkPicker.svelte', 'index.ts']],
+	// The site shows no time-zone picker, but PickerBar imports it regardless.
+	[
+		'lily-design-system-svelte-time-zone-picker',
+		'time-zone-picker',
+		['TimeZonePicker.svelte', 'zones.ts', 'index.ts']
+	],
 	['lily-design-system-svelte-picker-bar', 'picker-bar', ['PickerBar.svelte', 'index.ts']]
 ];
+
+// Check every source before deleting anything, so that an upstream move fails
+// with the vendored copy still in place.
+const missing = [
+	...components.map((name) => join(headless, name, `${name}.svelte`)),
+	...componentModules.map(([from]) => join(headless, from)),
+	...helperPackages.flatMap(([pkg, , files]) => files.map((file) => join(lily, pkg, file)))
+].filter((path) => !existsSync(path));
+if (missing.length) {
+	console.error(`Missing from the Lily checkout:\n  ${missing.join('\n  ')}`);
+	process.exit(1);
+}
 
 const lilyDir = join(siteRoot, 'src', 'lib', 'lily');
 await rm(lilyDir, { recursive: true, force: true });
@@ -84,12 +116,10 @@ await mkdir(join(lilyDir, 'components'), { recursive: true });
 await mkdir(join(lilyDir, 'helpers'), { recursive: true });
 
 for (const name of components) {
-	const from = join(headless, name, `${name}.svelte`);
-	if (!existsSync(from)) {
-		console.error(`missing component: ${name}`);
-		process.exit(1);
-	}
-	await cp(from, join(lilyDir, 'components', `${name}.svelte`));
+	await cp(join(headless, name, `${name}.svelte`), join(lilyDir, 'components', `${name}.svelte`));
+}
+for (const [from, to] of componentModules) {
+	await cp(join(headless, from), join(lilyDir, to));
 }
 
 // The picker helpers import IconButton/Listbox from the published
@@ -110,16 +140,11 @@ export { default as Listbox } from './components/Listbox.svelte';
 
 let helperFileCount = 0;
 for (const [pkg, dir, files] of helperPackages) {
-	const from = join(helpers, pkg);
+	const from = join(lily, pkg);
 	const to = join(lilyDir, 'helpers', dir);
 	await mkdir(to, { recursive: true });
 	for (const file of files) {
-		const src = join(from, file);
-		if (!existsSync(src)) {
-			console.error(`missing helper file: ${pkg}/${file}`);
-			process.exit(1);
-		}
-		await cp(src, join(to, file));
+		await cp(join(from, file), join(to, file));
 		helperFileCount += 1;
 	}
 }
@@ -154,6 +179,7 @@ These files are copied verbatim from the Lily Design System (MIT licence) by
 - Source: <https://github.com/LilyDesignSystem>
 - Commit: \`${commit}\`
 - Components: ${components.join(', ')}
+- Modules those components import: ${componentModules.map(([, to]) => `\`${to}\``).join(', ')}
 - Helper packages (each in its own \`helpers/<name>/\`, verbatim including its
   real \`index.ts\` barrel): ${helperPackages.map(([, dir]) => dir).join(', ')}
 - \`picker-bar\`'s own source imports its wrapped pickers, and each of

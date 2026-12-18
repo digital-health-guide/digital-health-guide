@@ -1,4 +1,7 @@
-<script lang="ts" module>
+<script
+    lang="ts"
+    module
+>
     import type { Snippet } from "svelte";
     import { IconButton, Listbox } from "@lilydesignsystem/svelte-headless";
 
@@ -45,11 +48,59 @@
         children?: Snippet<[ChildArgs]>;
         /** Called after the control applies a new size. */
         onChange?: (size: string) => void;
+        /** Is the popup open? Bindable. */
+        open?: boolean;
+        /** Fires whenever the open state changes, by the user or from outside. */
+        onOpenChange?: (open: boolean) => void;
+        /** Disables the button; an open popup closes. */
+        disabled?: boolean;
         /** Extra CSS class on the root. */
         class?: string;
         /** Spread props onto the root element. */
         [key: string]: unknown;
     };
+
+    /**
+     * The reference themes' text-size scale, largest first (tasks.md P96-T40). `normal` is the browser's own size
+     * (100%); the three steps after `smallest` (75%, 62.5% and 50%) are for people who want extreme density, and
+     * the themes map each slug to a percentage of the browser's size, so browser zoom keeps working.
+     */
+    export const TEXT_SIZE_STEPS: readonly string[] = [
+        "largest",
+        "larger",
+        "large",
+        "normal",
+        "small",
+        "smaller",
+        "smallest",
+        "tiny",
+        "tinier",
+        "tiniest",
+    ];
+
+    /**
+     * Steps a person may choose for themselves but an author may never make the default (tasks.md P96-T40): text
+     * below 1rem is the reader's choice, never the page's. A `defaultValue` among them throws a RangeError, and the
+     * fallback when nothing is chosen skips them. A stored or bound choice of one of them is kept like any other.
+     */
+    export const USER_CHOSEN_SIZES: readonly string[] = ["tiny", "tinier", "tiniest"];
+
+    /**
+     * The size used when the person has chosen none: `defaultValue`, else "medium", else "normal", else the first
+     * size that is not one of {@link USER_CHOSEN_SIZES}, else none (no `data-text-size`, the browser's own size).
+     */
+    export function initialSize(sizes: string[], defaultValue?: string): string {
+        if (defaultValue) {
+            if (USER_CHOSEN_SIZES.includes(defaultValue))
+                throw new RangeError(
+                    `TextSizePicker: defaultValue "${defaultValue}" is a user-chosen size; an author never sets text below 1rem`,
+                );
+            return defaultValue;
+        }
+        if (sizes.includes("medium")) return "medium";
+        if (sizes.includes("normal")) return "normal";
+        return sizes.find((size) => !USER_CHOSEN_SIZES.includes(size)) ?? "";
+    }
 
     /**
      * Resolve a size slug to its display label: each hyphen-separated word
@@ -62,16 +113,10 @@
             .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
             .join(" ");
     }
-
-    let uid = 0;
-    /** Stable per-instance id prefix; SSR-safe (no Math.random / Date.now). */
-    export function nextTextSizePickerId(): string {
-        uid += 1;
-        return `text-size-picker-${uid}`;
-    }
 </script>
 
 <script lang="ts">
+    import { untrack } from "svelte";
     let {
         class: className = "",
         label,
@@ -84,15 +129,36 @@
         sizeLabels = {},
         children,
         onChange,
+        open = $bindable(false),
+        onOpenChange,
+        disabled = false,
         ...restProps
     }: Props = $props();
 
-    const baseId = nextTextSizePickerId();
+    // $props.id() is the same on the server and in the browser, so the ids hydrate; a module-level counter ran on
+    // across server requests while the browser started again at 1 (P86-T1).
+    // An author's default below 1rem is refused when the picker is built, on the server as in the browser.
+    untrack(() => {
+        if (defaultValue) initialSize(sizes, defaultValue);
+    });
+
+    const instanceId = $props.id();
+    const baseId = `text-size-picker-${instanceId}`;
     const listId = `${baseId}-list`;
     const tooltipId = `${baseId}-tooltip`;
     const optionId = (i: number) => `${baseId}-option-${i}`;
 
-    let open = $state(false);
+    // Every change reaches `onOpenChange` once, whether the user or the parent made it;
+    // a disabled picker cannot stay open. `lastOpen` starts at the initial value, so mounting
+    // open is not a change.
+    let lastOpen = untrack(() => open);
+    $effect(() => {
+        if (disabled && open) open = false;
+        if (open !== lastOpen) {
+            lastOpen = open;
+            onOpenChange?.(open);
+        }
+    });
 
     // Tooltip: shown while the pointer is over the button or the tooltip
     // itself (hoverable, WCAG 1.4.13) or while the button has keyboard
@@ -132,6 +198,22 @@
     // updating the component altogether (effect_update_depth_exceeded) —
     // the listbox freezes mid-open with a stale aria-expanded. Guarding
     // here also matches the spec: other prop changes are not retroactive.
+    // Stored only when the choice changes (tasks.md P48-T14b), as the theme picker: the starting value is not written, so a
+    // first visit stores nothing until the person chooses.
+    let keptValue = "";
+
+    function keepChoice(choice: string): void {
+        if (choice === keptValue) return;
+        keptValue = choice;
+        if (storageKey) {
+            try {
+                localStorage.setItem(storageKey, choice);
+            } catch {
+                // ignore quota / privacy errors
+            }
+        }
+    }
+
     let appliedValue = "";
 
     function applySize(slug: string): void {
@@ -139,13 +221,7 @@
         if (slug === appliedValue) return;
         appliedValue = slug;
         (target ?? document.documentElement).setAttribute("data-text-size", slug);
-        if (storageKey) {
-            try {
-                localStorage.setItem(storageKey, slug);
-            } catch {
-                // ignore quota / privacy errors
-            }
-        }
+        keepChoice(slug);
         onChange?.(slug);
     }
 
@@ -162,10 +238,7 @@
         // An empty list has no option to activate; -1 keeps
         // aria-activedescendant off rather than pointing at an id that
         // does not exist.
-        activeIndex =
-            sizes.length === 0
-                ? -1
-                : (startIndex ?? (selected >= 0 ? selected : 0));
+        activeIndex = sizes.length === 0 ? -1 : (startIndex ?? (selected >= 0 ? selected : 0));
         open = true;
         // Focus moves to the listbox; the active option is conveyed via
         // aria-activedescendant, per the APG listbox pattern. preventScroll
@@ -277,17 +350,14 @@
             let initial = current;
             if (!initial && storageKey) {
                 try {
-                    initial = localStorage.getItem(storageKey) ?? "";
+                    const stored = localStorage.getItem(storageKey) ?? "";
+                    if (sizes.includes(stored)) initial = stored;
                 } catch {
                     // ignore privacy errors
                 }
             }
-            if (!initial) {
-                initial =
-                    defaultValue ??
-                    (sizes.includes("medium") ? "medium" : sizes[0]) ??
-                    "";
-            }
+            if (!initial) initial = initialSize(sizes, defaultValue);
+            keptValue = initial;
             if (initial && initial !== current) {
                 value = initial;
                 return;
@@ -312,21 +382,38 @@
     onfocusout={onRootFocusOut}
     {...restProps}
 >
-    <input type="hidden" {name} {value} />
+    <input
+        type="hidden"
+        {name}
+        {value}
+    />
 
     <IconButton
+        {disabled}
         bind:ref={buttonEl}
         baseClass="text-size-picker-button"
-        label={label}
+        {label}
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-controls={listId}
-        onclick={() => { hoverButton = false; if (open) closeList(); else openList(); }}
+        onclick={() => {
+            hoverButton = false;
+            if (open) closeList();
+            else openList();
+        }}
         onkeydown={onButtonKeydown}
-        onmouseenter={() => { hoverButton = true; dismissed = false; }}
-        onmouseleave={() => { hoverButton = false; }}
+        onmouseenter={() => {
+            hoverButton = true;
+            dismissed = false;
+        }}
+        onmouseleave={() => {
+            hoverButton = false;
+        }}
         onfocus={onButtonFocus}
-        onblur={() => { focusButton = false; dismissed = false; }}
+        onblur={() => {
+            focusButton = false;
+            dismissed = false;
+        }}
     >
         {#if children}
             {@render children({ value: value ?? "", open, labelFor })}
@@ -357,16 +444,22 @@
         role="tooltip"
         id={tooltipId}
         hidden={!tooltipVisible}
-        onmouseenter={() => { hoverTooltip = true; }}
-        onmouseleave={() => { hoverTooltip = false; }}
-    >{label}</div>
+        onmouseenter={() => {
+            hoverTooltip = true;
+        }}
+        onmouseleave={() => {
+            hoverTooltip = false;
+        }}
+    >
+        {label}
+    </div>
 
     <Listbox
         bind:ref={listEl}
         as="ul"
         baseClass="text-size-picker-list"
         id={listId}
-        label={label}
+        {label}
         navigation="active-descendant"
         clamp
         typeahead

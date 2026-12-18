@@ -1,4 +1,7 @@
-<script lang="ts" module>
+<script
+    lang="ts"
+    module
+>
     import type { Snippet } from "svelte";
     import { IconButton, Listbox } from "@lilydesignsystem/svelte-headless";
 
@@ -38,10 +41,37 @@
         value?: string;
         /** Initial theme when nothing else is supplied. */
         defaultValue?: string;
-        /** If set, persist the selection to localStorage under this key. */
+        /**
+         * The localStorage key that keeps the choice. Default `lily-{name}` (`lily-theme`); `""` keeps nothing there.
+         * Written only when the choice changes, never on first load.
+         */
         storageKey?: string;
         /** Resolve `prefers-color-scheme` to a supported theme on first visit. */
         detectFromSystem?: boolean;
+        /**
+         * The visible name of a first option, value `"system"` (`SYSTEM_THEME`), that follows the device: it applies
+         * `systemThemes.light` or `systemThemes.dark` from `prefers-color-scheme`, and changes when the device does,
+         * for example "Follow this device". Without it there is no such option. No English default.
+         */
+        systemLabel?: string;
+        /** The themes the `"system"` option applies. Default `{ light: "light", dark: "dark" }`. */
+        systemThemes?: { light: string; dark: string };
+        /**
+         * The first-party cookie that keeps the choice (`Path=/`, `SameSite=Lax`, `Secure` on https, 400 days), so a
+         * server can read it and send the page in the right theme (`readThemeCookie`). Off by default (tasks.md P41-T5c): give a name, such as `lily-theme`, to keep the choice in a cookie too. Written only when the choice changes, never on first load.
+         */
+        cookieName?: string;
+        /**
+         * Also set `<meta name="theme-color">` from the theme's `--lily-brand` once its stylesheet has loaded, so the
+         * browser chrome follows the theme. Off by default; a theme without `--lily-brand` leaves the tag alone.
+         */
+        themeColor?: boolean;
+        /**
+         * Wrap each theme change in document.startViewTransition() when the browser has it and the user has not asked for
+         * reduced motion, so the consumer's ::view-transition-* CSS can animate it. Off by default; the theme applies the same
+         * either way.
+         */
+        viewTransition?: boolean;
         /** Discriminates the managed <link>; also the hidden input's `name`. */
         name?: string;
         /** File extension appended to each slug when constructing the URL. */
@@ -50,10 +80,36 @@
         target?: HTMLElement | null;
         /** Optional pretty labels per slug. */
         themeLabels?: Record<string, string>;
+        /**
+         * List the themes alphabetically by the name shown, in the page's language (`<html lang>`). Default true. Pass `false`
+         * to keep the order of `themes`, for an editorial order. "Follow this device" is first either way.
+         */
+        sortThemes?: boolean;
         /** Replaces the default half-circle icon inside the button. */
         children?: Snippet<[ChildArgs]>;
-        /** Called after the control applies a new theme. */
-        onChange?: (theme: string) => void;
+        /**
+         * Called after the control applies a new theme, with the choice that applied it: the same slug, or
+         * `"system"` when it follows the device.
+         */
+        onChange?: (theme: string, choice: string) => void;
+        /** Is the popup open? Bindable. */
+        open?: boolean;
+        /** Fires whenever the open state changes, by the user or from outside. */
+        onOpenChange?: (open: boolean) => void;
+        /** Disables the button; an open popup closes. */
+        disabled?: boolean;
+        /**
+         * Which control renders. `"listbox"` (default): the icon button and
+         * APG listbox. `"select"` (opt-in, RFC 3 prototype, 2026-10-29): a
+         * native `<select class="theme-picker-select">`, so keyboard, mobile
+         * picker and screen-reader behaviour are the platform's. `open` and
+         * `onOpenChange` do not apply to it (a native select's popup state is
+         * not observable) and it renders no tooltip (it shows the current
+         * theme's name as visible text). Styling it with
+         * `appearance: base-select` belongs in theme CSS — see
+         * `docs/styling.md`.
+         */
+        variant?: "listbox" | "select";
         /** Extra CSS class on the root. */
         class?: string;
         /** Spread props onto the root element. */
@@ -81,15 +137,10 @@
      * unavailable (SSR).
      */
     export function matchSystemTheme(themes: readonly string[]): string {
-        if (
-            typeof window === "undefined" ||
-            typeof window.matchMedia !== "function"
-        ) {
+        if (typeof window === "undefined" || typeof window.matchMedia !== "function") {
             return "";
         }
-        const wanted = window.matchMedia("(prefers-color-scheme: dark)").matches
-            ? "dark"
-            : "light";
+        const wanted = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
         return themes.includes(wanted) ? wanted : "";
     }
 
@@ -99,23 +150,26 @@
     }
 
     /** Construct the href for a given theme slug. */
-    export function themeHref(
-        themesUrl: string,
-        slug: string,
-        extension: string,
-    ): string {
+    export function themeHref(themesUrl: string, slug: string, extension: string): string {
         return normaliseThemesUrl(themesUrl) + slug + extension;
-    }
-
-    let uid = 0;
-    /** Stable per-instance id prefix; SSR-safe (no Math.random / Date.now). */
-    export function nextThemePickerId(): string {
-        uid += 1;
-        return `theme-picker-${uid}`;
     }
 </script>
 
 <script lang="ts">
+    import { untrack } from "svelte";
+    import { applyThemeColorWhenLoaded } from "./theme-color.js";
+    import { linkSettled, withViewTransition } from "./view-transition.js";
+    import {
+        SYSTEM_THEME,
+        pageLanguage,
+        prefersDarkScheme,
+        readDocumentThemeCookie,
+        resolveTheme,
+        sortThemes as sortThemeSlugs,
+        themeChoices,
+        watchColorScheme,
+        writeDocumentThemeCookie,
+    } from "./theme-choice.js";
     let {
         class: className = "",
         label,
@@ -123,23 +177,51 @@
         themes,
         value = $bindable(""),
         defaultValue,
-        storageKey,
+        storageKey: storageKeyProp,
         detectFromSystem = false,
+        systemLabel,
+        systemThemes = { light: "light", dark: "dark" },
+        cookieName: cookieNameProp,
+        themeColor = false,
+        viewTransition = false,
         name = "theme",
         extension = ".css",
         target,
         themeLabels = {},
+        sortThemes = true,
         children,
         onChange,
+        open = $bindable(false),
+        onOpenChange,
+        disabled = false,
+        variant = "listbox",
         ...restProps
     }: Props = $props();
 
-    const baseId = nextThemePickerId();
+    // localStorage is on by default, under `lily-{name}` (an empty string turns it off); the cookie only when `cookieName`
+    // names one (tasks.md P41-T5c).
+    const storageKey = $derived(storageKeyProp ?? `lily-${name}`);
+    const cookieName = $derived(cookieNameProp ?? "");
+
+    // $props.id() is the same on the server and in the browser, so the ids hydrate; a module-level counter ran on
+    // across server requests while the browser started again at 1 (P86-T1).
+    const instanceId = $props.id();
+    const baseId = `theme-picker-${instanceId}`;
     const listId = `${baseId}-list`;
     const tooltipId = `${baseId}-tooltip`;
     const optionId = (i: number) => `${baseId}-option-${i}`;
 
-    let open = $state(false);
+    // Every change reaches `onOpenChange` once, whether the user or the parent made it;
+    // a disabled picker cannot stay open. `lastOpen` starts at the initial value, so mounting
+    // open is not a change.
+    let lastOpen = untrack(() => open);
+    $effect(() => {
+        if (disabled && open) open = false;
+        if (open !== lastOpen) {
+            lastOpen = open;
+            onOpenChange?.(open);
+        }
+    });
 
     // Tooltip: shown while the pointer is over the button or the tooltip
     // itself (hoverable, WCAG 1.4.13) or while the button has keyboard
@@ -167,7 +249,35 @@
     let listEl: HTMLElement | undefined = $state();
     let rootEl: HTMLDivElement | undefined = $state();
 
+    // The page's language, kept current so a language change sorts the names again.
+    let language = $state(pageLanguage());
+    $effect(() => {
+        language = pageLanguage();
+        const observer = new MutationObserver(() => {
+            language = pageLanguage();
+        });
+        observer.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+        return () => observer.disconnect();
+    });
+
+    // The choices offered: "system" first when it has a label, then the themes in alphabetical order of the name shown.
+    const options = $derived(
+        themeChoices(sortThemes ? sortThemeSlugs(themes, labelFor, language) : themes, systemLabel),
+    );
+
+    // The device's colour scheme, read at once (no light flash before a dark device is seen) and kept current
+    // while "system" is chosen, so the page follows the device when it switches.
+    let prefersDark = $state(prefersDarkScheme());
+    $effect(() => {
+        if (value !== SYSTEM_THEME) return;
+        prefersDark = prefersDarkScheme();
+        return watchColorScheme((dark) => {
+            prefersDark = dark;
+        });
+    });
+
     function labelFor(theme: string): string {
+        if (theme === SYSTEM_THEME && systemLabel) return systemLabel;
         if (theme in themeLabels) return themeLabels[theme];
         return themeName(theme);
     }
@@ -193,20 +303,38 @@
     // here also matches §5.4: other prop changes are not retroactive.
     let appliedValue = "";
 
-    function applyTheme(slug: string): void {
+    function applyTheme(slug: string, choice: string = slug): void {
         if (typeof document === "undefined" || !slug) return;
         if (slug === appliedValue) return;
+        const first = appliedValue === "";
         appliedValue = slug;
-        getManagedLink().href = themeHref(themesUrl, slug, extension);
-        (target ?? document.documentElement).setAttribute("data-theme", slug);
+        const link = getManagedLink();
+        withViewTransition(viewTransition && !first, async () => {
+            link.href = themeHref(themesUrl, slug, extension);
+            if (themeColor) applyThemeColorWhenLoaded(link);
+            (target ?? document.documentElement).setAttribute("data-theme", slug);
+            if (viewTransition) await linkSettled(link);
+        });
+        onChange?.(slug, choice);
+    }
+
+    // The choice is kept, not the theme it applies: "system" stays "system", so the next visit follows the device
+    // again. Kept once per change of choice, which is not always a change of applied theme ("dark" to "system" on
+    // a dark device applies nothing new). The starting choice is not written: nothing is stored until the choice
+    // changes, so a first visit sets no cookie.
+    let keptValue = "";
+
+    function keepChoice(choice: string): void {
+        if (choice === keptValue) return;
+        keptValue = choice;
         if (storageKey) {
             try {
-                localStorage.setItem(storageKey, slug);
+                localStorage.setItem(storageKey, choice);
             } catch {
                 // ignore quota / privacy errors
             }
         }
-        onChange?.(slug);
+        if (cookieName) writeDocumentThemeCookie(cookieName, choice);
     }
 
     function setTheme(slug: string): void {
@@ -218,14 +346,11 @@
     // ---------------------------------------------------------------
 
     function openList(startIndex?: number): void {
-        const selected = themes.indexOf(value);
+        const selected = options.indexOf(value);
         // An empty list has no option to activate; -1 keeps
         // aria-activedescendant off rather than pointing at an id that
         // does not exist.
-        activeIndex =
-            themes.length === 0
-                ? -1
-                : (startIndex ?? (selected >= 0 ? selected : 0));
+        activeIndex = options.length === 0 ? -1 : (startIndex ?? (selected >= 0 ? selected : 0));
         open = true;
         // Focus moves to the listbox; the active option is conveyed via
         // aria-activedescendant, per the APG listbox pattern. preventScroll
@@ -249,7 +374,7 @@
     }
 
     function choose(index: number): void {
-        const slug = themes[index];
+        const slug = options[index];
         if (slug) setTheme(slug);
         closeList();
     }
@@ -316,7 +441,7 @@
                 break;
             case "ArrowUp":
                 event.preventDefault();
-                openList(themes.length - 1);
+                openList(options.length - 1);
                 break;
         }
     }
@@ -339,9 +464,11 @@
         if (!initialised) {
             initialised = true;
             let initial = current;
+            if (!initial && cookieName) initial = readDocumentThemeCookie(cookieName, options);
             if (!initial && storageKey) {
                 try {
-                    initial = localStorage.getItem(storageKey) ?? "";
+                    const stored = localStorage.getItem(storageKey) ?? "";
+                    if (options.includes(stored)) initial = stored;
                 } catch {
                     // ignore privacy errors
                 }
@@ -350,19 +477,24 @@
                 initial = matchSystemTheme(themes);
             }
 
+            // With a "system" option, following the device is the natural start.
             if (!initial) {
                 initial =
                     defaultValue ??
-                    (themes.includes("light") ? "light" : themes[0]) ??
+                    (systemLabel ? SYSTEM_THEME : themes.includes("light") ? "light" : themes[0]) ??
                     "";
             }
+            keptValue = initial;
             if (initial && initial !== current) {
                 value = initial;
                 return;
             }
         }
 
-        if (current) applyTheme(current);
+        if (current) {
+            applyTheme(resolveTheme(current, prefersDark, systemThemes), current);
+            keepChoice(current);
+        }
     });
 </script>
 
@@ -374,94 +506,165 @@
     }}
 />
 
-<div
-    bind:this={rootEl}
-    class={`theme-picker ${className}`.trim()}
-    onfocusout={onRootFocusOut}
-    {...restProps}
->
-    <input type="hidden" {name} {value} />
-
-    <IconButton
-        bind:ref={buttonEl}
-        baseClass="theme-picker-button"
-        label={label}
-        aria-haspopup="listbox"
-        aria-expanded={open}
-        aria-controls={listId}
-        onclick={() => { hoverButton = false; if (open) closeList(); else openList(); }}
-        onkeydown={onButtonKeydown}
-        onmouseenter={() => { hoverButton = true; dismissed = false; }}
-        onmouseleave={() => { hoverButton = false; }}
-        onfocus={onButtonFocus}
-        onblur={() => { focusButton = false; dismissed = false; }}
+{#if variant === "select"}
+    <!-- RFC 3 prototype: the platform's own select. Keyboard, typeahead,
+         the mobile picker and the screen-reader announcement are the
+         browser's; the component only applies the chosen theme. `selected`
+         on each option (not bind:value) keeps the server-rendered markup
+         correct before hydration. -->
+    <div
+        class={`theme-picker ${className}`.trim()}
+        data-variant="select"
+        {...restProps}
     >
-        {#if children}
-            {@render children({ value: value ?? "", open, labelFor })}
-        {:else}
-            <svg
-                class="theme-picker-icon"
-                viewBox="0 0 16 16"
-                width="1.05rem"
-                height="1.05rem"
-                aria-hidden="true"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-            >
-                <circle cx="8" cy="8" r="6" />
-                <path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor" stroke="none" />
-            </svg>
-        {/if}
-    </IconButton>
+        <select
+            class="theme-picker-select"
+            {name}
+            aria-label={label}
+            {disabled}
+            onchange={(event) => setTheme(event.currentTarget.value)}
+        >
+            {#each options as theme (theme)}
+                <option
+                    class={theme === SYSTEM_THEME
+                        ? "theme-picker-option theme-picker-option-system"
+                        : "theme-picker-option"}
+                    value={theme}
+                    selected={theme === value}
+                >
+                    {labelFor(theme)}
+                </option>
+                {#if theme === SYSTEM_THEME}
+                    <hr class="theme-picker-separator" />
+                {/if}
+            {/each}
+        </select>
+    </div>
+{:else}
+    <div
+        bind:this={rootEl}
+        class={`theme-picker ${className}`.trim()}
+        onfocusout={onRootFocusOut}
+        {...restProps}
+    >
+        <input
+            type="hidden"
+            {name}
+            {value}
+        />
 
-    <!-- Purely visual: the same text is already the button's aria-label,
+        <IconButton
+            {disabled}
+            bind:ref={buttonEl}
+            baseClass="theme-picker-button"
+            {label}
+            aria-haspopup="listbox"
+            aria-expanded={open}
+            aria-controls={listId}
+            onclick={() => {
+                hoverButton = false;
+                if (open) closeList();
+                else openList();
+            }}
+            onkeydown={onButtonKeydown}
+            onmouseenter={() => {
+                hoverButton = true;
+                dismissed = false;
+            }}
+            onmouseleave={() => {
+                hoverButton = false;
+            }}
+            onfocus={onButtonFocus}
+            onblur={() => {
+                focusButton = false;
+                dismissed = false;
+            }}
+        >
+            {#if children}
+                {@render children({ value: value ?? "", open, labelFor })}
+            {:else}
+                <svg
+                    class="theme-picker-icon"
+                    viewBox="0 0 16 16"
+                    width="1.05rem"
+                    height="1.05rem"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <circle
+                        cx="8"
+                        cy="8"
+                        r="6"
+                    />
+                    <path
+                        d="M8 2a6 6 0 0 1 0 12z"
+                        fill="currentColor"
+                        stroke="none"
+                    />
+                </svg>
+            {/if}
+        </IconButton>
+
+        <!-- Purely visual: the same text is already the button's aria-label,
          so it is not wired with aria-describedby (that would announce the
          name twice). -->
-    <!-- svelte-ignore a11y_no_static_element_interactions -->
-    <div
-        class="theme-picker-tooltip"
-        role="tooltip"
-        id={tooltipId}
-        hidden={!tooltipVisible}
-        onmouseenter={() => { hoverTooltip = true; }}
-        onmouseleave={() => { hoverTooltip = false; }}
-    >{label}</div>
+        <!-- svelte-ignore a11y_no_static_element_interactions -->
+        <div
+            class="theme-picker-tooltip"
+            role="tooltip"
+            id={tooltipId}
+            hidden={!tooltipVisible}
+            onmouseenter={() => {
+                hoverTooltip = true;
+            }}
+            onmouseleave={() => {
+                hoverTooltip = false;
+            }}
+        >
+            {label}
+        </div>
 
-    <Listbox
-        bind:ref={listEl}
-        as="ul"
-        baseClass="theme-picker-list"
-        id={listId}
-        label={label}
-        navigation="active-descendant"
-        clamp
-        typeahead
-        pageSize={10}
-        bind:activeIndex
-        hidden={!open}
-        onActivate={choose}
-        onEscape={() => closeList()}
-        onTabOut={handleTabOut}
-    >
-        {#each themes as theme, i (theme)}
-            <!-- The option's keyboard interaction lives on the listbox
+        <Listbox
+            bind:ref={listEl}
+            as="ul"
+            baseClass="theme-picker-list"
+            id={listId}
+            {label}
+            navigation="active-descendant"
+            clamp
+            typeahead
+            pageSize={10}
+            bind:activeIndex
+            hidden={!open}
+            onActivate={choose}
+            onEscape={() => closeList()}
+            onTabOut={handleTabOut}
+        >
+            {#each options as theme, i (theme)}
+                <!-- The option's keyboard interaction lives on the listbox
                  (aria-activedescendant pattern): the list is the focused
                  element and its keydown handler operates the options, so a
                  per-option key handler would be wrong, not missing. -->
-            <!-- svelte-ignore a11y_click_events_have_key_events -->
-            <li
-                class="theme-picker-option"
-                id={optionId(i)}
-                role="option"
-                aria-selected={theme === value}
-                data-active={i === activeIndex ? "" : undefined}
-                onclick={() => choose(i)}
-            >
-                {labelFor(theme)}
-            </li>
-        {/each}
-    </Listbox>
-</div>
+                <!-- svelte-ignore a11y_click_events_have_key_events -->
+                <!-- The "system" option carries its own class hook: a listbox may hold only options and groups, so
+                 the line between it and the themes is the theme's CSS (a border on this option), not an element. -->
+                <li
+                    class={theme === SYSTEM_THEME
+                        ? "theme-picker-option theme-picker-option-system"
+                        : "theme-picker-option"}
+                    id={optionId(i)}
+                    role="option"
+                    aria-selected={theme === value}
+                    data-active={i === activeIndex ? "" : undefined}
+                    onclick={() => choose(i)}
+                >
+                    {labelFor(theme)}
+                </li>
+            {/each}
+        </Listbox>
+    </div>
+{/if}

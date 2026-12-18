@@ -1,4 +1,7 @@
-<script lang="ts" module>
+<script
+    lang="ts"
+    module
+>
     import type { Snippet } from "svelte";
     import { IconButton } from "@lilydesignsystem/svelte-headless";
     // Only the trigger button composes a headless primitive. The list
@@ -85,6 +88,12 @@
         onCopy?: (url: string) => void;
         /** Fires when the native share sheet is used, instead of the list. */
         onNativeShare?: (url: string) => void;
+        /** Is the popup open? Bindable. */
+        open?: boolean;
+        /** Fires whenever the open state changes, by the user or from outside. */
+        onOpenChange?: (open: boolean) => void;
+        /** Disables the button; an open popup closes. */
+        disabled?: boolean;
         /** Extra CSS class on the root. */
         class?: string;
         /** Spread props onto the root element. */
@@ -99,20 +108,13 @@
     /** Is an async clipboard available? SSR-safe. */
     export function canCopy(): boolean {
         return (
-            typeof navigator !== "undefined" &&
-            typeof navigator.clipboard?.writeText === "function"
+            typeof navigator !== "undefined" && typeof navigator.clipboard?.writeText === "function"
         );
-    }
-
-    let uid = 0;
-    /** Stable per-instance id prefix; SSR-safe (no Math.random / Date.now). */
-    export function nextSharePickerId(): string {
-        uid += 1;
-        return `share-picker-${uid}`;
     }
 </script>
 
 <script lang="ts">
+    import { untrack } from "svelte";
     let {
         class: className = "",
         label,
@@ -128,14 +130,30 @@
         onShare,
         onCopy,
         onNativeShare,
+        open = $bindable(false),
+        onOpenChange,
+        disabled = false,
         ...restProps
     }: Props = $props();
 
-    const baseId = nextSharePickerId();
+    // $props.id() is the same on the server and in the browser, so the ids hydrate; a module-level counter ran on
+    // across server requests while the browser started again at 1 (P86-T1).
+    const instanceId = $props.id();
+    const baseId = `share-picker-${instanceId}`;
     const listId = `${baseId}-list`;
     const tooltipId = `${baseId}-tooltip`;
 
-    let open = $state(false);
+    // Every change reaches `onOpenChange` once, whether the user or the parent made it;
+    // a disabled picker cannot stay open. `lastOpen` starts at the initial value, so mounting
+    // open is not a change.
+    let lastOpen = untrack(() => open);
+    $effect(() => {
+        if (disabled && open) open = false;
+        if (open !== lastOpen) {
+            lastOpen = open;
+            onOpenChange?.(open);
+        }
+    });
 
     // Tooltip: shown while the pointer is over the button or the tooltip
     // itself (hoverable, WCAG 1.4.13) or while the button has keyboard
@@ -345,17 +363,26 @@
     {...restProps}
 >
     <IconButton
+        {disabled}
         bind:ref={buttonEl}
         baseClass="share-picker-button"
-        label={label}
+        {label}
         aria-expanded={open}
         aria-controls={listId}
         onclick={onButtonClick}
         onkeydown={onButtonKeydown}
-        onmouseenter={() => { hoverButton = true; dismissed = false; }}
-        onmouseleave={() => { hoverButton = false; }}
+        onmouseenter={() => {
+            hoverButton = true;
+            dismissed = false;
+        }}
+        onmouseleave={() => {
+            hoverButton = false;
+        }}
         onfocus={onButtonFocus}
-        onblur={() => { focusButton = false; dismissed = false; }}
+        onblur={() => {
+            focusButton = false;
+            dismissed = false;
+        }}
     >
         {#if children}
             {@render children({ open, url: currentUrl() })}
@@ -386,9 +413,15 @@
         role="tooltip"
         id={tooltipId}
         hidden={!tooltipVisible}
-        onmouseenter={() => { hoverTooltip = true; }}
-        onmouseleave={() => { hoverTooltip = false; }}
-    >{label}</div>
+        onmouseenter={() => {
+            hoverTooltip = true;
+        }}
+        onmouseleave={() => {
+            hoverTooltip = false;
+        }}
+    >
+        {label}
+    </div>
 
     <!-- Named like the sibling pickers' listboxes: a screen reader
          entering the list hears what the list is for, not just "list,
@@ -425,7 +458,11 @@
 
         {#if copyLabel}
             <li class="share-picker-list-item">
-                <button type="button" class="share-picker-copy" onclick={copyUrl}>
+                <button
+                    type="button"
+                    class="share-picker-copy"
+                    onclick={copyUrl}
+                >
                     {copyLabel}
                 </button>
             </li>
@@ -435,5 +472,10 @@
     <!-- Copying gives no visual feedback of its own, so the outcome is
          announced. Empty until something happens, so it stays silent on
          load; aria-live announces mutations only. -->
-    <p class="share-picker-status" aria-live="polite">{status}</p>
+    <p
+        class="share-picker-status"
+        aria-live="polite"
+    >
+        {status}
+    </p>
 </div>

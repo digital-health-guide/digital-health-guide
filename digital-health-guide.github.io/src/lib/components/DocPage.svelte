@@ -44,7 +44,7 @@
 	<BreadcrumbList>
 		<BreadcrumbListItem><a href={home}>{t.navContents}</a></BreadcrumbListItem>
 		<BreadcrumbListItem>{parent}</BreadcrumbListItem>
-		<BreadcrumbListItem current>{doc.title}</BreadcrumbListItem>
+		<BreadcrumbListItem current aria-current="page">{doc.title}</BreadcrumbListItem>
 	</BreadcrumbList>
 </BreadcrumbNav>
 
@@ -67,7 +67,7 @@
 
 {#if doc.previous || doc.next}
 	<PaginationNav label={t.topicNavigation} class="doc-pagination">
-		<PaginationList>
+		<PaginationList label={t.topicNavigation}>
 			{#if doc.previous}
 				<PaginationListItem>
 					<a href={doc.previous.route} rel="prev">

@@ -1,11 +1,10 @@
-<script lang="ts" module>
+<script
+    lang="ts"
+    module
+>
     import type { Snippet } from "svelte";
     import { IconButton, Listbox } from "@lilydesignsystem/svelte-headless";
-    import {
-        defaultLocaleLabels,
-        RTL_LANGUAGE_TAGS,
-        RTL_SCRIPT_SUBTAGS,
-    } from "./locales.js";
+    import { defaultLocaleLabels, RTL_LANGUAGE_TAGS, RTL_SCRIPT_SUBTAGS } from "./locales.js";
 
     /**
      * Default button icon: a bundled SVG (globe outline), not a Unicode
@@ -55,6 +54,12 @@
         children?: Snippet<[ChildArgs]>;
         /** Called after the control applies a new locale. */
         onChange?: (locale: string) => void;
+        /** Is the popup open? Bindable. */
+        open?: boolean;
+        /** Fires whenever the open state changes, by the user or from outside. */
+        onOpenChange?: (open: boolean) => void;
+        /** Disables the button; an open popup closes. */
+        disabled?: boolean;
         /** Extra CSS class on the root. */
         class?: string;
         /** Spread props onto the root element. */
@@ -87,6 +92,12 @@
     }
 
     /**
+     * Self-names the runtime's `Intl.DisplayNames` data gets wrong: for these it answers
+     * with a fallback-language name ("Wu Chinese", "Naijíriá Píjin") rather than the one speakers use.
+     */
+    const ENDONYM_OVERRIDES: Record<string, string> = { wuu: "吴语", pcm: "Naijá" };
+
+    /**
      * The language's own name for itself — "de" → "Deutsch", "cy" →
      * "Cymraeg" — from `Intl.DisplayNames` asked *in that language*.
      *
@@ -101,11 +112,11 @@
     export function localeEndonym(locale: string): string {
         try {
             const tag = bcp47LocaleTag(locale);
+            const override = ENDONYM_OVERRIDES[tag.split("-")[0].toLowerCase()];
+            if (override) return override;
             const dn = new Intl.DisplayNames([tag], { type: "language" });
             const found = dn.of(tag) ?? "";
-            return found && found.toLowerCase() !== tag.toLowerCase()
-                ? found
-                : "";
+            return found && found.toLowerCase() !== tag.toLowerCase() ? found : "";
         } catch {
             return "";
         }
@@ -120,7 +131,7 @@
             const env =
                 typeof navigator !== "undefined" && navigator.language
                     ? navigator.language
-                    : "en";
+                    : bcp47LocaleTag(locale);
             const dn = new Intl.DisplayNames([env], { type: "language" });
             return dn.of(bcp47LocaleTag(locale)) ?? "";
         } catch {
@@ -152,16 +163,10 @@
         }
         return "";
     }
-
-    let uid = 0;
-    /** Stable per-instance id prefix; SSR-safe (no Math.random / Date.now). */
-    export function nextLocalePickerId(): string {
-        uid += 1;
-        return `locale-picker-${uid}`;
-    }
 </script>
 
 <script lang="ts">
+    import { untrack } from "svelte";
     let {
         class: className = "",
         label,
@@ -176,15 +181,31 @@
         localeLabels = {},
         children,
         onChange,
+        open = $bindable(false),
+        onOpenChange,
+        disabled = false,
         ...restProps
     }: Props = $props();
 
-    const baseId = nextLocalePickerId();
+    // $props.id() is the same on the server and in the browser, so the ids hydrate; a module-level counter ran on
+    // across server requests while the browser started again at 1 (P86-T1).
+    const instanceId = $props.id();
+    const baseId = `locale-picker-${instanceId}`;
     const listId = `${baseId}-list`;
     const tooltipId = `${baseId}-tooltip`;
     const optionId = (i: number) => `${baseId}-option-${i}`;
 
-    let open = $state(false);
+    // Every change reaches `onOpenChange` once, whether the user or the parent made it;
+    // a disabled picker cannot stay open. `lastOpen` starts at the initial value, so mounting
+    // open is not a change.
+    let lastOpen = untrack(() => open);
+    $effect(() => {
+        if (disabled && open) open = false;
+        if (open !== lastOpen) {
+            lastOpen = open;
+            onOpenChange?.(open);
+        }
+    });
 
     // Tooltip: shown while the pointer is over the button or the tooltip
     // itself (hoverable, WCAG 1.4.13) or while the button has keyboard
@@ -246,6 +267,22 @@
     // updating the component altogether (effect_update_depth_exceeded) —
     // the listbox freezes mid-open with a stale aria-expanded. Guarding
     // here also matches the spec: other prop changes are not retroactive.
+    // Stored only when the choice changes (tasks.md P48-T14b), as the theme picker: the starting value is not written, so a
+    // first visit stores nothing until the person chooses.
+    let keptValue = "";
+
+    function keepChoice(choice: string): void {
+        if (choice === keptValue) return;
+        keptValue = choice;
+        if (storageKey) {
+            try {
+                localStorage.setItem(storageKey, choice);
+            } catch {
+                // ignore quota / privacy errors
+            }
+        }
+    }
+
     let appliedValue = "";
 
     function applyLocale(code: string): void {
@@ -257,13 +294,7 @@
         if (applyDir) {
             root.setAttribute("dir", isRtlLocale(code) ? "rtl" : "ltr");
         }
-        if (storageKey) {
-            try {
-                localStorage.setItem(storageKey, code);
-            } catch {
-                // ignore quota / privacy errors
-            }
-        }
+        keepChoice(code);
         onChange?.(code);
     }
 
@@ -280,10 +311,7 @@
         // An empty list has no option to activate; -1 keeps
         // aria-activedescendant off rather than pointing at an id that
         // does not exist.
-        activeIndex =
-            locales.length === 0
-                ? -1
-                : (startIndex ?? (selected >= 0 ? selected : 0));
+        activeIndex = locales.length === 0 ? -1 : (startIndex ?? (selected >= 0 ? selected : 0));
         open = true;
         // Focus moves to the listbox; the active option is conveyed via
         // aria-activedescendant, per the APG listbox pattern. preventScroll
@@ -400,7 +428,8 @@
 
             if (!initial && storageKey) {
                 try {
-                    initial = localStorage.getItem(storageKey) ?? "";
+                    const stored = localStorage.getItem(storageKey) ?? "";
+                    if (locales.includes(stored)) initial = stored;
                 } catch {
                     // ignore privacy errors
                 }
@@ -417,11 +446,9 @@
             }
 
             if (!initial) {
-                initial =
-                    defaultValue ??
-                    (locales.includes("en") ? "en" : locales[0]) ??
-                    "";
+                initial = defaultValue ?? (locales.includes("en") ? "en" : locales[0]) ?? "";
             }
+            keptValue = initial;
 
             if (initial && initial !== current) {
                 value = initial;
@@ -447,21 +474,38 @@
     onfocusout={onRootFocusOut}
     {...restProps}
 >
-    <input type="hidden" {name} {value} />
+    <input
+        type="hidden"
+        {name}
+        {value}
+    />
 
     <IconButton
+        {disabled}
         bind:ref={buttonEl}
         baseClass="locale-picker-button"
-        label={label}
+        {label}
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-controls={listId}
-        onclick={() => { hoverButton = false; if (open) closeList(); else openList(); }}
+        onclick={() => {
+            hoverButton = false;
+            if (open) closeList();
+            else openList();
+        }}
         onkeydown={onButtonKeydown}
-        onmouseenter={() => { hoverButton = true; dismissed = false; }}
-        onmouseleave={() => { hoverButton = false; }}
+        onmouseenter={() => {
+            hoverButton = true;
+            dismissed = false;
+        }}
+        onmouseleave={() => {
+            hoverButton = false;
+        }}
         onfocus={onButtonFocus}
-        onblur={() => { focusButton = false; dismissed = false; }}
+        onblur={() => {
+            focusButton = false;
+            dismissed = false;
+        }}
     >
         {#if children}
             {@render children({ value: value ?? "", open, labelFor })}
@@ -478,8 +522,15 @@
                 stroke-linecap="round"
                 stroke-linejoin="round"
             >
-                <circle cx="8" cy="8" r="6" />
-                <path stroke-width="1.1" d="M2 8h12M8 2v12M3.35 4.3a8 8 0 0 0 9.3 0M12.65 11.7a8 8 0 0 0-9.3 0M7.54 2.15a7.7 7.7 0 0 0 0 11.7M8.46 13.85a7.7 7.7 0 0 0 0-11.7" />
+                <circle
+                    cx="8"
+                    cy="8"
+                    r="6"
+                />
+                <path
+                    stroke-width="1.1"
+                    d="M2 8h12M8 2v12M3.35 4.3a8 8 0 0 0 9.3 0M12.65 11.7a8 8 0 0 0-9.3 0M7.54 2.15a7.7 7.7 0 0 0 0 11.7M8.46 13.85a7.7 7.7 0 0 0 0-11.7"
+                />
             </svg>
         {/if}
     </IconButton>
@@ -493,16 +544,22 @@
         role="tooltip"
         id={tooltipId}
         hidden={!tooltipVisible}
-        onmouseenter={() => { hoverTooltip = true; }}
-        onmouseleave={() => { hoverTooltip = false; }}
-    >{label}</div>
+        onmouseenter={() => {
+            hoverTooltip = true;
+        }}
+        onmouseleave={() => {
+            hoverTooltip = false;
+        }}
+    >
+        {label}
+    </div>
 
     <Listbox
         bind:ref={listEl}
         as="ul"
         baseClass="locale-picker-list"
         id={listId}
-        label={label}
+        {label}
         navigation="active-descendant"
         clamp
         typeahead

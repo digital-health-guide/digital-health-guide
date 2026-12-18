@@ -42,8 +42,10 @@ body {
 	text-rendering: optimizeLegibility;
 }
 
+/* A theme that names its own link colour wins: on a dark theme the primary is
+   a button fill, and can be too dim for text. */
 :where(a) {
-	color: var(--color-primary);
+	color: var(--lily-theme-link, var(--color-primary));
 }
 
 /* -------------------------------------------------------------- Header ---- */
@@ -99,7 +101,7 @@ body {
 }
 
 .site-nav a[aria-current='page'] {
-	color: var(--color-primary);
+	color: var(--lily-theme-link, var(--color-primary));
 	font-weight: 600;
 }
 

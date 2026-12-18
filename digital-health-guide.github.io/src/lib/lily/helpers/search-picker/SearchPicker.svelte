@@ -1,4 +1,7 @@
-<script lang="ts" module>
+<script
+    lang="ts"
+    module
+>
     import type { Snippet } from "svelte";
     import { IconButton } from "@lilydesignsystem/svelte-headless";
     // Only the trigger button composes a headless primitive. The panel is
@@ -50,6 +53,12 @@
         onSearch?: (query: string, href: string) => void;
         /** Replaces the default magnifying-glass icon inside the button. */
         children?: Snippet<[ChildArgs]>;
+        /** Is the popup open? Bindable. */
+        open?: boolean;
+        /** Fires whenever the open state changes, by the user or from outside. */
+        onOpenChange?: (open: boolean) => void;
+        /** Disables the button; an open popup closes. */
+        disabled?: boolean;
         /** Extra CSS class on the root. */
         class?: string;
         /** Spread props onto the root element. */
@@ -64,16 +73,10 @@
     export function searchHref(query: string, action = "/"): string {
         return `${action}?${encodeURIComponent(query.trim())}`;
     }
-
-    let uid = 0;
-    /** Stable per-instance id prefix; SSR-safe (no Math.random / Date.now). */
-    export function nextSearchPickerId(): string {
-        uid += 1;
-        return `search-picker-${uid}`;
-    }
 </script>
 
 <script lang="ts">
+    import { untrack } from "svelte";
     let {
         class: className = "",
         label,
@@ -85,14 +88,30 @@
         navigate,
         onSearch,
         children,
+        open = $bindable(false),
+        onOpenChange,
+        disabled = false,
         ...restProps
     }: Props = $props();
 
-    const baseId = nextSearchPickerId();
+    // $props.id() is the same on the server and in the browser, so the ids hydrate; a module-level counter ran on
+    // across server requests while the browser started again at 1 (P86-T1).
+    const instanceId = $props.id();
+    const baseId = `search-picker-${instanceId}`;
     const panelId = `${baseId}-panel`;
     const tooltipId = `${baseId}-tooltip`;
 
-    let open = $state(false);
+    // Every change reaches `onOpenChange` once, whether the user or the parent made it;
+    // a disabled picker cannot stay open. `lastOpen` starts at the initial value, so mounting
+    // open is not a change.
+    let lastOpen = untrack(() => open);
+    $effect(() => {
+        if (disabled && open) open = false;
+        if (open !== lastOpen) {
+            lastOpen = open;
+            onOpenChange?.(open);
+        }
+    });
     let buttonEl: HTMLButtonElement | undefined = $state();
     let inputEl: HTMLInputElement | undefined = $state();
     let rootEl: HTMLDivElement | undefined = $state();
@@ -206,16 +225,25 @@
     {...restProps}
 >
     <IconButton
+        {disabled}
         bind:ref={buttonEl}
         baseClass="search-picker-button"
-        label={label}
+        {label}
         aria-expanded={open}
         aria-controls={panelId}
         onclick={onButtonClick}
-        onmouseenter={() => { hoverButton = true; dismissed = false; }}
-        onmouseleave={() => { hoverButton = false; }}
+        onmouseenter={() => {
+            hoverButton = true;
+            dismissed = false;
+        }}
+        onmouseleave={() => {
+            hoverButton = false;
+        }}
         onfocus={onButtonFocus}
-        onblur={() => { focusButton = false; dismissed = false; }}
+        onblur={() => {
+            focusButton = false;
+            dismissed = false;
+        }}
         onkeydown={onButtonKeydown}
     >
         {#if children}
@@ -233,7 +261,11 @@
                 stroke-linecap="round"
                 stroke-linejoin="round"
             >
-                <circle cx="7" cy="7" r="4.5" />
+                <circle
+                    cx="7"
+                    cy="7"
+                    r="4.5"
+                />
                 <path d="M10.5 10.5 14 14" />
             </svg>
         {/if}
@@ -248,16 +280,34 @@
         role="tooltip"
         id={tooltipId}
         hidden={!tooltipVisible}
-        onmouseenter={() => { hoverTooltip = true; }}
-        onmouseleave={() => { hoverTooltip = false; }}
-    >{label}</div>
+        onmouseenter={() => {
+            hoverTooltip = true;
+        }}
+        onmouseleave={() => {
+            hoverTooltip = false;
+        }}
+    >
+        {label}
+    </div>
 
     <!-- The keydown handler only listens for Escape bubbling up from the
          field and the submit button inside; the panel itself takes no
          focus. -->
     <!-- svelte-ignore a11y_no_static_element_interactions -->
-    <div class="search-picker-panel" id={panelId} hidden={!open} onkeydown={onPanelKeydown}>
-        <form class="search-picker-form" role="search" aria-label={label} action={action} method="get" onsubmit={onSubmit}>
+    <div
+        class="search-picker-panel"
+        id={panelId}
+        hidden={!open}
+        onkeydown={onPanelKeydown}
+    >
+        <form
+            class="search-picker-form"
+            role="search"
+            aria-label={label}
+            {action}
+            method="get"
+            onsubmit={onSubmit}
+        >
             <input
                 bind:this={inputEl}
                 bind:value
@@ -267,8 +317,15 @@
                 {placeholder}
                 enterkeyhint="search"
             />
-            <button type="submit" class="search-picker-submit" aria-label={submitLabel}>
-                <span class="search-picker-submit-symbol" aria-hidden="true">{RETURN_SYMBOL}</span>
+            <button
+                type="submit"
+                class="search-picker-submit"
+                aria-label={submitLabel}
+            >
+                <span
+                    class="search-picker-submit-symbol"
+                    aria-hidden="true">{RETURN_SYMBOL}</span
+                >
             </button>
         </form>
     </div>

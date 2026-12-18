@@ -1,4 +1,7 @@
-<script lang="ts" module>
+<script
+    lang="ts"
+    module
+>
     import type { Snippet } from "svelte";
     import { IconButton } from "@lilydesignsystem/svelte-headless";
     // Only the trigger button composes a headless primitive. The list is
@@ -47,6 +50,12 @@
         children?: Snippet<[ChildArgs]>;
         /** Fires after a link is chosen, with its id and href. */
         onNavigate?: (id: string, href: string) => void;
+        /** Is the popup open? Bindable. */
+        open?: boolean;
+        /** Fires whenever the open state changes, by the user or from outside. */
+        onOpenChange?: (open: boolean) => void;
+        /** Disables the button; an open popup closes. */
+        disabled?: boolean;
         /** Extra CSS class on the root. */
         class?: string;
         /** Spread props onto the root element. */
@@ -57,16 +66,10 @@
     export function linkId(link: LinkItem): string {
         return link.id ?? link.href;
     }
-
-    let uid = 0;
-    /** Stable per-instance id prefix; SSR-safe (no Math.random / Date.now). */
-    export function nextLinkPickerId(): string {
-        uid += 1;
-        return `link-picker-${uid}`;
-    }
 </script>
 
 <script lang="ts">
+    import { untrack } from "svelte";
     let {
         class: className = "",
         label,
@@ -74,14 +77,30 @@
         navigate,
         children,
         onNavigate,
+        open = $bindable(false),
+        onOpenChange,
+        disabled = false,
         ...restProps
     }: Props = $props();
 
-    const baseId = nextLinkPickerId();
+    // $props.id() is the same on the server and in the browser, so the ids hydrate; a module-level counter ran on
+    // across server requests while the browser started again at 1 (P86-T1).
+    const instanceId = $props.id();
+    const baseId = `link-picker-${instanceId}`;
     const listId = `${baseId}-list`;
     const tooltipId = `${baseId}-tooltip`;
 
-    let open = $state(false);
+    // Every change reaches `onOpenChange` once, whether the user or the parent made it;
+    // a disabled picker cannot stay open. `lastOpen` starts at the initial value, so mounting
+    // open is not a change.
+    let lastOpen = untrack(() => open);
+    $effect(() => {
+        if (disabled && open) open = false;
+        if (open !== lastOpen) {
+            lastOpen = open;
+            onOpenChange?.(open);
+        }
+    });
 
     // Tooltip: shown while the pointer is over the button or the tooltip
     // itself (hoverable, WCAG 1.4.13) or while the button has keyboard
@@ -217,7 +236,8 @@
 
     function onLinkClick(event: MouseEvent, link: LinkItem): void {
         onNavigate?.(linkId(link), link.href);
-        const modified = event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0;
+        const modified =
+            event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0;
         if (navigate && !link.newTab && !modified && !event.defaultPrevented) {
             event.preventDefault();
             navigate(link.href);
@@ -241,17 +261,26 @@
     {...restProps}
 >
     <IconButton
+        {disabled}
         bind:ref={buttonEl}
         baseClass="link-picker-button"
-        label={label}
+        {label}
         aria-expanded={open}
         aria-controls={listId}
         onclick={onButtonClick}
         onkeydown={onButtonKeydown}
-        onmouseenter={() => { hoverButton = true; dismissed = false; }}
-        onmouseleave={() => { hoverButton = false; }}
+        onmouseenter={() => {
+            hoverButton = true;
+            dismissed = false;
+        }}
+        onmouseleave={() => {
+            hoverButton = false;
+        }}
         onfocus={onButtonFocus}
-        onblur={() => { focusButton = false; dismissed = false; }}
+        onblur={() => {
+            focusButton = false;
+            dismissed = false;
+        }}
     >
         {#if children}
             {@render children({ open })}
@@ -284,9 +313,15 @@
         role="tooltip"
         id={tooltipId}
         hidden={!tooltipVisible}
-        onmouseenter={() => { hoverTooltip = true; }}
-        onmouseleave={() => { hoverTooltip = false; }}
-    >{label}</div>
+        onmouseenter={() => {
+            hoverTooltip = true;
+        }}
+        onmouseleave={() => {
+            hoverTooltip = false;
+        }}
+    >
+        {label}
+    </div>
 
     <!-- Named like the sibling pickers' popups: a screen reader entering
          the list hears what it is for. The keydown handler is pure

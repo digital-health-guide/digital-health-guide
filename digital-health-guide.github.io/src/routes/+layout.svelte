@@ -74,7 +74,7 @@
 		<div class="site-tools">
 			<PickerBar
 				links={PROJECT_LINKS}
-				labels={{
+				messages={{
 					link: t.pickerLink,
 					theme: t.pickerTheme,
 					locale: t.pickerLocale,
@@ -86,7 +86,12 @@
 				}}
 				themesUrl="/themes/"
 				themes={browser ? THEMES : []}
-				themeProps={{ themeLabels: THEME_LABELS, storageKey: 'digital-health-guide-theme', detectFromSystem: true }}
+				themeProps={{
+					themeLabels: THEME_LABELS,
+					sortThemes: false,
+					storageKey: 'digital-health-guide-theme',
+					detectFromSystem: true
+				}}
 				locales={browser ? LOCALES.map((l) => l.slug) : []}
 				localeProps={{
 					localeLabels: LOCALE_LABELS,
